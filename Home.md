@@ -8,7 +8,7 @@
 ## 欢迎使用 Unity Ads！
 * [欢迎使用 Unity Ads！](https://github.com/unity-cn/unityads-help-cn/wiki/Welcome-to-Unity-Ads)
 
-## Unity Ads 开发者集, 流量变现成指导
+## Unity Ads 开发者, 流量变现成指导
 
 * [开始流量变现](https://github.com/unity-cn/unityads-help-cn/wiki/getting-started)
 * [为视频广告进行设计](https://github.com/unity-cn/unityads-help-cn/wiki/design-guide)
