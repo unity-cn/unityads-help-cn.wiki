@@ -10,12 +10,12 @@
 
 ## Unity Ads 开发者集, 流量变现成指导
 
-* [开始流量变现](https://github.com/unity-cn/unityads-help-cn/wiki/start-monetizetion)
-* [为视频广告进行设计](https://github.com/unity-cn/unityads-help-cn/wiki/Designing-for-Video-Ads)
-* [广告位(Placement)的介绍](https://github.com/unity-cn/unityads-help-cn/wiki/Intro-to-Ad-Placements)
-* [iOS集成指导](https://github.com/unity-cn/unityads-help-cn/wiki/Integration-Guide-for-iOS)
-* [Android集成指导](https://github.com/unity-cn/unityads-help-cn/wiki/Integration-Guide-for-Android)
-* [Unity编辑器集成知道](https://github.com/unity-cn/unityads-help-cn/wiki/Integration-Guide-for-Unity)
+* [开始流量变现](https://github.com/unity-cn/unityads-help-cn/wiki/getting-started)
+* [为视频广告进行设计](https://github.com/unity-cn/unityads-help-cn/wiki/design-guide)
+* [广告位(Placement)的介绍](https://github.com/unity-cn/unityads-help-cn/wiki/placements)
+* [iOS集成指导](https://github.com/unity-cn/unityads-help-cn/wiki/integration-guide-ios)
+* [Android集成指导](https://github.com/unity-cn/unityads-help-cn/wiki/integration-guide-android)
+* [Unity编辑器集成指导](https://github.com/unity-cn/unityads-help-cn/wiki/integration-guide-unity)
 * [统计API](https://github.com/unity-cn/unityads-help-cn/wiki/stats-api)
 
 ## Unity Ads 广告主展示广告指导
@@ -35,7 +35,7 @@
 * [收益相关 FAQ](收益相关 FAQ)
 * [支付相关 FAQ](支付相关 FAQ)
 * [广告相关 FAQ](广告相关 FAQ)
-* [Campaign相关 FAQ（China）](https://github.com/unity-cn/unityads-help-cn/wiki/general-faq-jp)
+* [Campaign相关 FAQ](https://github.com/unity-cn/unityads-help-cn/wiki/general-faq-jp)
 
 
 ## 其他
