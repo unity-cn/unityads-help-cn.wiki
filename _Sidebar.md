@@ -1,26 +1,26 @@
 ## [Home](Home)
 
 ## 头条
-* [欢迎使用 Unity Ads！](https://github.com/unity-cn/unityads-help-cn/wiki/Welcome-to-Unity-Ads)
-* [Unity Developer Network 账号转移](https://github.com/unity-cn/unityads-help-cn/wiki/account-migration-notice)
-* [合同书（ IO ）的写法](https://github.com/unity-cn/unityads-help-cn/wiki/IO)
+* [欢迎使用 Unity Ads！](index)
+* [Unity Developer Network 账号转移](account-migration-notice)
+* [合同书（ IO ）的写法](IO)
 
 ## 欢迎使用 Unity Ads！
-* [欢迎使用 Unity Ads！](https://github.com/unity-cn/unityads-help-cn/wiki/Welcome-to-Unity-Ads)
+* [欢迎使用 Unity Ads！](index)
 
 ## Unity Ads 开发者, 流量变现成指导
 
-* [开始流量变现](https://github.com/unity-cn/unityads-help-cn/wiki/getting-started)
-* [为视频广告进行设计](https://github.com/unity-cn/unityads-help-cn/wiki/design-guide)
-* [广告位(Placement)的介绍](https://github.com/unity-cn/unityads-help-cn/wiki/placements)
-* [iOS集成指导](https://github.com/unity-cn/unityads-help-cn/wiki/integration-guide-ios)
-* [Android集成指导](https://github.com/unity-cn/unityads-help-cn/wiki/integration-guide-android)
-* [Unity编辑器集成指导](https://github.com/unity-cn/unityads-help-cn/wiki/integration-guide-unity)
-* [统计API](https://github.com/unity-cn/unityads-help-cn/wiki/stats-api)
+* [开始流量变现](getting-started)
+* [为视频广告进行设计](design-guide)
+* [广告位(Placement)的介绍](placements)
+* [iOS集成指导](integration-guide-ios)
+* [Android集成指导](integration-guide-android)
+* [Unity编辑器集成指导](integration-guide-unity)
+* [统计API](stats-api)
 
 ## Unity Ads 广告主展示广告指导
 
-* <a href="https://oc.unity3d.com/index.php/s/ocI17JeNycP68Ll" target="_blank">广告制作方法</a>
+* [广告制作方法](https://oc.unity3d.com/index.php/s/ocI17JeNycP68Ll)
 * [基本素材](https://github.com/unity-cn/unityads-help-cn/wiki/campaign-design-guide)
 * [Campaign优化](https://github.com/unity-cn/unityads-help-cn/wiki/campaign-optomization)
 * [SDK Install Tracking 安装追踪](https://github.com/unity-cn/unityads-help-cn/wiki/sdk-install-tracking)
