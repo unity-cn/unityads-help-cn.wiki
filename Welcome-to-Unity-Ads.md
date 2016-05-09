@@ -1,23 +1,14 @@
-# ようこそ Unity Ads へ！
+# 欢迎使用Unity Ads！
 
-Unity Ads はゲームに特化した、iOS, Android 用アドネットワークです。あなたのゲームに Unity Ads を導入してマネタイズしたり、あなたのゲームの広告を出稿してより優良なユーザーを集めましょう。導入はとても簡単です！
+Unity Ads 是支持 iOS 和 Android 平台的广告网络. 您的游戏可以通过集成 Unity Ads 来将流量变现，或者通过使用 Unity Ads 的网络展示广告来赢取更多的玩家.集成 Unity Ads 非常简单.
 
-## アカウント
-現在 Unity Ads では全ての Unity Ads ユーザーのアカウントを Unity Developer Network (UDN) アカウントに統合しています。2016年1月25日以降も引き続き旧ダッシュボードをお使いいただくには、UDN アカウントでのログインが必要となります。
+## 关于账户
+在目前的 Unity 信息集成帐户中的所有广告团结用户到 Unity 开发者网络（UDN）账户中. 自从2016年1月25日之后, 您需要使用 UDN 帐户才能登录旧的Dashboard.
 
-詳しくは[こちら](https://github.com/unity3d-jp/unityads-help-jp/wiki/account-migration-notice)をご参照下さい。
+欲了解更多信息，请参考[这里](https://github.com/unity-cn/unityads-help-cn/wiki/account-migration-notice)
 
-## ダッシュボード 
-現在 Unity Ads には、新・旧2種類のダッシュボードが存在しております。
+## Dashboard
+目前的Unity Ads，可以通过新旧2个dashboard来操作您的项目和广告位.
 
-<dl>
-  <dt>新ダッシュボード</dt>
-  <dd>現在パブリッシャーのお客様のみお使いいただくことができます。</dd>
-  <dt>旧ダッシュボード</dt>
-  <dd>今までのダッシュボードです。広告主のお客様と、こちらにゲームデータのあるパブリッシャーのお客様は旧ダッシュボードをお使いいただく必要がございます。</dd>
-</dl>
-
-### 注意事項
-- 初めて Unity Ads にご登録いただく、または Unity 5.2 以降をお使いの場合、直接に新ダッシュボードへログインすることができます
-- すでに Unity Ads アカウントを持っていて、旧ダッシュボードに登録もされている場合はそのまま旧ダッシュボードをお使いいただくことができます
-- 広告主のお客様が Unity Ads に新規にご登録いただく場合、旧ダッシュボードをお使いいただく必要があります
+* 新的[Dashboard](http://dashboard.unityads.unity3d.com/): 新注册的开发者或者游戏发布商请使用新的Dashboard, 如果您准备使用Unity 5.2级以上版本开发游戏, 也请吃用新的Dashboard
+* 旧的[Admin Console](https://unityads.unity3d.com/admin/): 如果您是广告主, 或者在过去拥有使用Unity 5.2之前版本开发的游戏需要维护, 那么请使用旧的Dashboard/Admin Console.
