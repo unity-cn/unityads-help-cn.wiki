@@ -3,21 +3,22 @@ Title: Welcome to Unity Ads
 Sort: 1  
 */
 
-Unity Ads is a games-only video ad network for iOS and Android that can easily be used to monetize your existing player base, and effectively acquire new players through highly relevant ad campaigns.
+Unity Ads 是一个支持iOS和Android平台的游戏视频广告网络. 使用Unity Ads您可以方便的将您游戏的用户流量变现, 或者通过广告campaign有效的获得玩家.
 
-> _**NOTICE:** We are currently migrating all Unity Ads user accounts to the Unity Developer Network (UDN). To continue using the [old Unity Ads admin][2] after **January 25th 2016**, you will need login using your UDN account instead of the old Unity Ads login._
->
-> _**Please see the [Account Migration Notice][1] for further details, and instructions on how to login with your UDN account.**_
+> _**注意:** 我们正在进行Unity Ads user accounts 到 the Unity Developer Network (UDN)的账号迁移. 如果想要在**January 25th 2016**后继续使用 [旧的 admin console][2], 您应该登录UDN账号而不是从之前的Unity Ads 登录页面._
 
-Unity Ads currently has two different dashboards available:
- * [The New Unity Ads Dashboard][3]
- * [The Old Unity Ads Admin][2]
+> _**更详细的信息, 请参阅 [账户迁移说明][1].**_
 
-**If you are new to Unity Ads**, or are using Unity 5.2 or later, you will be directed to use the [new Unity Ads dashboard][3]. There you can create and edit projects and ad placements.
+Unity Ads 现在有2个不同的 dashboard:
 
-**If you have an existing Unity Ads account** with game profiles under the [old Unity Ads admin][2], you can continue to use the old admin to manage your games profiles.
+ * [新的 Dashboard][3]
+ * [旧的 Admin Console][2]
 
-**If you are an advertiser** looking to acquire new users through Unity Ads, you will need to continue using the [old Unity Ads admin][2] for the time being to setup game profiles and run video ad campaigns.
+**如果您刚刚开始使用 Unity Ads 进行流量变现**, 或者您使用 Unity 5.2 或更高版本, 您应该使用 [新的 dashboard][3]. 在这里您可是创建和管理项目和广告位.
+
+**如果您已有旧的 Unity Ads 账户** 并且在 [旧的 Unity Ads admin console][2] 有Unity Ads项目, 您可以继续使用旧的 Admin Console 来管理您的项目.
+
+**如果您是广告主** 希望通过 Unity Ads 来获取用户, 您仍然需要使用 [旧的 Unity Ads admin console][2] 来设置游戏和campaign.
 
 [1]: account-migration-notice
 [2]: http://unityads.unity3d.com/admin
