@@ -3,50 +3,52 @@ Title: Intro to Ad Placements
 Sort: 5
 */
 
-## What are ad placements
-Ad placements allow you to have better control on where and how your ads are shown in the game.
+## 什么是广告位( ad placement )
+广告位是为了方便您更好的控制广告需要在您的游戏中怎样展示用的.
 
-The default placements for your game are:
+Unity Ads会为每个Game ID建立2个自带的广告位:
 
-* default placement: Skipping enabled after 5 seconds
-* Rewarded placement: No skipping allowed
+* 默认广告位(default placement): 开启了可跳过选项, 并设置了观看5秒后可以跳过.
+* 奖励广告位(Rewarded placement): 不允许跳过, 广告位ID是 `rewardedVideo`
 
-## When should I use the different placements?
+## 什么时候应该使用不同的广告位?
 
-You can show (typically skippable) advertisement videos using the default placement. This is a common practice for interstitials.
+您可以使用默认的广告位来展示可跳过广告. 由其是有的时候您想要实现类插屏广告的效果.
 
-If you wish to show rewarded ads - where a user gets a coin/gem/extra life for watching a video, you can use a placement with skipping disabled.
+如果您想使用奖励式广告, 用户可以通过观看广告来获得金币/宝石/加命等, 可以使用奖励广告位.
 
-If you need more than the two default placements (for e.g. tracking), you can create new placements in the [Ads dashboard](https://dashboard.unityads.unity3d.com/).
+如果您需要多于2个以上的广告位, 您可以自己创建新的.
 
-## How to select which placement to show?
+## 怎样选择要使用哪个广告位呢?
 
-You can use the placements by calling them from your game's code. You can also edit or create new placements.
+您可以在开发游戏的时候指定广告位来显示. 也可以在控制台(Dashboard)上创建和编辑广告位.
 
-It's up to you when to actually show the ads, but to get an idea about using different placements, take a look at our example game (Space Ads):
-
+什么时候显示哪个广告位是您自己来决定的. 如果想直观的看看如何使用不同的广告位, 可以查看Space Ads示例项目
 https://github.com/Applifier/unity-ads/wiki/Downloads
 
 
-## Code examples for Unity Ads package and the Unity Services window -based integration
+## 使用 Unity Editor 的 Services 的集成示例
 
-Using different placements in Unity Ads inside Unity C# code is simple. Just add the placement ID in the call parameter
+在Unity的C#代码里使用Unity Ads的广告位非常简单, 只要在调用的时候传入广告位ID就可以啦(在Dashboard上的列名是Integration ID)
+
 ```
     if(Advertisement.IsReady("PLACEMENT ID")) {
         Advertisement.Show("PLACEMENT ID");
     }
 ```
 
-If you want to use the default placement, you can omit (or pass null) the parameter
+如果想要使用默认的广告位, 可以去掉广告位参数或者传入null
+
 ```
     if(Advertisement.IsReady()) {
         Advertisement.Show();
     }
 ```
-Note: remember to use the same placement ID for the IsReady() and Show() calls.
+>注意: 记得要在`IsReady()`和`Show()`里边传入相同的广告位ID.
 
-## Code examples for native iOS
-With native SDK integration you must either A) always use the default placement or B) remember to call setZone(""); before each show call
+## iOS原生代码示例
+
+使用原生SDK集成, 您必须在调用前设置指定的广告位ID(相对于使用Unity Editor)
 
 ```
 if ([[UnityAds sharedInstance] canShow]) {
@@ -54,8 +56,9 @@ if ([[UnityAds sharedInstance] canShow]) {
     [[UnityAds sharedInstance] show:....];
 }
 ```
-## Code examples for Android
-With native SDK integration you must either A) always use the default placement or B) remember to call setZone(""); before each show call
+## Android代码示例
+
+使用原生SDK集成, 您必须在调用前设置指定的广告位ID(相对于使用Unity Editor)
 
 ```
 if(UnityAds.canShow()){
