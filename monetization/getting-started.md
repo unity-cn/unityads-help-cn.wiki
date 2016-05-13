@@ -4,43 +4,42 @@ Description: Step-by-step Guide to Getting Started with Unity Ads
 Sort: 1
 */
 
-Unity Ads is a games-only mobile ad network that allows you to easily begin monetizing your existing player base.
+Unity Ads 是一个简单易用的移动游戏广告网络.
 
-Getting started with Unity Ads is easy! Sign up for a Unity Ads account. Then select from the guides below to begin integrating Unity Ads in your game. Don’t forget to check out our [Design Guide for Video Ads][1] to learn more about how to design your game with ads in mind, and how to make the most out of your Unity Ads integration.
+想要使用Unity Ads非常简单! 首先注册一个Unity Developer Network(UDN)账号, 然后可以参考各个平台的集成指导开始集成啦.
 
-## Sign Up
+也可以在集成开发前先看看[视频广告设计指南][1]来学习如何设计视频广告.
 
-If you haven't already signed up for a Unity Ads account, please [sign up now][101] before continuing with the integration. If you already have a Unity Ads account, feel free to skip ahead.
+## 注册
 
-> _**NOTICE:** We are currently migrating all Unity Ads user accounts to the Unity Developer Network (UDN). To continue using the [old Unity Ads admin][102] after **January 25th 2016**, you will need login using your UDN account instead of the old Unity Ads login._
+如果您还没有Unity Developer Network(UDN)账号, 在开始集成前需要先[注册一个][101], 如果您已经有UDN账号了, 可以跳过这一段.
+
+> _**注意:** 我们正在进行账号迁移.  **2016年1月26号**之后需要使用UDN账号才能继续使用[旧的 Unity Ads admin][102]._
 >
-> _**Please see the [Account Migration Notice][2] for further details, and instructions on how to login with your UDN account.**_
+> _**对于更多细节以及如何使用UDN登录的介绍, 可以查看[账号迁移通知(Account Migration Notice)][2].**_
 
 ## Unity Ads SDKs
+如果您使用Unity引擎之外的框架或其他引擎开发游戏, 那么可以使用iOS或者Android平台的SDK进行原生的集成:
 
-If you are developing a mobile game with a framework or engine other than Unity, select the integration guide for your target platform:
-
-  * [Integration Guide for iOS][3]
-  * [Integration Guide for Android][4]
+  * [iOS集成指南][3]
+  * [Android集成指南][4]
 
 ## Unity Ads in Unity
 
-If you are using Unity to develop your game, follow the [Integration Guide for Unity][5].
+如果您在使用Unity开发游戏, 可以参考 [Unity集成指南][5].
 
-There are two paths available for integrating Unity Ads in Unity:
+在Unity编辑器中, 有2种方式可以集成Unity Ads:
 
-* [Using the Services Window (available in Unity 5.2 and Later)][6]
-* [Using the Asset Package (compatible with Unity 4.3 and Later)][7]
+* [使用 Services Window (Unity 5.2及以上)][6]
+* [使用 Asset Package (Unity 4.3及以上)][7]
+* 
+自从Unity 5.2发布后, Unity Ads API已经作为引擎的一部分集成到了Unity Editor里. 这样做最大的好处是设置和初始化变得简单多了, 可以让开发者更快速的在Unity里边用起来.
 
-With the release of Unity 5.2, the Unity Ads API is now included as part of the Unity engine. One of the benefits of having Unity Ads in-engine is that it significantly simplifies the setup and initialization process, getting you up and running faster with Unity.
-
-However, if you decide not to use the Services window, you do still have the option of using the Unity Ads asset package in Unity 5.2 and later.
-
-If you are using a version of Unity prior to Unity 5.2, you will need to use the Unity Ads asset package instead. The Unity Ads asset package is compatible with Unity 4.3 and later.
+如果您使用的是Unity 5.2之前的版本, 您需要使用unity的asset package来导入Unity Ads的库, 并且注意最低只支持到Unity 4.3.
 
 ## Resources
 
-See the [Resources page][8] for demos, downloads, support, and more.
+需要更多资源诸如demo, 下载链接, 支持等, 请移步至 [资源页][8] .
 
 
 [1]: design-guide
@@ -51,5 +50,5 @@ See the [Resources page][8] for demos, downloads, support, and more.
 [6]: integration-guide-unity#using-the-services-window
 [7]: integration-guide-unity#using-the-asset-package
 [8]: ../help/resources
-[101]: http://dashboard.unityads.unity3d.com
+[101]: https://id.unity.com
 [102]: http://unityads.unity3d.com/admin

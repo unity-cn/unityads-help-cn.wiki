@@ -4,73 +4,62 @@ Description: A guide to integrating the Unity Ads SDK for iOS
 Sort: 11  
 */
 
-Unity Ads is a monetization tool that allows you to display video trailers of other games to your users, earn money with each view, and reward users with a virtual item. To monetize your users with Unity Ads, integrate the Unity Ads SDK into your game. This document will guide you through that process.
 
-> Note: These instructions are meant for non-unity integrations, if you are using Unity please refer to [Unity Specific instructions here](./Integration-Guide-for-Unity-Asset-Store)
+Unity Ads iOS 集成包括下边2个方面的操作:
 
+- 集成 Unity Ads SDK 到你的 iOS 游戏 
+- 在 [Unity Ads Publisher Dashboard][2] 上配置游戏
 
-Unity Ads Integration consists of the following parts:
-- Integrating Unity Ads to your iOS game
-- Configuring Unity Ads on the [Unity Ads Admin Panel][2]
+### 集成 Unity Ads 到 iOS 游戏
+> 注意: 可以从Github上下载 [Unity Ads SDK][1].
 
-### Integrating Unity Ads to your iOS Game
-> Note: If you have not done so already, download the [Unity Ads SDK from GitHub][1].
+集成Unity Ads非常简单:
 
-The process of integrating Unity Ads to your iOS game is fairly straightforward and does not require heavy integration.
-The process of using Unity Ads in your applications is described below in outlined steps:
+- 从SDK根目录找到 `UnityAds.framework` and `UnityAds.bundle` 导入 (drag and drop) 到iOS项目里.
+- 使用Game ID初始化Unity Ads
+- 检查是否有可用视频
+- 向玩家展示Unity Ads
+- 等待玩家看完视频, 给玩家游戏内奖励
 
-- Import (drag and drop) `UnityAds.framework` and `UnityAds.bundle` into your Xcode project
-  from the root directory of your SDK folder
-- Initialize the SDK with your Unity Ads gameId
-- Verify that there are campaigns available to the user
-- Show Unity Ads to user
-- Wait for the user to complete watching the video, and reward the item to the user
-
-Your project will needs to include the following frameworks to compile Unity Ads
+项目里需要加入以下依赖 
 
 ``AdSupport.framework``, ``AVFoundation.framework``, ``CFNetwork.framework``, ``CoreFoundation.framework``
 
 ``CoreMedia.framework``, ``CoreTelephony.framework``, ``StoreKit.framework``, ``SystemConfiguration.framework``
 
-1. Select Project Settings > Build Phases
-2. Expand "Link Binary with Libraries" section
-3. For each framework, click "+", and add the framework to the Project
+1. 选择 Project Settings > Build Phases
+2. 展开 "Link Binary with Libraries" section
+3. 点击加号 "+" 依次加入上面列出来的framework
 
-The actual code-level integration is described in the sections below. Should you have any problems integrating the product, log a ticket with us by emailing unityads-support@unity3d.com.
+下边实现了一段基本的代码层面集成示例, 如果遇到任何问题, 可以发送邮件给 
+unityads-support@unity3d.com.
 
 
-#### Initializing Unity Ads in your App Delegate
-The first step is to add the UnityAds class to your app delegate. Firstly, you need to include the necessary headers:
+#### 在 AppDelegate 中初始化 Unity Ads
+
+第一步要在 app delegate 加入 UnityAds . 首先引入 Unity Ads 头文件:
 
 ```objective-c
 #import <UnityAds/UnityAds.h>
 ```
 
-Then, to your `-application:didFinishLaunchingWithOptions: -method`, add the initialization code for Unity Ads by passing your Unity Ads gameId, and your root view controller.
+然后在 `-application:didFinishLaunchingWithOptions: -method`加入初始化啊代码, 在这端代码中需要传入GameID和一个ViewController.
+
 
 ```objective-c
 // Initialize Unity Ads
-[[UnityAds sharedInstance] startWithGameId:@"1003843" andViewController:myViewController]; //replace game ID with your own
+[[UnityAds sharedInstance] startWithGameId:@"YOUR_GAME_ID_HERE" andViewController:myViewController]; //replace game ID with your own
 ```
 
 >
-> Note: Replace the YOUR_GAME_ID_HERE section above with your Unity Ads gameId.
-> You can find this in the [Unity Ads Admin Panel][2] under the section ``“Publisher > Games”``.
+> 注意: 把YOUR_GAME_ID_HERE替换成你的GameID.
+> 你需要的GameID可以在 [Unity Ads Publisher Dashboard][2] 上找到, 如果没有的话可能需要新建一个.
 >
 
-If for some reason you cannot pass the view controller to Unity Ads at the time when it is initialized, you can init Unity Ads with just calling ``startWithGameId``, without the view controller.
+如果有需要的话, 也可以把初始化和设置ViewController分开.
 
-Example:
+在想使用 Unity Ads 之前, 一定要设好ViewController:
 
-```objective-c
-[[UnityAds sharedInstance] startWithGameId:@"1003843"];
-```
-
-Before you can use Unity Ads, you need to pass the view controller via the ``setViewController`` method:
-
-```objective-c
-- (void)setViewController:(UIViewController *)viewController;
-```
 Example:
 
 ```objective-c
@@ -83,33 +72,33 @@ Example:
 [[UnityAds sharedInstance] setViewController:myViewController];
 ```
 
-#### Configuring your ViewController as a Delegate
-Your ViewController needs to act as a delegate for Unity Ads. First, you must register your ViewController as the delegate.
+#### 把 ViewController 配置成 UnityAds delegate
 
 ```objective-c
 [[UnityAds sharedInstance] setDelegate:self];
 ```
 
-The delegate must implement the following method at minimum:
+作为Unity Ads delegate, 至少要实现下边这个方法:
 
 ```objective-c
 - (void)unityAdsVideoCompleted:(NSString *)rewardItemKey skipped:(BOOL)skipped
 ```
+如果要使用奖励式的视频来给玩家游戏内奖励,  `skipped` 应该是 `false` .
 
-This delegate method is called when the user has completed watching a video with Unity Ads, and they should be granted the virtual item offered as a reward if `skipped` is `false`.
 
+#### 使用 Unity Ads 显示视频广告
 
-#### Showing Video Ads with Unity Ads
-When you have initialized the Unity Ads SDK and added your ViewController as the Unity Ads delegate, you can start showing ads in your application. Prior to showing ads, you should always check if there is an ad available for the current user. To see if the ad unit can be shown and whether there is inventory available, use the `canShow method`. When you have done these checks, you can show an ad to the user using the ``show method``.
+完成了初始化和delegate设置之后, 就可以开始使用Unity Ads啦.
 
-##### Using Ad Placement (Zones)
+在显示广告之前, 我们需要使用`canShow`方法检查是否有广告可用. 然后就可以使用``show``方法来播放广告啦.
 
-This functionality allows different configurations for different ads setup in the [Unity Ads Admin Panel][2]. Typical example would be a game that shows both: incentivized (watch video get 100 coins) and non-incentivized ads. Usually ad skipping is disabled for incentivized ads and enabled for non-incentivized ads.
+##### 使用广告位 ( 也叫 Placement 或者 Zone )
 
-You should call `setZone` just before calling `show`.
+广告位可以在 [Unity Ads Publisher Dashboard][2] 上进行设置. 
 
-The `zoneId` is defined in the [Unity Ads Admin Panel][2] when defining an Ad-placement.
-The `rewardItemKey` is defined in the [Unity Ads Admin Panel][2] when defining a reward item.
+想要设置一个广告位, 需要在调用`show`之前调用`setZone`.
+
+ `zoneId` 是 [Unity Ads Publisher Dashboard][2] 默认的或自己创建的Integration ID.
 
 
 ```objective-c
@@ -125,115 +114,28 @@ if ([[UnityAds sharedInstance] canShow])
 }
 ```
 
-When the ad view is closed, it will automatically remove itself from the ViewController. If you need to close the ad view from your code, you can call the `hide method`:
+广告播放完毕后, 就会从ViewController上移除. 如果想手工移除的话, 可以调 `hide`方法:
 
 ```objective-c
 [[UnityAds sharedInstance] hide]
 ```
 
-**Note:** The way this API works is that you either don't call `setZone` at all and use the default ad placement settings everywhere, or you explicitly call `setZone` always before calling `show`.
+#### 奖励玩家
 
-#### Passing user ID for server-side redeem callbacks
+> 如果你不需要给玩家奖励的话, 可以跳过这一节.
 
-You can pass an optional parameter for Unity Ads by passing the show method a dictionary that defines the requested properties.
+玩家观看完视频后, Unity Ads SDK 会调用 `-unityAdsVideoCompleted:rewardItemKey:skipped: `delegate 方法. 这个时候可以根据广告位奖励玩家. 
 
-- `kUnityAdsOptionGamerSIDKey:@"playerName"` – You can give an offer or user ID to Unity Ads through this parameter.
+> `unityAdsVideoCompleted:rewardItemKey:skipped:` 有一个boolean参数来指明视频广告是否被跳过. _不应该_ 获得奖励, 但到底要怎么做还是取决于开发者.
 
-Example:
-```objective-c
-[[UnityAds sharedInstance] show:@{
-    kUnityAdsOptionGamerSIDKey:@"gamerSid"}]
-```
+> 注意: 在被跳过或关掉的情况下,  `-unityAdsVideoCompleted:rewardItemKey:skipped: `方法
+> 并不保证被调用, 这种情况下, 请使用下边这个方法
+>  `-unityAdsWillHide: `.
 
-#### Rewarding the User
 
-> If you are not rewarding your users for videos you can safely ignore this section.
+#### 测试是否集成成功
+您应该开启测试模式(test mode)来测试 Unity Ads 的集成. 在初始化(`startWithGameId`)之前发送消息到 setTestMode:(BOOL)testModeEnabled 
 
-```
-Note: The item key functionality is no longer supported.
-It will be deprecated in a future SDK release.
-```
-
-Once the user has completed the video ad, the Unity Ads SDK will call the `-unityAdsVideoCompleted:rewardItemKey:skipped: delegate method`. At this point, you should reward the user with the virtual item that was promised to them. This delegate method passes you the item key of the reward item as a parameter. See section titled “About Item Keys” below to read more about item keys.
-
-> `unityAdsVideoCompleted:rewardItemKey:skipped:` now has a boolean indicating whether user skipped the video or not. If user skips the video he/she _shouldn't_ get the reward, but that is up to developer.
-
-> Also note: that the call to the `-unityAdsVideoCompleted:rewardItemKey:skipped: method`
-> is not a guarantee of the Unity Ads adView being closed, for that, please use the
->  `-unityAdsWillHide: delegate method`.
-
-#### About Item Keys
-Item keys are a way to differentiate between different rewards in your game. As the redeeming of the virtual items is done inside your game code, you need a way to change the reward item without updating your game. Therefore, the Unity Ads SDK allows you to configure an item key on the [Unity Ads Admin Panel][2] that will be passed to your code. It is recommended that you add as many reward items as possible to your code, and differentiate between them with different item keys. This allows you to change the item without changing your code.
-
-Example of multiple items
-
-```objective-c
-
-- (void)unityAdsVideoCompleted:(NSString *)rewardItemKey skipped:(BOOL)skipped
-{
-   NSLog(@"unityAdsVideoCompleted:rewardItemKey:skipped: -- key: %@", rewardItemKey);
-   if([rewardItemKey isEqualToString:@"item_armor"]) {
-      [self awardUserWithArmor]
-   } else if([rewardItemKey isEqualToString:@"gold_50k"]) {
-      [self awardUserWithGold50]
-   } else if([rewardItemKey isEqualToString:@"gold_100k"]) {
-      [self awardUserWithGold100]
-   }
-}
-```
-
-#### Using Multiple Reward Items
-> Note: Multiple item support is available in SDK version 1.0.3 or newer.
-
-To create a more flexible incentivization for the users, the Unity Ads SDK allows you to configure multiple reward items in the [Unity Ads Admin Panel][2], so your integration can at run-time decide which reward item should be used. This feature is useful is you’re for example providing a free boost in your game, and there are multiple boosts available that you want the user to be able to pick from.
-
-Each integration needs to define a default reward item in the Admin Panel, which will be used if you do not explicitly choose a reward item in your client-side code.
-
-You can change the reward item to be shown to the user by calling the - `(BOOL)setRewardItemKey:(NSString *)rewardItemKey; method` of the Unity Ads instance.
-
-Example:
-```objective-c
--(void) showToUser
-{
-
-   // Get the reward item key the user selected in our game's offer menu
-   NSString* reward = [myGameUI getRewardItemElement];
-   // Tell Unity Ads to use this reward
-   /* Note: The Unity Ads UI is already inited in the background, and this call will cause it to change
-      to show the new reward item and if you show the Unity Ads view _immediately_ after calling this,
-      there may be some flickering, so make sure to call setRewardItemKey as soon as possible in your code */
-   [[UnityAds sharedInstance] setRewardItemKey:reward];
-   // Show Unity Ads
-   [[UnityAds sharedInstance] show];
-
-   /* Now when the user completes the video, the itemKey passed
-      to the unityAdsVideoCompleted:rewardItemKey:skipped: delegate method
-      will be the one set in this method using the
-      setRewardItemKey method
-    */
-
-}
-```
-
-You can query the currently set reward item using the `- (NSString *)getCurrentRewardItemKey; method`. All available reward items can be queried using the `- (NSArray *)getRewardItemKeys; method` which returns an `NSArray*` of the item keys. You can query the item details `(name, picture)` using the - `(NSDictionary *)getRewardItemDetailsWithKey:(NSString *)rewardItemKey; method`. This method returns an `NSDictionary*` object that contains two keys that have the following values:
-```objective-c
-Key kUnityAdsRewardItemPictureKey // contains the URL to the picture as a value
-Key kUnityAdsRewardItemNameKey // contains the human readable name (e.g. “100 Coins!”) as a value
-```
-Example:
-```objective-c
-NSArray* items = [[UnityAds sharedInstance] getRewardItemKeys];
-for (id itemKey in items) {
-  NSDictionary* itemDetails = [[UnityAds] sharedInstance] getRewardItemDetailsWithKey:itemKey];
-  NSLog(@"Item %@: Picture: %@, Name: %@",
-         itemKey,
-         [itemDetails objectForKey:kUnityAdsRewardItemPictureKey]
-         [itemDetails objectForKey:kUnityAdsRewardItemNameKey]);
-}
-```
-
-#### Testing your Integration
-To test your integration, you can run Unity Ads in test mode. This can be achieved by calling the setTestMode:(BOOL)testModeEnabled method of the UnityAds class prior to calling `startWithGameId`. Example:
 ```objective-c
 // TEST MODE: Do not use in production apps
 [[UnityAds sharedInstance] setTestMode:YES];
@@ -241,21 +143,17 @@ To test your integration, you can run Unity Ads in test mode. This can be achiev
 
 [[UnityAds sharedInstance] startWithGameId:@"YOUR_GAME_ID_HERE" andWithViewController:myViewController];
 ```
-### Configuring Unity Ads on the Unity Ads Admin Panel
-To configure Unity Ads for your iOS game, log into the [Unity Ads Admin Panel][2] at https://unityads.unity3d.com/admin/.
+### 在Publisher Dashboard上配置已发布的 Unity Ads 游戏
+从 [Unity Ads Publisher Dashboard][2] 来配置相应的游戏.
 
 #### Adding Your Game
-First, you need to register your game in the [Unity Ads Admin Panel][2]. For this, you need the iTunes application ID or the iTunes URL for your application. For example:
+您可以在 [Unity Ads Publisher Dashboard][2] 上链接已经发布的游戏. 这样做需要一个 iTunes application ID 或者 iTunes URL. 就像这样:
 
 > #### https://itunes.apple.com/us/app/fatcat-rush/id457251993?mt=8
-or
+或者
 > #### 457251993
 
-To register the game, go to the `Games` page from menu of the [Unity Ads Admin Panel][2] and click Add New Game.
 
-After the game has been successfully added, it will show up in the games listing. Click on the game to access further options. Click 'Monetizing Settings' to open up the game’s integration details. On this page, you will find the Unity Ads gameId that you need to use when calling `startWithGameId`.
-
-Here you may also change the options of the Ad Placements you want to have in your game. You can create additional placements with different settings for e.g. tracking purposes. Each placement's settings are individually adjustable.
 
 [1]: https://github.com/Applifier/unity-ads-sdk
-[2]: https://unityads.unity3d.com/admin/
+[2]: https://dashboard.unityads.unity3d.com/

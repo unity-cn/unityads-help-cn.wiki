@@ -10,110 +10,34 @@ Sort: 1
 * [Server-to-Server (S2S) Install Tracking](https://unityads.unity3d.com/help/advertising/s2s-install-tracking)
 * [Advertising Stats API](https://unityads.unity3d.com/help/advertising/stats-api)
 
-# _Self-Service User Acquisition_
-
-This document serves to help marketers quickly get started with user acquisition campaigns through Unity Ads
-
-## Outline
-* [Sign Up and Verify Account](#sign-up-and-verify-account)
-* [Add a Game](#add-a-game)
-* [Add Video Creatives](#add-video-creatives)
-* [Set Up a Campaign](#set-up-a-campaign)
-* [Submit for Moderation](#submit-for-moderation)
-
-## Sign Up and Verify Account
-The first step in getting started with Unity Ads is to create an account. You can do this by following the steps below:
-
-**Step 1:** [Create a Unity Developer Network account](https://accounts.unity3d.com/sign-up)
-
-**Step 2:** Verify your UDN account via email
-
-**Step 3:** [Sign in to the UDN](https://accounts.unity3d.com/sign-in)
-
-**Step 4:** Head over to the [Unity Ads signup page](https://unityads.unity3d.com/admin/#signup) and register for the Unity Ads service
+# _通过视频广告获取用户_
 
 
-[⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)
+## 设置一个视频广告活动
 
-## Add a Game
-The next step after creating and verifying your account is to add a game. All campaigns and creatives will be stored at the game level in the Unity Ads dashboard.
+欢迎使用 Unity Ads！建立你的第一个广告活动，利用我们这个 100% 游戏专用的视频广告网络来获得最优质的游戏玩家。
+一旦你在 my.applifier.com 上创建了一个用户帐户，您就可以准备创建第一个广告活动！请确保你已经遵照《广告活动准备事项清单》准备好了所有必需的信息和资源。一旦你满足所有要求，你就可以按照下面的步骤开始：
 
-![](http://cdn.applifier.com/files/add_game.png)
+1. 在左侧面板点击 “Acquire” 标题下的 “Campaigns” 按钮。2. 在 “Add New Game” 按钮下，点击 “Create New Campaign” 按钮。3. 输入你的游戏在 iTunes App Store 或 Google Play 应用市场的链接。如果你的游戏还未上线，你可以设置一个草稿账户用以测试并获得游戏 Game ID。当你准备正式上线时，请记得先回到此处添加游戏细节。4. 输入游戏细节后, 你的游戏将被分配一个 Game ID. 你可以在底部 Game Details 栏中 Acquire > Campaigns下找到它；现在您可以使用该 Game ID 来配置回传 URL 用以监测安装。你可以在[这里](https://unityads.unity3d.com/help/Documentation for Advertisers/Server-to-Server-Install-Tracking)获得更多有关安装监测的信息.5. 现在你已经添加了游戏，您可以创建一个围绕它的视频广告活动。进入 “Create New Campaign”，并选择所希望创建广告活动的游戏。6. 遵照广告活动创建向导，它会指导你完成设置
+	第一步 - Campaign info (广告活动信息)：你需要填入一些基本信息，如活动名称，类型，开始/结束日期，活动预算总额和每日预算上限以及监测 URL。请确认 URL 包含所有必要的参数且它不重定向至 App Store或 Google Play。更多关于转化监测设置的信息，请点击这里。
+		第二步 - Assets （资源）: 上传你的视频广告的预告片和静态结束画面图片。资源的要求如下：
+		* 一段 15-20 秒的视频广告创意	* 一张 800×600 的宣传图片：视频结束的横屏画面，各边有 100 像素的留白	* 一张 600×800 的宣传图片：视频结束的竖屏画面，顶部和底部各有 100 像素留白	* 一段 10 到 50 字符长的游戏描述文字
+	第三步 - Targeting (定向)：这里可以输入你的地理目标装置定位。如需设置出价，请联系客户服务。	第四步 - Review（审视）：审视你的配置工作确保没有遗漏资源或其他必需项。当你点击 Save 按钮后，你就创建了第一个广告活动！
 
-**Step 1:** Select "Games" from the left-hand side of the dashboard
-
-**Step 2:** Hit "Add New Game" to begin the process of adding your game
-
-**Step 3:** Select which platform your game is live on and input your game's store URL. Then, scrape the app store using the "Look Up Application" button
-
-![](http://cdn.applifier.com/files/add_game_2.png)
-
-**Step 4:** Review your game's information, then select the appropriate COPPA targeting for your game and hit "Continue"
-
-[⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)
-
-## Add Video Creatives
-After you've added your game, the next step in starting a UA campaign will be to add the creative assets. These are the videos and end cards that will be shown when the campaigns have begun.
-
-**Step 1:** Head into the game you just added. To do this, select "Games" from the left-hand side of the dashboard, select the game by clicking on the game name, and then head over to the "Ad Creatives"  
-
-![](http://cdn.applifier.com/files/add_creative.png)
-
-**Step 2:** By default, we create an empty creative pack for you. Select this creative pack by clicking on "Video Creative Packs"
-
-**Step 3:** Once you're inside of the default creative pack, you can drag and drop your video and end cards into their respective field. For more information on our creative specs, check out the [Video Creative Documentation](https://github.com/Applifier/unity-ads/wiki/Campaign-Creatives-for-video-ads). Make sure to save your creative pack after everything has uploaded properly (you'll see "Asset uploaded successfully")
+请点击[这里](https://unityads.unity3d.com/help/Documentation for Advertisers/Campaign-Creatives-for-video-ads)查看更多关于创意要求的细节.
+7. 现在你已经创建了广告活动，请及时联系客户服务（adops@unity3d.com）来进行审查和调整。与此同时，他们还将进行安装监测的测试以确保所有安装的信息正确地回传。一旦你的广告活动满足了这些标准，就会上线运营，你就能够开始获取玩家。
 
 
 
 [⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)
 
-## Set Up a Campaign
-Now that you've added your game to the dashboard and creatives to your game, its time to set up a new campaign.
 
-![](http://cdn.applifier.com/files/add_campaign.png)
 
-**Step 1:** Head back into your game, but this time select "Ad Campaigns", then select "+ Create a Campaign Now" and go through the campaign set up process:
 
-**Campaign Name:** The name of your campaign (required)
+## 监视你的广告活动
 
-**Ad Type:** The type of ad you'd like to run on our network (required - only video ads available at this time)
+现在你已经建立了第一个广告活动，你还可以使用控制面板里的工具来维护和更新您的广告活动。类似于创建活动的流程，广告活动上线后，可以对它做以下改动：
 
-**Campaign Type:** The payment method you'd like to use for this campaign
-
-* CPI - Cost per Install. You will only be charged when a user installs your app (recommended)
-
-* CPV - Cost per Completed View. You will be charged every time a user completely watches one of your video ads
-
-**Budget Type:** The type of budget you'd like to use for this campaign
-
-* Single budget - this budget input will only be used for this campaign
-
-* Shared budget - you can use this option if you wanted more than one campaign to share a single budget
-
-**Scheduling:** The start and end date that you want to run your campaign for. By default, there won't be an end date
-
-**Creatives Pack:** This is the video that will run on this specific campaign. You can select "Change" to change to a different creative pack. Keep in mind that you'll only see one creative pack by default, unless you've added more than one creative pack.
-
-**Countries and Prices:** In this section, you can change the countries that you want this campaign to target, as well as set the prices for each of those countries. First, click on "Change", which will open up the expanded targeting window.
-![](http://cdn.applifier.com/files/countries_and_prices.png)
-
-Search the country you want to target by using the "Type country to search" box and hit enter to add that country to the targeting list. You can then change the bid by clicking on the country code box. This will bring up a pop-up window where you can change the bid. Hit "OK" to save the bid for that country.
-
-**Targeting:**
-![](http://cdn.applifier.com/files/targeting.png)
-
-* Operating System Targeting: The minimum and maximum Operating System targeting parameter allows you to target a specific range of operating systems
-
-* Device Targeting: The device targeting section allows you to target a series of devices (iPad, iPhone, iPad) or a specific device (iPhone 6, iPad Mini 3). This granular targeting is only available on iOS, but will be coming to Android in the near future. Android targeting is broken down by screen size.
-
-* Connection Targeting: This allows you to target users that are connected to WiFi or a cellular connection. If your game is above the download limits (iOS - 100mb/ Google Play - 50mb), then we suggest targeting WiFi only, as users on cellular wouldn't be able to download your game (which lowers conversion rates and makes you less competitive in our network).
-
-**Third Party Tracking Url:** This is where you will input your tracking URL. This is required for all campaigns that do not have the Unity Ads SDK integrated. For more information on how to set up tracking links, please check out our [S2S Install Tracking](http://unityads.unity3d.com/help/Documentation%20for%20Advertisers/Server-to-Server-Install-Tracking).
-
-[⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)
-## Submit For Moderation
-
-Once your campaign has been completely set up, you'll be able to submit it for moderation. Save your campaign, then head to the top of the campaign's page. There you will see a "Submit for Moderation" button. Someone from the Unity Ads team will moderate your campaign within 24-48 hours.
-![](http://cdn.applifier.com/files/moderation.png)
+* 复制广告活动* 设置一个活动的结束日期* 修改活动级别的预算和每日预算上限* 更新视频和静态图像资源* 更新监测链接* 添加新的地域定向设置* 调整设备/操作系统的目标
 
 [⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)
