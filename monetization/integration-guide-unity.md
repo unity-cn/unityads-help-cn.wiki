@@ -4,28 +4,28 @@ Description: A guide to integrating Unity Ads in Unity
 Sort: 15  
 */
 
-## Outline
+## 大纲
 
-* [Quick Start](#quick-start)
-* [Setup and Initialization](#setup-and-initialization)
-  * [Using the Services Window](#using-the-services-window)
-  * [Using the Asset Package](#using-the-asset-package)
-  * [Using Test Mode](#using-test-mode)
-* [Showing an Ad Placement](#showing-an-ad-placement)
-* [Showing a Rewarded Ad Placement](#showing-a-rewarded-ad-placement)
-* [Using Server-to-Server Redeem Callbacks](#using-server-to-server-redeem-callbacks)
-* [Scripting API Reference](#scripting-api-reference)
-* [Additional Resources](#additional-resources)
+* [快速启动](#quick-start)
+* [设置和初始化](#setup-and-initialization)
+  * [使用服务面板(Services Window)](#using-the-services-window)
+  * [使用Unity Asset Package](#using-the-asset-package)
+  * [使用测试模式(Test Mode)](#using-test-mode)
+* [显示广告位(Ad Placement)](#showing-an-ad-placement)
+* [显示一个奖励式广告位(Rewarded Ad Placement)](#showing-a-rewarded-ad-placement)
+* [Unity脚本文档](#scripting-api-reference)
+* [其他资料](#additional-resources)
 
-## Quick Start
+## 快速启动
 
-Before going into too much detail, let's start off with a simple integration example. Every Unity Ads integration boils down to just 3 basic steps:
+在深入很细之前, 我们先从简单的集成例子开始.
+Before going into too much detail, let's start off with a simple integration example. Unity Ads 集成一般需要以下3步:
 
-1. Setup and initialization.
-2. Verify ads are ready.
-3. Show an ad.
+1. 初始化.
+2. 检查广告准备好了.
+3. 展示广告.
 
-The following example initializes Unity Ads on Start, and shows the _default_ ad placement when ready. If the Ads service is enabled in the Services window, Unity will initialize Unity Ads for you instead. The rest of the example is the same, regardless of whether you are using the Services window or the Unity Ads asset package.
+下边的例子在 Start 方法里初始化了 Unity Ads, Ready之后显示了 默认的 (_default_)广告位 ( placement ). 如果Unity Ads 是从 Services window 开启来集成的, 那么Unity Ads会自动初始化. 其他的地方都是一样的.
 
 **C# Example – ShowAdOnStart.cs**
 
@@ -91,30 +91,30 @@ function Start () : IEnumerator
 }
 ```
 
-Now let's take a closer look at the Unity Ads integration.
+接下来我们细致的看一下集成步骤 Unity Ads.
 
-## Setup and Initialization
+## 设置和初始化
 
-There are two options available for integrating Unity Ads in Unity:
+有2种方式可以集成Unity Ads:
 
-* [**Using the Services Window** (available in Unity 5.2 and Later)](#using-the-services-window)
-* [**Using the Asset Package** (compatible with Unity 4.3 and Later)](#using-the-asset-package)
+* [**使用服务面板(Services Window)** , 可用于Unity 5.2 及之后的版本](#using-the-services-window)
+* [**使用 Asset Package** (可用于 Unity 4.3 及之后的版本)](#using-the-asset-package)
 
-As of Unity 5.2, the Unity Ads API is now included as part of the Unity engine. One of the benefits of having Unity Ads in-engine is that it significantly simplifies the setup and initialization process, getting you up and running faster.
+自从Unity 5.2开始, Unity Ads 的 API 已经作为引擎的一部分了. 这样最大的好处是大大的减少了配置和初始化的流程, 让开发者启动的更快.
 
-However, if you decide not to use the Services window, you still have the option of using the Unity Ads asset package in Unity 5.2 and later. The Unity Ads asset package is compatible with Unity 4.3 and later.
+但是如果不希望使用Services面板, 开发者仍然可以使用Unity Asset Package, 从4.3到最新版全都可以使用这种方式.
 
 [⇧ Back to top](#outline)
 
-### Using the Services Window
+### 使用服务面板 Services Window
 
-This section covers how to setup and enable Unity Ads using the Services window in Unity 5.2 and later.
+这一节中讲述了在Unity 5.2及之后的版本中, 如何使用Services面板配置和开启Unity Ads.
 
-> _**Note:** When enabled through the Services window, the in-engine version of Unity Ads will conflict with any assets that have been imported from the Unity Ads asset package._
+> _**注意:** 在开启了Service的时候, 引擎内置的Unity Ads会和导入的资源包冲突._
 >
-> _If you already have Unity Ads integrated in your project using the Unity Ads asset package, and are upgrading to Unity 5.2 or later, or planning to use Unity Ads through the Services window, you will need to delete any assets that were previously imported from the Unity Ads asset package._
+> _如果开发者之前已经使用资源包的方式集成了Unity Ads, 那么在开启Service之前, 需要先删掉资源包导进来的所有文件._
 >
-> _These assets can be found in the following locations:_
+> _资源包导进来的文件在以下几个地方:_
 >
 > * _Plugins/Android/unityads_
 > * _Plugins/iOS/UnityAds.bundle_
@@ -124,37 +124,37 @@ This section covers how to setup and enable Unity Ads using the Services window 
 > * _StandardAssets/Editor/UnityAds_
 > * _StandardAssets/UnityAds_
 >
-> _One easy solution is to use the [Package Uninstaller][1], available for free through the Asset Store._
+> _还有一个简单的方法是使用 [Package Uninstaller][1], 截止到最后更新文档的时候, 它还是免费的._
 
-To get started with your Unity Ads integration, follow these steps to setup and enable Unity Ads using the Services window.
+下面开始介绍如何开启Unity Ads Service啦.
 
-**Step 1:** Set the **Platform** to either iOS or Android.
+**Step 1:** 设置 **Platform** 到iOS或者Android以保证广告功能可以正常测试.
 
-1. Select **File > Build Settings...** from the Unity menu.
-2. Select iOS or Android from the **Platform** list.
-3. Select **Switch Platform**.
+1. 从Menu里选择 **File > Build Settings...** .
+2. 从 **平台列表(Platform)** 里选择iOS或者Android.
+3. 选择 **Switch Platform**.
 
-**Step 2:** Enable Unity Ads through the Services window.
+**Step 2:** 从 Services 面板开启Unity Ads.
 
-1. Select **Window > Services** to open the Services window.
-2. Select the **Ads** service to configure settings.
-3. Select the toggle switch to enable Ads (upper-right of Ads in the Services window).
-4. Indicate whether your game is designed specifically for children under the age of 13, or not.
-5. Select **Save Changes** to finish the setup.
+1. 选择 **Window > Services** 开启 Services 面板.
+2. 选择 **Ads** service 进行设置.
+3. 点击开关来开启 Ads.
+4. 选择这是否是一个特别为13岁一下儿童设计的游戏(通常都不是).
+5. 选择 **Save Changes** 来完成设置.
 
-> _When you indicate whether your game is designed for children under the age of 13, ads will not be behaviorally targeted to users in your game. Behavioral targeting can yield higher eCPMs by showing ads that are more relevant to users, but its use is prohibited with users under the age of 13 due to [COPPA][2] regulations._
+> _[COPPA][2] 是美国特有的设置, 并且会严重影响开发者的收入. 一般没有明确的确定自己是COPPA的, 那么并不需要选择它._
 
-With Ads enabled through the Services window, Unity Ads will automatically be initialized when the game starts. You can view the game IDs used to initialize Unity Ads under the Advanced section of Ads in the Services window.
+如果使用Services面板开启Unity Ads, 那么Unity会为开发者执行Unity Ads的初始化, 所以就不需要手工调用initialize的api了. 并且可以在Advanced下边找到Game ID.
 
-For more details, see the [Unity Ads section of the Unity Manual][5]. To continue with the integration, skip ahead to [Showing an Ad Placement](#showing-an-ad-placement). Also, be sure to review the section on [Using Test Mode](#using-test-mode).
 
-#### Need to disable auto initialization on startup?
+更多细节可以参考[Unity引擎文档中的Unity Ads章节][5]. 关于如何显示广告位, 可跳到 [Showing an Ad Placement](#showing-an-ad-placement) 或者 [Using Test Mode](#using-test-mode).
 
-If your application design demands more control over when Unity Ads is initialized, you can disable automatic initialization using an editor script.
+#### 如何关掉自动初始化(initialization)?
 
-Please keep in mind though, you should initialize Unity Ads early enough in your game to allow the first video ad to be cached. Providing a minute or two under good network conditions should be sufficient time to initialize Unity Ads and cache the first ad. Also, if you are initializing more than one third-party SDK at the same time, you may need to allow for more time under the additional overhead and shared bandwidth.
+需要注意的是, 大多数时候你需要尽早的初始化Unity Ads. 在网络好的环境下, 一两分钟就可以了. 但如果您使用多家SDK的话, 可能就需要更早了. 
 
-To disable the initialization of Unity Ads on startup, create a new C# script called _UnityAdsBuildProcessor_, and place it within the Editor folder in your project. Then copy the following code into the script:
+
+在Editor目录下创建一个名为 _UnityAdsBuildProcessor_ 的C#脚本, 并赋予如下代码:
 
 ```csharp
 using UnityEditor;
@@ -172,43 +172,34 @@ public class UnityAdsBuildProcessor : Editor
 }
 ```
 
-This script will execute just prior to playing the game in editor, and before generating builds. With this script, Unity Ads will be _enabled_ and available to use, but will not automatically be initialized when the game starts.
-
-To manually initialize Unity Ads, follow Step 3 through Step 6 under the following section for [Using the Asset Package](#using-the-asset-package).
-
 [⇧ Back to top](#outline)
 
-### Using the Asset Package
+### 使用Unity Ads资源包 ( Asset Package )
 
-This section covers how to setup and initialize Unity Ads using the Unity Ads asset package in Unity 4.3 and later.
+这一节中讲述了在Unity 4.3开始的版本中, 如何使用资源包来配置和初始化 Unity Ads
 
-> _**Note:** If you are using Unity 5.2 or later, you can still use the Unity Ads asset package for Unity Ads integrations. However, we do strongly recommend using the in-engine version of Unity Ads by enabling Unity Ads through the Services window instead._
->
-> _Unity Ads must remain disabled in the Services window if you choose to continue using the Unity Ads asset package in Unity 5.2 or later._
 
-To get started with your Unity Ads integration, follow these steps to setup and initialize Unity Ads using the Unity Ads asset package.
+> _**注意:** 如果想要使用资源包的话, Services面板中的Unity Ads必须保证是关闭的._
 
-**Step 1:** Set the Platform to either iOS or Android.
 
-1. Select **File > Build Settings...** from the Unity menu.
-1. Select iOS or Android from the **Platform** list.
-1. Select **Switch Platform**.
+**Step 1:** 将平台设置为iOS或者Android.
 
-**Step 2:** Download and import the [Unity Ads asset package][1].
+1. 从Menu中选择 **File > Build Settings...** .
+2. 从 **Platform** 中选择iOS或者Android.
+3. 选择 **Switch Platform**.
 
-**Step 3:** Create a new GameObject called _UnityAdsExample_.
+**Step 2:** 下载并导入 [Unity Ads 资源包 ( asset package )][1].
 
-1. Select **GameObject > Create Empty** from the Unity menu.
-1. Locate the new GameObject in the Hierarchy window.
-1. Right-click on the GameObject and select **Rename**.
-1. Enter _UnityAdsExample_ and press the return key.
+**Step 3:** 创建一个名 _UnityAdsExample_ 的 GameObject.
 
-**Step 4:** Create a new C# script called _UnityAdsExample_.
+1. 从Menu中选择 **GameObject > Create Empty** .
+1. 在 Hierarchy 窗口中找到 GameObject.
+1. 右键选择这个 GameObject 选择 **Rename** 将它重命名为 _UnityAdsExample_.
 
-1. Select **Assets > Create > C# Script** from the Unity menu.
-1. Enter _UnityAdsExample_ as the name and press the return key.
-1. Right-click the script and select **Open** to begin editing it.
-1. Copy the following example code into the script:
+**Step 4:** 创建一个名为 _UnityAdsExample_ 的C#脚本.
+
+1. 从Menu选择 **Assets > Create > C# Script** 创建名为 _UnityAdsExample_ 的脚本.
+1. 打开脚本赋予如下代码:
 
 **C# Example – UnityAdsExample.cs**
 
@@ -232,23 +223,20 @@ public class UnityAdsExample : MonoBehaviour
 }
 ```
 
-**Step 5:** Add the script to the _UnityAdsExample_ GameObject.
+**Step 5:** 把脚本加到 _UnityAdsExample_ GameObject 上.
 
-1. Select the _UnityAdsExample_ GameObject in the Hierarchy window.
-1. Select **Component > Scripts > Unity Ads Example** from the Unity menu.
+1. 从Hierarchy窗口选择 _UnityAdsExample_ GameObject.
+1. 从Menu选择 **Component > Scripts > Unity Ads Example**.
 
-**Step 6:** With the GameObject selected, set the Game ID field in the Inspector window.
+**Step 6:** 在 Inspector 窗口中设置 Game ID.
 
-> _If you don't know what your Game ID is, you can find it in the list of platforms for your project in the [Unity Ads dashboard][3]._
->
-> _If you are still using the [old Unity Ads admin][4], you can find your Game IDs listed under the [Games section][11] of the admin._
+> _如果您不知道Game ID, 可以在 [Unity Ads dashboard][3] 的 platforms 列表里找到._
 
-#### Improving the UnityAdsExample
+#### 优化这个例子 UnityAdsExample
 
-Let's expand on the initial example by adding support for the following:
-
-* Game ID fields for both iOS and Android.
-* An option to enable Test Mode for Unity Ads.
+下面这段代码针对之前的做了一点点优化:
+* 同时支持 iOS 和 Android 的Game ID.
+* 一个 Test Mode 开关选项.
 
 **C# Example – UnityAdsExample.cs**
 
@@ -260,7 +248,7 @@ using UnityEngine.Advertisements;
 public class UnityAdsExample : MonoBehaviour
 {
 	// Serialize private fields
-	//  instead of making them public.
+	// instead of making them public.
 	[SerializeField] string iosGameId;
 	[SerializeField] string androidGameId;
 	[SerializeField] bool enableTestMode;
@@ -292,27 +280,26 @@ public class UnityAdsExample : MonoBehaviour
 
 [⇧ Back to top](#outline)
 
-### Using Test Mode
+### 使用测试模式 ( Test Mode )
 
-We strongly recommend enabling Test Mode for Unity Ads during development. While this option is enabled, only test ads will be shown in game. Test ads are not limited to the standard limit of 25 ads per day, and will not affect stats or accidentally generate revenue when clicked on, which is ideal for testing.
+我们强烈建议在开发时候使用测试模式( Test Mode ).
+在开启测试模式的情况下, 开发者只能看到测试广告, 这样不会受到每天25个广告的限制.
 
-> _**Please be aware that you are prohibited under the [Unity Ads Terms of Service][102] agreement from generating impressions or installs by clicking on ads within your own game. Doing so will put you at risk of being banned from the Unity Ads network for attempted fraud. As a precaution, it is best to leave Test Mode enabled during development and while testing Unity Ads.**_
+> _**请注意, 根据 [Unity Ads Terms of Service agreement][102] 我们不允许从自己的游戏里产生impression或者点击量. 如果通过自己的游戏产生了impression或者点击的话, 您可能会有被认作是有欺诈行为开发者或玩家. 所以从这个角度, 我们也非常建议在开发和测试的时候开启测试模式.**_
 
-If you are using the Services window in Unity 5.2 or later, Test Mode for Unity Ads will be enabled by default. You can enable or disable this option under Settings for Ads in the Services window.
+如果您使用Unity 5.2并且在使用Services面板, 俺么测试模式是默认开启的. 您可以在Services面板中的Settings选项里进行开关.
 
-If you are initializing Unity Ads using the `Advertisement.Initialize` method instead, Test Mode can be set by passing a boolean value as the second parameter to the method. Please see the [Scripting API][12] for further details.
+在使用`Advertisement.Initialize`进行初始化的时候, 也可以通过传入一个布尔参数来在api级别进行设置  .
 
-When you get ready to publish your game, Test Ads should be disabled. You can either disable it in Unity before creating your submission build, or you can disable it from the [Unity Ads dashboard][3] under under the Settings tab of each platform in your project.
-
-If you are still using the [old Unity Ads admin][4], the Test Mode settings can be found under the Monetization Settings tab of your game profile.
+在准备发布游戏的时候, 测试模式应该关掉. 开发者既可以在发布前关掉, 也可以在发布后从[Unity Ads dashboard][3] 强制关掉. 强制开关在每个游戏的 Settings 里.
 
 [⇧ Back to top](#outline)
 
-## Showing an Ad Placement
+## 如何展示广告位 ( Ad Placement )
 
-This section covers how to simply show an ad placement.
+这一节讲解了如何展示一个简单的广告位.
 
-Create a new C# script called _UnityAdsButton_, and add it to a new GameObject in your scene. Then copy the following code into the script:
+创建一个名为 _UnityAdsButton_ 的脚本, 把它放到一个新建的 GameObject 并赋予如下脚本代码:
 
 **C# Example – UnityAdsButton.cs**
 
@@ -337,11 +324,11 @@ public class UnityAdsButton : MonoBehaviour
 
 [⇧ Back to top](#outline)
 
-## Showing a Rewarded Ad Placement
+## 展示奖励式广告位 ( Ad Placement )
 
-This section covers how to show a rewarded ad placement, and handle the show result.
+这一节讲解了如何添加展示一个奖励式视频广告.
 
-Create a new C# script called _UnityAdsRewardedButton_, and add it to a new GameObject in your scene. Then copy the following code into the script:
+创建一个名为 _UnityAdsRewardedButton_ 的脚本, 把它放到一个新建的 GameObject 并赋予如下代码:
 
 **C# Example – UnityAdsRewardedButton.cs**
 
@@ -390,15 +377,8 @@ public class UnityAdsRewardedButton : MonoBehaviour
 
 [⇧ Back to top](#outline)
 
-## Using Server-to-Server Redeem Callbacks
 
-See the [Server-to-Server Redeem Callbacks][103] page for more details.
-
-[⇧ Back to top](#outline)
-
-## Scripting API Reference
-
-See the Unity Scripting API for Unity Ads:
+## API 文档
 
 * Classes
   * [UnityEngine.Advertisements.Advertisement][6]
@@ -407,15 +387,11 @@ See the Unity Scripting API for Unity Ads:
   * [UnityEngine.Advertisements.Advertisement.DebugLevel][8]
   * [UnityEngine.Advertisements.ShowResult][9]
 
-See the following class to edit the Services window settings for Unity Ads:
-
-* [UnityEditor.Advertisements.AdvertisementSettings][10]
-
 [⇧ Back to top](#outline)
 
-## Additional Resources
+## 其他资源
 
-See the [Resources page][101] for demos, downloads, support, and more.
+例子, 支持和其他信息可查看 [Resources 页面][101] 
 
 [⇧ Back to top](#outline)
 
