@@ -3,7 +3,8 @@
 ## 头条
 * [欢迎使用 Unity Ads！](index)
 * [Unity Developer Network 账号转移](account-migration-notice)
-* [开发者简易手册](https://oc.unity3d.com/index.php/s/0CmeEWZnVujzxGe)制作完成
+* [开发者简易手册](https://oc.unity3d.com/index.php/s/0CmeEWZnVujzxGe) 制作完成
+* [广告主简易手册](https://oc.unity3d.com/index.php/s/oxH6kslKw4ClfQ7) 制作完成
 
 ## 欢迎使用 Unity Ads！
 * [欢迎使用 Unity Ads！](index)
@@ -21,7 +22,7 @@
 
 ## Unity Ads 广告主展示广告指导
 
-* [广告制作方法](https://oc.unity3d.com/index.php/s/oxH6kslKw4ClfQ7)
+* [广告主简易手册](https://oc.unity3d.com/index.php/s/oxH6kslKw4ClfQ7)
 
 ## 常见问题（FAQ）
 
