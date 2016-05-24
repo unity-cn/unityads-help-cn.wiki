@@ -3,7 +3,7 @@
 ## 头条
 * [欢迎使用 Unity Ads！](index)
 * [Unity Developer Network 账号转移](account-migration-notice)
-* [合同书（ IO ）的写法](IO)
+* [开发者简易手册](https://oc.unity3d.com/index.php/s/0CmeEWZnVujzxGe)制作完成
 
 ## 欢迎使用 Unity Ads！
 * [欢迎使用 Unity Ads！](index)
@@ -21,22 +21,12 @@
 
 ## Unity Ads 广告主展示广告指导
 
-* [广告制作方法](https://oc.unity3d.com/index.php/s/ocI17JeNycP68Ll)
-* [基本素材](campaign-design-guide)
-* [Campaign优化](campaign-optomization)
-* [SDK Install Tracking 安装追踪](sdk-install-tracking)
-* [S2S Install Tracking 服务器到服务器端安装追踪](s2s-install-tracking)
-* [广告统计API](adv-stats-api)
-* [常见FAQ](https://github.com/unity-cn/unityads-help-cn/wiki/general-faq-jp)
-* [合同书（ IO ）](IO)
+* [广告制作方法](https://oc.unity3d.com/index.php/s/oxH6kslKw4ClfQ7)
 
 ## 常见问题（FAQ）
 
-* [综合 FAQ](综合 FAQ)
-* [收益相关 FAQ](收益相关 FAQ)
-* [支付相关 FAQ](支付相关 FAQ)
-* [广告相关 FAQ](广告相关 FAQ)
-* [Campaign相关 FAQ](general-faq-jp)
+* [综合 FAQ](general)
+* [流量变现相关 FAQ](monetization)
 
 
 ## 其他
@@ -45,10 +35,10 @@
 
 ## 联系方式
 
-* [Privacy policy](Privacy policy)
-* [Terms of service - Advertisers](TOS Advertisers)
-* [Terms of service - Ads publishers](TOS Ads publishers)
+* [Privacy policy](privacy)
+* [Terms of service - Advertisers](terms-advertiser)
+* [Terms of service - Ads publishers](terms-publisher)
 
 ## 查询
 
-* [联系方式](联系方式)
+* [联系方式](contact)
