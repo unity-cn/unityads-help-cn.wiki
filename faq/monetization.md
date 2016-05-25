@@ -3,68 +3,60 @@ Title: Monetization FAQs
 Sort: 2  
 */
 
-#### Integration FAQs
+#### 集成 FAQ
 
-* [Which version of Unity should I be using?](#which-version-of-unity-should-i-be-using-)
-* [Which game engines or frameworks are supported?](#which-game-engines-or-frameworks-are-supported-)
+* [我应该使用哪个版本的Unity呢?](#which-version-of-unity-should-i-be-using-)
 * [Which platforms are supported by Unity Ads?](general#which-platforms-are-supported-with-unity-ads-)
-* [Why am I not able to see any ads in game?](#why-am-i-not-able-to-see-any-ads-in-game-)
-* [Why am I only seeing 2 or 3 ads at a time?](#why-am-i-only-seeing-2-or-3-ads-at-a-time-)
-* [What are some games that currently use Unity Ads?](#what-are-some-games-that-currently-use-unity-ads-)
-* [Is it possible to block certain types of ads from my game?](#is-it-possible-to-block-certain-types-of-ads-from-my-game-)
-* [Is it possible to block ads from certain developers?](#is-it-possible-to-block-ads-from-certain-developers-)
-* [Can the daily number of available ads be limited?](#can-the-daily-number-of-available-ads-be-limited-)
-* [Can Unity Ads be implemented through mediation?](#can-unity-ads-be-implemented-through-mediation-)
+* [为什么我的游戏里看不到广告呢?](#why-am-i-not-able-to-see-any-ads-in-game-)
+* [为什么我只能看到2, 3个广告呢?](#why-am-i-only-seeing-2-or-3-ads-at-a-time-)
+* [正在使用 Unity Ads 的游戏例子?](#what-are-some-games-that-currently-use-unity-ads-)
+* [能否从我的游戏中阻止某种特定类型游戏的广告?](#is-it-possible-to-block-certain-types-of-ads-from-my-game-)
+* [能否阻止特定开发者?](#is-it-possible-to-block-ads-from-certain-developers-)
 
-#### Stats FAQs
+#### 数据 FAQ
 
-* [What do the fields in the monetization stat reports mean?](#what-do-the-fields-in-the-monetization-stat-reports-mean-)
-* [Is it possible to have impressions, but have 0 _ad requests_?](#is-it-possible-to-have-impressions-but-have-0-_ad-requests_-)
-* [Is it possible to automatically generate stat reports?](#is-it-possible-to-automatically-generate-stat-reports-)
-* [How often are monetization stats updated?](#how-often-are-monetization-stats-updated-)
+* [有没有可能有 impression, _ad requests_ 却是0?](#is-it-possible-to-have-impressions-but-have-0-_ad-requests_-)
+* [是否可能让它自动生成统计报告?](#is-it-possible-to-automatically-generate-stat-reports-)
+* [统计数据多久更新一次呢?](#how-often-are-monetization-stats-updated-)
 
-#### Revenue FAQs
+#### 收入 FAQ
 
-* [Why am I not seeing any revenue, even with 100 impressions?](#why-am-i-not-seeing-any-revenue-even-with-100-impressions-)
-* [Is revenue earned by completed views, or based on installs?](#is-revenue-earned-by-completed-views-or-based-on-installs-)
-* [How much money can I expect to make with my game?](#how-much-money-can-i-expect-to-make-with-my-game-)
+* [为什么我都有了100 impression 了却还是没有任何收入呢?](#why-am-i-not-seeing-any-revenue-even-with-100-impressions-)
+* [收入是根据广告完整观看的量, 还是游戏安装的量?](#is-revenue-earned-by-completed-views-or-based-on-installs-)
+* [我的游戏能赚多少钱?](#how-much-money-can-i-expect-to-make-with-my-game-)
 
-#### Payment FAQs
+#### 付款(Unity向开发者) FAQ
 
-* [How does the payment process work?](#how-does-the-payment-process-work-)
-* [Can you send payments to my PayPal account?](#can-you-send-payments-to-my-paypal-account-)
-* [What information is required in the invoice?](#what-information-is-required-in-the-invoice-)
-* [Can I be paid as an individual instead of as a comnpany?](#can-i-be-paid-as-an-individual-instead-of-as-a-comnpany-)
-* [Do I need to pay taxes on payments as an individual?](#do-i-need-to-pay-taxes-on-payments-as-an-individual-)
-* [Do I need to provide a VAT number?](#do-i-need-to-provide-a-vat-number-)
-* [When can I expect to be paid?](#when-can-i-expect-to-be-paid-)
-* [My earnings balance was deducted by the amount invoiced, but I have yet to receive payment. What is the reason for this?](#my-earnings-balance-was-deducted-by-the-amount-invoiced-but-i-have-yet-to-receive-payment-what-is-the-reason-for-this-)
+* [付款流程是什么样的?](#how-does-the-payment-process-work-)
+* [可以付到我的贝宝(PayPal)或者支付宝账户吗?](#can-you-send-payments-to-my-paypal-account-)
+* [发票上哪些信息是必须的?](#what-information-is-required-in-the-invoice-)
+* [我是个人, 不是公司的话, 也能收到支付吗?](#can-i-be-paid-as-an-individual-instead-of-as-a-comnpany-)
+* [作为个人, 我需要付税费吗?](#do-i-need-to-pay-taxes-on-payments-as-an-individual-)
+* [我需要提供VAT号码吗?](#do-i-need-to-provide-a-vat-number-)
+* [我多久才能收到付款?](#when-can-i-expect-to-be-paid-)
+* [我的收入已经被减掉了, 但我还是没收到给我的打款呀. 可能是什么原因呢?](#my-earnings-balance-was-deducted-by-the-amount-invoiced-but-i-have-yet-to-receive-payment-what-is-the-reason-for-this-)
 
 ----
 
-#### Which version of Unity should I be using?
+#### 我应该使用哪个版本的Unity呢?
 
-Unity Ads supports all licensed versions of Unity alike. We always recommend using the [latest release][1] or [patch release][2] version of Unity. However, we advise against using Unity Ads with beta releases of Unity since they can be unstable.
+建议使用最新的稳定版.
 
-If you're using Unity 5.2 or later, it's strongly recommend that you use the in-engine version of Unity Ads through the [Services window in Unity][3].
+如果您使用 Unity 5.2 或者之后的版本, 建议使用引擎内 [Services window in Unity][3].
 
-If for whatever reason you prefer not to use the Services window, you can still use the latest [Unity Ads asset package][4] instead, available for free through the Unity Asset Store. The Unity Ads asset package supports Unity 4.3 and later.
+如果使用 Unity 4.3 及以上版本, 那么可以使用Unity资源包 [Unity Ads asset package][4] 的形式
 
-In any case, it's always recommend to use the latest version of Unity Ads.
+不管以哪种形式, 都建议使用最新的 Unity Ads.
 
-> _**Note:** Unity isn't a requirement for using Unity Ads. If you're using a different engine or framework, you can still use the Unity Ads SDK._
+> _**注意:** 在使用Unity Ads在自己的应用/游戏内展示广告的时候, Unity并不是必须的. 用户可以使用别的引擎或者平台原生的开发方式, 并使用平台SDK的方式集成Unity Ads._
 
 [⇧ Back to top](#integration-faqs)
 
 ----
 
-#### Why am I not able to see any ads in game?
+#### 为什么我的游戏里看不到广告呢?
 
-
-
-----
-
-#### Why am I only seeing 2 or 3 ads at a time?
+#### 为什么我只能看到2, 3个广告呢?
 
 Please be aware, the availability of ads is not guaranteed. This is why we provide methods to first check if ads are ready, and can be shown.
 
@@ -78,7 +70,7 @@ In any case, if the user exhausts their daily limit of 25 ads, they won't see an
 
 ----
 
-#### What are some games that currently use Unity Ads?
+#### 正在使用 Unity Ads 的游戏例子?
 
 There are many games successfully monetizing with Unity Ads. These are just a few good examples:
 * _**Crossy Road**_ ([iOS][5], [Android][6]) -- [Made with Unity][7].
@@ -91,7 +83,7 @@ There are many games successfully monetizing with Unity Ads. These are just a fe
 
 ----
 
-#### Is it possible to block certain types of ads from my game?
+#### 能否从我的游戏中阻止某种特定类型游戏的广告?
 
 You can select to filter out genres in your Unity Ads dashboard.
 
@@ -101,7 +93,7 @@ Please [contact us][100] if this feature is not available at the moment.
 
 ----
 
-#### Is it possible to block ads from certain developers?
+#### 能否阻止特定开发者?
 
 Yes you can. Contact unityads-support@unity3d.com and tell what you want to block and we will block them for you.
 
@@ -109,43 +101,7 @@ Yes you can. Contact unityads-support@unity3d.com and tell what you want to bloc
 
 ----
 
-#### Can the daily number of available ads be limited?
-
-Yes you can. Contact unityads-support@unity3d.com and we will configure this for you.
-
-[⇧ Back to top](#integration-faqs)
-
-----
-
-#### Can Unity Ads be implemented through mediation?
-
-Yes of course. Some supported are MoPub, Fyber. We have adapters ready from them in our Github.
-
-[⇧ Back to top](#integration-faqs)
-
-----
-
-#### What do the fields in the monetization stat reports mean?
-
-**Ad requests** are typically generated during SDK initialization. **Available** corresponds to responses to the number of successful **Ad Requests**. Fill rate is the number of **available** over the number of **ad reqeusts**.
-
-There are a few things to be aware of:
-
-1. The content of these **available** responses are a list of up to 25 ads.
-
-2. As long as there is at least one ad available, the response is only counted as 1 **available** for each **ad request** regardless of the number of ads available.
-
-3. For performance reasons, the reported values for **ad request** and **available** are samplings and not actual values; every 23rd **ad request** is counted and multiplied by 23 to obtain it's value, while every 13th **available** is counted and multiplied by 13 to obtain it's value. This is why you'll notice values for **ad request** as multiples of 23, and **available** as multiples of 13.
-
-4. After initialization, another **ad request** is sent to refresh the list of available ads after every 10 started.
-
-Lastly, impressions relate to **started** while completions relate to **views**. The values for **started** and **views** are actual values; they are not sampled values like those for **ad requests** and **available**.
-
-[⇧ Back to top](#stats-faqs)
-
-----
-
-#### Is it possible to have impressions, but have 0 _ad requests_?
+#### 有没有可能有 impression, _ad requests_ 却是0?
 
 Yes, and the reason for this is because **ad requests** are a sampled value.
 
@@ -155,7 +111,7 @@ Impressions are counted each time a video is **started**. Only every 23rd **ad r
 
 ----
 
-#### Is it possible to automatically generate stat reports?
+#### 是否可能让它自动生成统计报告?
 
 You can get automated reports from the Publisher admin panel to be sent to your email. Go to Reports => Automated Reports, configure the report and select the frequency and the emails to send it to.
 
@@ -163,7 +119,7 @@ You can get automated reports from the Publisher admin panel to be sent to your 
 
 ----
 
-#### How often are monetization stats updated?
+#### 统计数据多久更新一次呢?
 
 Hourly statistics are updated a few minutes after the hour and daily statistics 15 minutes past UTC midnight.
 
@@ -173,28 +129,23 @@ The report you can access on the admin panel is not realtime. Report is updated 
 
 ----
 
-#### Why am I not seeing any revenue, even with 100 impressions?
+#### 为什么我都有了100 impression 了却还是没有任何收入呢?
 
-Typically it takes 5000 impressions or more to determine the quality of the users you are sending. You will be getting revenue based on the quality your users and the impressions you are showing.
+一般来说, 5000个或者更多的 impression 才能够衡量出您的用户观看广告的质量如何, 所以5000个 impression 后才看到是后入是很正常的, 请不用担心!
 
 [⇧ Back to top](#revenue-faqs)
 
 ----
 
-#### Is revenue earned by completed views, or based on installs?
+#### 收入是根据广告完整观看的量, 还是游戏安装的量?
 
-Unity Ads generates revenue through generating views and traffic from your game, and you get paid on that.
-
-There's no "one unified way" of pre-calculating the revenue generated to you as we run different types of campaigns (with different billing points, ie. completed views, clicks or installs).
-
-Our system always selects the best (ie. in terms of money) possible campaigns for your users.
+开发者的收入是随着游戏中产生的流量和观看而产生的. 并没有固定的公式来计算是根据展示还是点击或者是安装. 我们的系统会选择对开发者来说最优的广告视频来展示给终端用户.
 
 [⇧ Back to top](#revenue-faqs)
 
-
 ----
 
-#### How much money can I expect to make with my game?
+#### 我的游戏能赚多少钱?
 
 The revenue for your game depends on many factors - which platform are you on (iOS or Android), from which country your players are from, what kind of placements you do, etc., but most important is the number of players you have.
 
@@ -204,19 +155,19 @@ Typically the revenue delivered per 1000 video starts is between 6 .. 12 USD, de
 
 ----
 
-#### How does the payment process work?
+#### 付款流程是什么样的?
 
-Unity Ads currently only offers payments by wire transfer. To request payment, you must submit an [invoice][17] to [accountspayable-fi@unity3d.com][200]. The minimum earnings balance required to submit an invoice is $100 USD.
+Unity Ads 现在只支持电汇的方式支付给开发者收入. 每次想要请求支付, 开发者需要向[accountspayable-fi@unity3d.com][200]提交一个发票, [模板在这里][17]. 最小的提交金额是 $100 USD.
 
-When you submit an invoice for the first time, you need to include your bank account information using the [Bank Info Form][18].
+在第一次提交发票的同时, 还需要包含一份[银行信息表][18].
 
-Please see the [Payment Request Documentation][19] for more details.
+更详细的信息可以查看 [支付文档(Payment Request Documentation)][19].
 
 [⇧ Back to top](#payment-faqs)
 
 ----
 
-#### Can you send payments to my PayPal account?
+#### 可以付到我的贝宝(PayPal)或者支付宝账户吗?
 
 No, unfortunately Unity Ads does not use PayPal for earnings payments at this time. However, we are working to provide additional methods of payment.
 
@@ -224,7 +175,7 @@ No, unfortunately Unity Ads does not use PayPal for earnings payments at this ti
 
 ----
 
-#### What information is required in the invoice?
+#### 发票上哪些信息是必须的?
 
 The basic things we require are listed on Unity Ads payment request instructions (see above). For payment your banking details are needed, including a proper SWIFT code. Our financial system cannot process payments to bank accounts without a SWIFT code. The items you have to present in your invoice depend on your country’s finance laws, so we can’t provide a general template. You can find many templates with search engines.
 
@@ -232,7 +183,7 @@ The basic things we require are listed on Unity Ads payment request instructions
 
 ----
 
-#### Can I be paid as an individual instead of as a company?
+#### 我是个人, 不是公司的话, 也能收到支付吗?
 
 Yes we can pay you. However we handle private persons a bit differently:
 
@@ -247,7 +198,7 @@ https://secure.applifier.com/unityads/files/UnityAds_payment_request_october.pdf
 
 ----
 
-#### Do I need to pay taxes on payments as an individual?
+#### 作为个人, 我需要付税费吗?
 
 In general, there are no taxes to be deducted from payments to companies or similar entities. However, if you are a private person, the payments are governed by tax agreements between your country and Finland.
 
@@ -261,7 +212,7 @@ You should consult your own tax office for further guidance or ask our support f
 
 ----
 
-#### Do I need to provide a VAT number?
+#### 我需要提供VAT号码吗?
 
 VAT (Value Added Tax) number is required in European Union. The local legislation in each country specifies when you need to apply for a VAT number.
 
@@ -271,7 +222,7 @@ If you do not have it, just state ”No VAT” to the field. If you have one, pl
 
 ----
 
-#### When can I expect to be paid?
+#### 我多久才能收到付款?
 
 Once you have invoiced your earnings from us, it will take 30 days for us to release the funds (upon the receipt of the invoice). Please add few business days for the wire to come through. Please send the invoices to the email address specified in this document, not to any personal email accounts. The invoices are thus recorded correctly and properly processed in our system.
 
@@ -279,7 +230,7 @@ Once you have invoiced your earnings from us, it will take 30 days for us to rel
 
 ----
 
-#### My earnings balance was deducted by the amount invoiced, but I have yet to receive payment. What is the reason for this?
+#### 我的收入已经被减掉了, 但我还是没收到给我的打款呀. 可能是什么原因呢?
 
 When you see the funds deducted from your account, you can be sure the payment has been checked, processed and moved to payment.
 

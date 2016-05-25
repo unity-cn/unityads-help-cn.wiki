@@ -3,9 +3,10 @@ Title: Monetization Stats API
 Sort: 21
 */
 
+Unity Ads 为开发者和广告主提供CSV格式的数据统计API(Statistics API, Stats API). 统计API
 Unity Ads provides an API for Publishers and Advertisers to retrieve monetization and acquisition statistics data directly in CSV format. The Unity Ads Statistics API can used to retrieve the game and campaign data for loading them up to partner's own reporting system periodically. In practice, the statistics API is a machine-to-machine interface for automatically fetching the same statistics files that have been available in the [Unity Ads Admin Panel][1].
 
-### Overview
+### 概览
 The statistics API works in two stages: First, the user performs a GET request to an authentication server which, after a successful authentication, responds with a 302 HTTP redirect message. This response contains the final URL to the statistics server.
 
 Next, when the user performs a GET request to the signed URL, the located server will respond with the requested data in CSV format in the body of the message:
