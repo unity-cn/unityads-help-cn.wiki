@@ -10,13 +10,11 @@ Sort: 2
 * [为什么我的游戏里看不到广告呢?](#why-am-i-not-able-to-see-any-ads-in-game-)
 * [为什么我只能看到2, 3个广告呢?](#why-am-i-only-seeing-2-or-3-ads-at-a-time-)
 * [正在使用 Unity Ads 的游戏例子?](#what-are-some-games-that-currently-use-unity-ads-)
-* [能否从我的游戏中阻止某种特定类型游戏的广告?](#is-it-possible-to-block-certain-types-of-ads-from-my-game-)
 * [能否阻止特定开发者?](#is-it-possible-to-block-ads-from-certain-developers-)
 
 #### 数据 FAQ
 
 * [有没有可能有 impression, _ad requests_ 却是0?](#is-it-possible-to-have-impressions-but-have-0-_ad-requests_-)
-* [是否可能让它自动生成统计报告?](#is-it-possible-to-automatically-generate-stat-reports-)
 * [统计数据多久更新一次呢?](#how-often-are-monetization-stats-updated-)
 
 #### 收入 FAQ
@@ -58,13 +56,11 @@ Sort: 2
 
 #### 为什么我只能看到2, 3个广告呢?
 
-Please be aware, the availability of ads is not guaranteed. This is why we provide methods to first check if ads are ready, and can be shown.
+我们并没法保证广告可用与否, 以及可用的广告数. 所以才需要开发者自己检查广告的可用和数量.
 
-**Users are limited by default to 25 ads per day (on a rolling 24hr basis) per app. Users are also limited to seeing the same ad only once per hour.**
+**一个玩家在一个游戏里, 一天只能看25个广告. 以24小时为轮回. 并且同一个广告在1小时内只能观看一次.**
 
-For most of Europe and North America, this typically is not an issue. In countries where fill may be somewhat limited, the effects of this can be more obvious. For instance, if there are only 12 ad campaigns available in a user's country, they will only be able to see up to 12 ad campaigns per hour.
-
-In any case, if the user exhausts their daily limit of 25 ads, they won't see any more ads until the next day. During development, it's recommended that you enable test mode to ensure you will always have test ads available.
+对于大多数欧洲和北美地区, 这些数量并不会有什么问题. 但在有些地区, 比如打广告的广告主比较少啦, 比如可能只有12家广告主每家只打了1个广告啦, 那么这个地区的玩家24小时内同一个游戏里就只能观看到12个视频了.
 
 [⇧ Back to top](#integration-faqs)
 
@@ -72,7 +68,7 @@ In any case, if the user exhausts their daily limit of 25 ads, they won't see an
 
 #### 正在使用 Unity Ads 的游戏例子?
 
-There are many games successfully monetizing with Unity Ads. These are just a few good examples:
+Unity Ads 有很多著名的成功案例. 
 * _**Crossy Road**_ ([iOS][5], [Android][6]) -- [Made with Unity][7].
 * _**Temple Run 2**_ ([iOS][8], [Android][9]) -- [Made with Unity][10].
 * _**Sonic Dash**_ ([iOS][11], [Android][12]) -- Made with Unity.
@@ -83,19 +79,9 @@ There are many games successfully monetizing with Unity Ads. These are just a fe
 
 ----
 
-#### 能否从我的游戏中阻止某种特定类型游戏的广告?
-
-You can select to filter out genres in your Unity Ads dashboard.
-
-Please [contact us][100] if this feature is not available at the moment.
-
-[⇧ Back to top](#integration-faqs)
-
-----
-
 #### 能否阻止特定开发者?
 
-Yes you can. Contact unityads-support@unity3d.com and tell what you want to block and we will block them for you.
+联系 unityads-support@unity3d.com 寻求帮助.
 
 [⇧ Back to top](#integration-faqs)
 
@@ -103,17 +89,8 @@ Yes you can. Contact unityads-support@unity3d.com and tell what you want to bloc
 
 #### 有没有可能有 impression, _ad requests_ 却是0?
 
-Yes, and the reason for this is because **ad requests** are a sampled value.
-
-Impressions are counted each time a video is **started**. Only every 23rd **ad request** is recorded due to sampling. If you have only a handful of ad requests per day, only every 13th of them is added to the statistics.
-
-[⇧ Back to top](#stats-faqs)
-
-----
-
-#### 是否可能让它自动生成统计报告?
-
-You can get automated reports from the Publisher admin panel to be sent to your email. Go to Reports => Automated Reports, configure the report and select the frequency and the emails to send it to.
+有可能的 因为**ad requests**只是采样的数据.
+每次视频**开始(started)**会产生Impression, 但只有每第23个**ad request**才会作为标本进行采样. 但在统计数据中, 却只有每第13个标本才加入了进去.
 
 [⇧ Back to top](#stats-faqs)
 
@@ -121,9 +98,7 @@ You can get automated reports from the Publisher admin panel to be sent to your 
 
 #### 统计数据多久更新一次呢?
 
-Hourly statistics are updated a few minutes after the hour and daily statistics 15 minutes past UTC midnight.
-
-The report you can access on the admin panel is not realtime. Report is updated in hourly, but the revenue information from the ads can take up to seven days to be reported back to our system.
+每小时的统计数据在每个整点的几分钟之后, 每小时的统计数据在UTC 0点的15分钟之后.
 
 [⇧ Back to top](#stats-faqs)
 
@@ -147,9 +122,10 @@ The report you can access on the admin panel is not realtime. Report is updated 
 
 #### 我的游戏能赚多少钱?
 
-The revenue for your game depends on many factors - which platform are you on (iOS or Android), from which country your players are from, what kind of placements you do, etc., but most important is the number of players you have.
+能赚多少钱取决于很多因素, 但大都是要看开发者自己. 比如发布到哪个平台上, 发布到哪个国家, 广告位设计, 以及玩家的数量等.
 
-Typically the revenue delivered per 1000 video starts is between 6 .. 12 USD, depending on the country.
+比较典型的每1000个视频收入范围在6-12美元, 不同的国家可能差别很大.
+
 
 [⇧ Back to top](#revenue-faqs)
 
@@ -169,7 +145,7 @@ Unity Ads 现在只支持电汇的方式支付给开发者收入. 每次想要�
 
 #### 可以付到我的贝宝(PayPal)或者支付宝账户吗?
 
-No, unfortunately Unity Ads does not use PayPal for earnings payments at this time. However, we are working to provide additional methods of payment.
+非常遗憾现在Unity Ads并不支持其他支付方式呢. 但我们正在积极的发展跟多的支付方式以方便开发者收款.
 
 [⇧ Back to top](#payment-faqs)
 
@@ -177,7 +153,7 @@ No, unfortunately Unity Ads does not use PayPal for earnings payments at this ti
 
 #### 发票上哪些信息是必须的?
 
-The basic things we require are listed on Unity Ads payment request instructions (see above). For payment your banking details are needed, including a proper SWIFT code. Our financial system cannot process payments to bank accounts without a SWIFT code. The items you have to present in your invoice depend on your country’s finance laws, so we can’t provide a general template. You can find many templates with search engines.
+可以参考[发票模板][17]以及[支付说明文档(Payment Request Documentation)][19]
 
 [⇧ Back to top](#payment-faqs)
 
@@ -185,13 +161,13 @@ The basic things we require are listed on Unity Ads payment request instructions
 
 #### 我是个人, 不是公司的话, 也能收到支付吗?
 
-Yes we can pay you. However we handle private persons a bit differently:
+个人和企业是平等支付的! 但支付相关的具体细节稍有不同:
 
-- When asked to enter a company name, simply enter your own name instead.
+- 在问到公司名的地方, 请输入个人的名字.
 
-- As for VAT, EU members are only required to enter a VAT number if they currently have one. If you are a EU member, you don't need to apply for a VAT number to use Unity Ads. If you do not have a VAT number, simply enter "none" in the field when prompted.
+- 如果不知道什么是VAT或者没有它的话, 就输入none. 这是个欧盟特有的税务相关的号码, 一般都该是没有的.
 
-For more information about payment requests, please review the following document:
+可以这个文档里查看更详细的说明:
 https://secure.applifier.com/unityads/files/UnityAds_payment_request_october.pdf
 
 [⇧ Back to top](#payment-faqs)
@@ -200,13 +176,11 @@ https://secure.applifier.com/unityads/files/UnityAds_payment_request_october.pdf
 
 #### 作为个人, 我需要付税费吗?
 
-In general, there are no taxes to be deducted from payments to companies or similar entities. However, if you are a private person, the payments are governed by tax agreements between your country and Finland.
+总的来说, 作为公司或类似的实体, 在付费的过程中并不应该产生任何税费. 但作为个人, 您的国家和芬兰间可能会由于一些条约而产生相应的税费等费用.
 
-These agreements are in place to reduce any possible double taxation and sets guidelines for personal taxation rules. In general, the taxes for ad income are usually between 0 and 15%, but can also go higher for certain countries.
+如果需要税率等相关信息的需要, 请向您当地的税务相关机构咨询.
 
-You should consult your own tax office for further guidance or ask our support for specific tax percentages.
-
-**We won't deduct any taxes from your payment. Handling taxes for your revenue is on your response.**
+**我们并不会在支付过程中扣除任何税费.**
 
 [⇧ Back to top](#payment-faqs)
 
@@ -214,9 +188,10 @@ You should consult your own tax office for further guidance or ask our support f
 
 #### 我需要提供VAT号码吗?
 
-VAT (Value Added Tax) number is required in European Union. The local legislation in each country specifies when you need to apply for a VAT number.
+VAT (Value Added Tax)是欧盟(European Union)需要的.
+如果没有填写”No VAT”即可. 
 
-If you do not have it, just state ”No VAT” to the field. If you have one, please state it to the corresponding field and also to each invoice in EU format.
+如果您有的话, 请在发票的指定栏里按照欧盟指定格式填写.
 
 [⇧ Back to top](#payment-faqs)
 
@@ -224,7 +199,7 @@ If you do not have it, just state ”No VAT” to the field. If you have one, pl
 
 #### 我多久才能收到付款?
 
-Once you have invoiced your earnings from us, it will take 30 days for us to release the funds (upon the receipt of the invoice). Please add few business days for the wire to come through. Please send the invoices to the email address specified in this document, not to any personal email accounts. The invoices are thus recorded correctly and properly processed in our system.
+从收到发票开始, 我们要花30天的时间来处理和付款. 之后的汇款途径中可能也会经过几个工作日的时间. 请使用[发票模板][17]并发给正确的邮箱地址[accountspayable-fi@unity3d.com][200], 这样我们的系统就能够正确的处理啦.
 
 [⇧ Back to top](#payment-faqs)
 
@@ -232,9 +207,7 @@ Once you have invoiced your earnings from us, it will take 30 days for us to rel
 
 #### 我的收入已经被减掉了, 但我还是没收到给我的打款呀. 可能是什么原因呢?
 
-When you see the funds deducted from your account, you can be sure the payment has been checked, processed and moved to payment.
-
-It does not mean the funds have been paid, it means they have been cleared. The payment date is net 30 days upon receipt of the invoice. The balance won’t necessarily change immediately after you have sent the invoice to us.
+收入被减掉是在处理向您付款过程中的一个清算步骤实现的, 这并不代表已经付款了. 从收到发票开始, 需要30天的时间来处理和付款. 之后的汇款途径中可能也需要几个工作日的时间, 所以请耐心关注您的收入不用担心.
 
 [⇧ Back to top](#payment-faqs)
 

@@ -113,6 +113,9 @@ if ( UnityAds.setZone("rewardedVideo") && UnityAds.canShow() )
 
 #### Integration Support
 如果您在集成时候遇到任何问题, 可以向 unityads-support@unity3d.com 发邮件联系技术支持寻求帮助. 技术支持是支持中文的.
+#### Android Studio 之外的 Android集成.
+我们建议使用Android Studio进行集成和开发.
+但如果受限于您的环境仍然必须使用Eclipse的话, 可以参考这个[文档](https://oc.unity3d.com/index.php/s/EpDgcH09twcasVB)
 
 [1]: http://dashboard.unityads.unity3d.com/
 [2]: https://github.com/Applifier/unity-ads-sdk
