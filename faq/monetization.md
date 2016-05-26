@@ -6,7 +6,7 @@ Sort: 2
 #### 集成 FAQ
 
 * [我应该使用哪个版本的Unity呢?](#which-version-of-unity-should-i-be-using-)
-* [Which platforms are supported by Unity Ads?](general#which-platforms-are-supported-with-unity-ads-)
+* [Unity Ads都支持什么平台?](#which-platforms-are-supported-with-unity-ads-)
 * [为什么我的游戏里看不到广告呢?](#why-am-i-not-able-to-see-any-ads-in-game-)
 * [为什么我只能看到2, 3个广告呢?](#why-am-i-only-seeing-2-or-3-ads-at-a-time-)
 * [正在使用 Unity Ads 的游戏例子?](#what-are-some-games-that-currently-use-unity-ads-)
@@ -47,6 +47,18 @@ Sort: 2
 不管以哪种形式, 都建议使用最新的 Unity Ads.
 
 > _**注意:** 在使用Unity Ads在自己的应用/游戏内展示广告的时候, Unity并不是必须的. 用户可以使用别的引擎或者平台原生的开发方式, 并使用平台SDK的方式集成Unity Ads._
+
+[⇧ Back to top](#integration-faqs)
+
+----
+
+#### Unity Ads都支持什么平台?
+
+Unity Ads 只支持 iOS and Android:
+
+* iOS 6及以后的版本
+* Android 2.3及之后的版本. 现在Android只支持 Google Play 所以在中国大陆目前还不支持Android.
+
 
 [⇧ Back to top](#integration-faqs)
 

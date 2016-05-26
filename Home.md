@@ -26,7 +26,6 @@
 
 ## 常见问题（FAQ）
 
-* [综合 FAQ](general)
 * [流量变现相关 FAQ](monetization)
 
 
