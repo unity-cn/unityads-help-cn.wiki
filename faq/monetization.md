@@ -35,7 +35,7 @@ Sort: 2
 * [我的收入已经被减掉了, 但我还是没收到给我的打款呀. 可能是什么原因呢?](#my-earnings-balance-was-deducted-by-the-amount-invoiced-but-i-have-yet-to-receive-payment-what-is-the-reason-for-this-)
 
 ----
-
+<a name="which-version-of-unity-should-i-be-using-"></a>
 #### 我应该使用哪个版本的Unity呢?
 
 建议使用最新的稳定版.
@@ -51,7 +51,7 @@ Sort: 2
 [⇧ Back to top](#integration-faqs)
 
 ----
-
+<a name="which-platforms-are-supported-with-unity-ads-"></a>
 #### Unity Ads都支持什么平台?
 
 Unity Ads 只支持 iOS and Android:
@@ -63,9 +63,9 @@ Unity Ads 只支持 iOS and Android:
 [⇧ Back to top](#integration-faqs)
 
 ----
-
+<a name="why-am-i-not-able-to-see-any-ads-in-game-"></a>
 #### 为什么我的游戏里看不到广告呢?
-
+<a name="why-am-i-only-seeing-2-or-3-ads-at-a-time-"></a>
 #### 为什么我只能看到2, 3个广告呢?
 
 我们并没法保证广告可用与否, 以及可用的广告数. 所以才需要开发者自己检查广告的可用和数量.
@@ -77,7 +77,7 @@ Unity Ads 只支持 iOS and Android:
 [⇧ Back to top](#integration-faqs)
 
 ----
-
+<a name="what-are-some-games-that-currently-use-unity-ads-"></a>
 #### 正在使用 Unity Ads 的游戏例子?
 
 Unity Ads 有很多著名的成功案例. 
@@ -90,7 +90,7 @@ Unity Ads 有很多著名的成功案例.
 [⇧ Back to top](#integration-faqs)
 
 ----
-
+<a name="is-it-possible-to-block-ads-from-certain-developers-"></a>
 #### 能否阻止特定开发者?
 
 联系 unityads-support@unity3d.com 寻求帮助.
@@ -98,7 +98,7 @@ Unity Ads 有很多著名的成功案例.
 [⇧ Back to top](#integration-faqs)
 
 ----
-
+<a name="is-it-possible-to-have-impressions-but-have-0-_ad-requests_-"></a>
 #### 有没有可能有 impression, _ad requests_ 却是0?
 
 有可能的 因为**ad requests**只是采样的数据.
@@ -107,7 +107,7 @@ Unity Ads 有很多著名的成功案例.
 [⇧ Back to top](#stats-faqs)
 
 ----
-
+<a name="how-often-are-monetization-stats-updated-"></a>
 #### 统计数据多久更新一次呢?
 
 每小时的统计数据在每个整点的几分钟之后, 每小时的统计数据在UTC 0点的15分钟之后.
@@ -115,7 +115,7 @@ Unity Ads 有很多著名的成功案例.
 [⇧ Back to top](#stats-faqs)
 
 ----
-
+<a name="why-am-i-not-seeing-any-revenue-even-with-100-impressions-"></a>
 #### 为什么我都有了100 impression 了却还是没有任何收入呢?
 
 一般来说, 5000个或者更多的 impression 才能够衡量出您的用户观看广告的质量如何, 所以5000个 impression 后才看到是后入是很正常的, 请不用担心!
@@ -123,7 +123,7 @@ Unity Ads 有很多著名的成功案例.
 [⇧ Back to top](#revenue-faqs)
 
 ----
-
+<a name="is-revenue-earned-by-completed-views-or-based-on-installs-"></a>
 #### 收入是根据广告完整观看的量, 还是游戏安装的量?
 
 开发者的收入是随着游戏中产生的流量和观看而产生的. 并没有固定的公式来计算是根据展示还是点击或者是安装. 我们的系统会选择对开发者来说最优的广告视频来展示给终端用户.
@@ -131,7 +131,7 @@ Unity Ads 有很多著名的成功案例.
 [⇧ Back to top](#revenue-faqs)
 
 ----
-
+<a name="how-much-money-can-i-expect-to-make-with-my-game-"></a>
 #### 我的游戏能赚多少钱?
 
 能赚多少钱取决于很多因素, 但大都是要看开发者自己. 比如发布到哪个平台上, 发布到哪个国家, 广告位设计, 以及玩家的数量等.
@@ -142,7 +142,7 @@ Unity Ads 有很多著名的成功案例.
 [⇧ Back to top](#revenue-faqs)
 
 ----
-
+<a name="how-does-the-payment-process-work-"></a>
 #### 付款流程是什么样的?
 
 Unity Ads 现在只支持电汇的方式支付给开发者收入. 每次想要请求支付, 开发者需要向[accountspayable-fi@unity3d.com][200]提交一个发票, [模板在这里][17]. 最小的提交金额是 $100 USD.
@@ -154,7 +154,7 @@ Unity Ads 现在只支持电汇的方式支付给开发者收入. 每次想要�
 [⇧ Back to top](#payment-faqs)
 
 ----
-
+<a name="can-you-send-payments-to-my-paypal-account-"></a>
 #### 可以付到我的贝宝(PayPal)或者支付宝账户吗?
 
 非常遗憾现在Unity Ads并不支持其他支付方式呢. 但我们正在积极的发展跟多的支付方式以方便开发者收款.
@@ -162,7 +162,7 @@ Unity Ads 现在只支持电汇的方式支付给开发者收入. 每次想要�
 [⇧ Back to top](#payment-faqs)
 
 ----
-
+<a name="what-information-is-required-in-the-invoice-"></a>
 #### 发票上哪些信息是必须的?
 
 可以参考[发票模板][17]以及[支付说明文档(Payment Request Documentation)][19]
@@ -170,7 +170,7 @@ Unity Ads 现在只支持电汇的方式支付给开发者收入. 每次想要�
 [⇧ Back to top](#payment-faqs)
 
 ----
-
+<a name="can-i-be-paid-as-an-individual-instead-of-as-a-comnpany-"></a>
 #### 我是个人, 不是公司的话, 也能收到支付吗?
 
 个人和企业是平等支付的! 但支付相关的具体细节稍有不同:
@@ -185,7 +185,7 @@ https://secure.applifier.com/unityads/files/UnityAds_payment_request_october.pdf
 [⇧ Back to top](#payment-faqs)
 
 ----
-
+<a name="do-i-need-to-pay-taxes-on-payments-as-an-individual-"></a>
 #### 作为个人, 我需要付税费吗?
 
 总的来说, 作为公司或类似的实体, 在付费的过程中并不应该产生任何税费. 但作为个人, 您的国家和芬兰间可能会由于一些条约而产生相应的税费等费用.
@@ -197,7 +197,7 @@ https://secure.applifier.com/unityads/files/UnityAds_payment_request_october.pdf
 [⇧ Back to top](#payment-faqs)
 
 ----
-
+<a name="do-i-need-to-provide-a-vat-number-"></a>
 #### 我需要提供VAT号码吗?
 
 VAT (Value Added Tax)是欧盟(European Union)需要的.
@@ -208,7 +208,7 @@ VAT (Value Added Tax)是欧盟(European Union)需要的.
 [⇧ Back to top](#payment-faqs)
 
 ----
-
+<a name="when-can-i-expect-to-be-paid-"></a>
 #### 我多久才能收到付款?
 
 从收到发票开始, 我们要花30天的时间来处理和付款. 之后的汇款途径中可能也会经过几个工作日的时间. 请使用[发票模板][17]并发给正确的邮箱地址[accountspayable-fi@unity3d.com][200], 这样我们的系统就能够正确的处理啦.
@@ -216,7 +216,7 @@ VAT (Value Added Tax)是欧盟(European Union)需要的.
 [⇧ Back to top](#payment-faqs)
 
 ----
-
+<a name="my-earnings-balance-was-deducted-by-the-amount-invoiced-but-i-have-yet-to-receive-payment-what-is-the-reason-for-this-"></a>
 #### 我的收入已经被减掉了, 但我还是没收到给我的打款呀. 可能是什么原因呢?
 
 收入被减掉是在处理向您付款过程中的一个清算步骤实现的, 这并不代表已经付款了. 从收到发票开始, 需要30天的时间来处理和付款. 之后的汇款途径中可能也需要几个工作日的时间, 所以请耐心关注您的收入不用担心.
