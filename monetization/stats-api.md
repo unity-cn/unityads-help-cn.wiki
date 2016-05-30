@@ -3,13 +3,13 @@ Title: Monetization Stats API
 Sort: 21
 */
 
-Unity Ads 为开发者和广告主提供CSV格式的数据统计API(Statistics API, Stats API). 统计API
-Unity Ads provides an API for Publishers and Advertisers to retrieve monetization and acquisition statistics data directly in CSV format. The Unity Ads Statistics API can used to retrieve the game and campaign data for loading them up to partner's own reporting system periodically. In practice, the statistics API is a machine-to-machine interface for automatically fetching the same statistics files that have been available in the [Unity Ads Admin Panel][1].
+Unity Ads 为开发者和广告主提供CSV格式的数据统计API(Statistics API, Stats API). 统计API 可以用来把游戏和广告统计数据抓取开发者自己的系统里. 一种比较常见的做法是做一个自动读取它的功能经常自动把数据取得到自己的系统里.
+
 
 ### 概览
+统计API有2个阶段的工作: 首先用户发出一个GET请求进行验证, 当验证通过后会返回一个302的重定向消息. 这个返回里会包含最终统计服务器的链接.
 The statistics API works in two stages: First, the user performs a GET request to an authentication server which, after a successful authentication, responds with a 302 HTTP redirect message. This response contains the final URL to the statistics server.
-
-Next, when the user performs a GET request to the signed URL, the located server will respond with the requested data in CSV format in the body of the message:
+之后, 再发出一个GET请求, 服务器会返回一个body中包含一个CSV格式的消息.
 
 ```
 Date,Target campaign id,Target name,clicks
@@ -20,14 +20,12 @@ Date,Target campaign id,Target name,clicks
 ...
 ```
 
-### Authentication
-In order to use the Unity Ads Statistics API, you need to get the API key from the [Unity Ads Admin Panel][1]. The API key is located in the [Account Settings][2] page.
+### 验证
+想要使用Unity Ads统计API, 首先你要在[开发者控制台(Dashboard)][1]上拿到一个API key.
 
-The API key needs to be placed in the authentication request to the `apikey` HTTP GET parameter.
-
-After a successful authentication the server will respond with a 302 HTTP-redirect message with the data URL to the statistics server located in the `Location` HTTP-header. The real data is fetched from this given redirect URL. This is a standard HTTP behavior and is supported by all HTTP clients. For example `curl -L "http://gameads-admin.applifier.com/stats/monetization-api?apikey=APIKEY"` will directly output the file to the console.
-
-The statistics server always requires signed URLs and will not work if accessed without a valid signature. If the authentication fails, the authentication server will respond with an HTTP/1.1 200 OK header with an error message in the body:
+API key需要放在验证请求URL的 `apikey` HTTP GET 参数值处.
+在成功完成验证后, 服务器会返回一个`HTTP 302`重定向消息. 统计数据的目标地址会在这个重定向消息的`Location` HTTP-header里. 真正的数据会在这个`Location`的URL里. 
+如果验证失败的话, 会返回一个 `HTTP 500` 的消息, 消息体里包含错误信息.
 
 ```
 {"error":"Authentication error","responseCode":500,"status":"error"}
@@ -35,38 +33,37 @@ The statistics server always requires signed URLs and will not work if accessed 
 
 ---
 
-### Request Format
+### 请求格式
 
-#### Monetization statistics (Use this API to get statistics from your monetising games)
-The monetization statistics API supports the following request format:
+流量变现统计API 支持以下的请求格式:
 
 ```
 http://gameads-admin.applifier.com/stats/monetization-api?apikey=<apikey>&fields=<fields>[&splitBy=<splitbyfields>][&scale=<scale>][&start=<startDate>][&end=<endDate>][&sourceIds=<sourceIds>]
 ```
-where:
+其中:
 
-- `<apikey>` is the api authentication key retrieved from the [Unity Ads Admin Panel][1]
-- `<fields>` contains a comma separated list of available fields:
-  - adrequests – number of campaign queries to the server
-  - available – how many times there were inventory
-  - offers – how many times the offer screen was opened
-  - started – how many times the user started the video
-  - views – how many times the user completed the video view
-  - revenue – how much money was earned
+- `<apikey>` 是从 [开发者控制台](https://dashboard.unityads.unity3d.com)中拿到的
+- `<fields>` 包含逗号隔开的参数列表:
+  - adrequests – 从服务器查询的广告数量
+  - available – 有多少次的存量
+  - offers – offer screen打开了多少次
+  - started – 用户开始看了多少次视频
+  - views – 用户看完了多少次视频
+  - revenue – 赚了多少收入
 
-The default format is `all`.
+默认格式是 `all`.
 
-- `<splitbyfields>` contains a comma-separated list of dimension in which to split the data:
- - `source` – the data is split by source game
- - `zone` – the data is split by source game's zones
- - `country` – the data is split by users’ country
+- `<splitbyfields>` 包含了使用逗号分隔开分割域:
+ - `source` – 按游戏
+ - `zone` – 按广告位
+ - `country` – 按用户的国家
 
-The default split by is `country`. If you don’t want to split by country or source you can write `splitBy=none`. You can split the data in both dimensions.
+默认是按国家 `country`. 如果不想用任何分隔方式, 可以写成 `splitBy=none`. 开发者可以通过多种条件来分隔数据.
 
-> Note: Splitting the statistics data across multiple dimensions at the same time grows the data size exponentially. The processing time might end up being too long and cause the request to fail. All the requests taking more than a minute to generate the data will be terminated at 60 seconds.
+> 注意: 同时使用多个域来分隔数据可能会造成数据输出量膨胀, 从而造成网络请求失败, 任何超过60秒的请求都会在60秒时被终止.
 
-- `<scale>` – contains the time resolution of the data. Each day is split at 00:00 UTC. The available values for scale are:
- - `all` – removes time resolution completely and provides the total sum of values within the defined period
+- `<scale>` – 包含数据的时间粒度. 时间总是从UTC 00:00开始计的. 提供的时间粒度包括:
+ - `all` – 不通过时间进行分隔, 只提供一个指定时间段内的总和. 
  - `hour` –
  - `day` –
  - `week` –
@@ -74,20 +71,19 @@ The default split by is `country`. If you don’t want to split by country or so
  - `quarter` –
  - `year` –
 
-The default is `day`.
+默认是 `day`.
 
-- `<startDate>` & `<endDate>` – contains the start and end times for the data. The dates are accepted in following formats:
- - negative numbers are treated as days relative to the current date. For example: `-7` is a week ago.
- - Date string in ISO format `YYYY-MM-DDTHH:mm:SS:hhhZ`, for example: `2013-02-01T14:00:00.000Z`
-The default start date is `-7` and end date is `0` to get the past week’s data.
+- `<startDate>` & `<endDate>` – 包含开始和结束时间. 数据接受以下格式:
+ - 负数代表当前日期之前的日子, 比如 `-7` 代表一周前.
+ - 日期使用 ISO 格式 `YYYY-MM-DDTHH:mm:SS:hhhZ`, 例如: `2013-02-01T14:00:00.000Z`
+如果想要拿到过去一周的数据, 开始日期是 `-7` 结束日期是 `0`.
 
-> Note: The start and end dates will be rounded upwards to next full hour. For example, the `14:00:05.000Z` will be rounded to `15:00:00.000Z`. Also note that if using scale `day`, using non-midnight `<startDate>` & `<endDate>` will still select the range per hour and not the whole day.
+> 注意: 开始和结束之间会被进位到下一个小时. 例如, `14:00:05.000Z` 会进成 `15:00:00.000Z`. 使用 `day`的时候, 使用非午夜0点的 `<startDate>` & `<endDate>` 仍然可能选择按小时而不是按天.
 
-`<sourceIds>` – comma separated list of game ids to filter the results. By default, all the games of the developer will be included.
+`<sourceIds>` – 使用逗号分隔开的用来过滤结果的gameid列表. 默认情况下开发者所有的游戏都会统计出来.
 
-Example:
-
-> NOTE: replace sourceIds parameter with your game ID(s) or remove the parameter from the URL altogether to get statistics for all of your games.
+例如:
+> 注意: 可以使用`sourceIds`来指定自己的部分游戏, 或者不加这个参数来默认拿到自己所有的统计数据.
 
 ```
 curl -L "http://gameads-admin.applifier.com/stats/monetization-api?apikey=c4ca4238a0b923820dcc509a6f75849bc81e728d9d4c2f636f067f89cc14862c&splitBy=zone,country&fields=adrequests,available,offers,views&start=2013-02-01T00:00:00.000Z&end=2013-03-01T00:00:00.000Z&scale=day&sourceIds=7162"
