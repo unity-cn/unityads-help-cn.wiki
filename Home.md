@@ -17,7 +17,6 @@
 * [iOS集成指导](integration-guide-ios)
 * [Android集成指导](integration-guide-android)
 * [Unity编辑器集成指导](integration-guide-unity)
-* [Cocos2d-x集成指导](integration-guide-cocos2dx)
 * [统计API](stats-api)
 
 ## Unity Ads 广告主展示广告指导

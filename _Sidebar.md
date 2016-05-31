@@ -17,16 +17,14 @@
 * [iOS集成指导](integration-guide-ios)
 * [Android集成指导](integration-guide-android)
 * [Unity编辑器集成指导](integration-guide-unity)
-* [Cocos2d-x集成指导](integration-guide-cocos2dx)
 * [统计API](stats-api)
 
 ## Unity Ads 广告主展示广告指导
 
-* [广告制作方法](https://oc.unity3d.com/index.php/s/oxH6kslKw4ClfQ7)
+* [广告主简易手册](https://oc.unity3d.com/index.php/s/oxH6kslKw4ClfQ7)
 
 ## 常见问题（FAQ）
 
-* [综合 FAQ](general)
 * [流量变现相关 FAQ](monetization)
 
 
