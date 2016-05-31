@@ -3,6 +3,7 @@ Title: Monetization FAQs
 Sort: 2  
 */
 
+<a name="integration-faqs"></a>
 #### 集成 FAQ
 
 * [我应该使用哪个版本的Unity呢?](#which-version-of-unity-should-i-be-using-)
@@ -11,18 +12,23 @@ Sort: 2
 * [为什么我只能看到2, 3个广告呢?](#why-am-i-only-seeing-2-or-3-ads-at-a-time-)
 * [正在使用 Unity Ads 的游戏例子?](#what-are-some-games-that-currently-use-unity-ads-)
 * [能否阻止特定开发者?](#is-it-possible-to-block-ads-from-certain-developers-)
+* [我在中国, 为什么我游戏的视频广告总是卡住](#buffering-china)
+* [Unity Ads是否支持Cocos2d-x](#supporting-cocos2dx)
 
+<a name="stats-faqs"></a>
 #### 数据 FAQ
 
 * [有没有可能有 impression, _ad requests_ 却是0?](#is-it-possible-to-have-impressions-but-have-0-_ad-requests_-)
 * [统计数据多久更新一次呢?](#how-often-are-monetization-stats-updated-)
 
+<a name="revenue-faqs"></a>
 #### 收入 FAQ
 
 * [为什么我都有了100 impression 了却还是没有任何收入呢?](#why-am-i-not-seeing-any-revenue-even-with-100-impressions-)
 * [收入是根据广告完整观看的量, 还是游戏安装的量?](#is-revenue-earned-by-completed-views-or-based-on-installs-)
 * [我的游戏能赚多少钱?](#how-much-money-can-i-expect-to-make-with-my-game-)
 
+<a name="payment-faqs"></a>
 #### 付款(Unity向开发者) FAQ
 
 * [付款流程是什么样的?](#how-does-the-payment-process-work-)
@@ -98,6 +104,23 @@ Unity Ads 有很多著名的成功案例.
 [⇧ Back to top](#integration-faqs)
 
 ----
+
+<a name="buffering-china"></a>
+#### 我在中国, 为什么我游戏的视频广告总是卡住?
+
+在中国有的运营商网络确实存在这个问题, 我们可以帮助您进行优化. 请通过[开发者控制台](http://dashboard.unityads.unity3d.com/)上Contact Support来把您想要优化的gameid发给我们. 或者直接通过开发者支持邮件 unityads-support@unity3d.com 来寻求优化, 请在邮件中写明需要优化的游戏名字和gameid, 但通过支持邮件的话需要处理的时间可能会比Contact Support慢一些.
+
+[⇧ Back to top](#integration-faqs)
+
+----
+
+<a name="supporting-cocos2dx"></a>
+#### Unity Ads是否支持Cocos2d-x?
+
+Unity Ads提供支持iOS和Android平台的SDK. 在iOS上, 您可以使用一个C的头文件作为桥梁实现Cocos2dx集成Unity Ads. 在Android上, 您可以使用JNI, 让您的项目支持了JNI后, 仍然是使用一个C的文件和实现作为桥梁来让Cocos2dx实现集成Unity Ads.
+
+----
+
 <a name="is-it-possible-to-have-impressions-but-have-0-_ad-requests_-"></a>
 #### 有没有可能有 impression, _ad requests_ 却是0?
 
