@@ -14,6 +14,7 @@ Sort: 2
 * [能否阻止特定开发者?](#is-it-possible-to-block-ads-from-certain-developers-)
 * [我在中国, 为什么我游戏的视频广告总是卡住](#buffering-china)
 * [Unity Ads是否支持Cocos2d-x](#supporting-cocos2dx)
+* [iOS和Android的Game ID是否通用?](#ios-android-game-ids-cross-use)
 
 <a name="stats-faqs"></a>
 #### 数据 FAQ
@@ -120,6 +121,15 @@ Unity Ads 有很多著名的成功案例.
 Unity Ads提供支持iOS和Android平台的SDK. 在iOS上, 您可以使用一个C的头文件作为桥梁实现Cocos2dx集成Unity Ads. 在Android上, 您可以使用JNI, 让您的项目支持了JNI后, 仍然是使用一个C的文件和实现作为桥梁来让Cocos2dx实现集成Unity Ads.
 
 ----
+
+
+<a name="ios-android-game-ids-cross-use"></a>
+#### iOS和Android的Game ID是否通用?
+
+不可以哦, 会初始化不成功的!
+
+----
+
 
 <a name="is-it-possible-to-have-impressions-but-have-0-_ad-requests_-"></a>
 #### 有没有可能有 impression, _ad requests_ 却是0?
