@@ -27,17 +27,15 @@
 
 * [流量变现相关 FAQ](monetization)
 
-
-## 其他
-* [Unity Developer Network 账号变化](account-migration-notice)
-
-
-## 联系方式
-
-* [Privacy policy](privacy)
-* [Terms of service - Advertisers](terms-advertiser)
-* [Terms of service - Ads publishers](terms-publisher)
-
 ## 查询
 
 * [联系方式](contact)
+
+
+## 服务条款
+
+* [Privacy policy](http://unity3d.com/legal/privacy-policy)
+* [Terms of service - Advertisers](terms-advertiser)
+* [Terms of service - Ads publishers](terms-publisher)
+
+
