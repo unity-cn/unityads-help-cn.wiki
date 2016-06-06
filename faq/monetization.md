@@ -15,6 +15,7 @@ Sort: 2
 * [我在中国, 为什么我游戏的视频广告总是卡住](#buffering-china)
 * [Unity Ads是否支持Cocos2d-x](#supporting-cocos2dx)
 * [iOS和Android的Game ID是否通用?](#ios-android-game-ids-cross-use)
+* [我看到有些文档里写的Zone ID或者Placement ID, 它们是什么呢?](#what-is-zoneid)
 
 <a name="stats-faqs"></a>
 #### 数据 FAQ
@@ -129,6 +130,18 @@ Unity Ads提供支持iOS和Android平台的SDK. 在iOS上, 您可以使用一个
 不可以哦, 会初始化不成功的!
 
 ----
+
+
+
+<a name="what-is-zoneid"></a>
+#### 我看到有些文档里写的Zone ID或者Placement ID, 它们是什么呢?
+
+Zone ID = Placement ID = Integration ID
+都是指广告位的唯一标识. 在一些SDK中使用了zoneid的名词, 现在在[开发者控制台(dashboard)](https://dashboard.unityads.unity3d.com)上使用了INTEGRATION ID这个名字.
+
+----
+
+
 
 
 <a name="is-it-possible-to-have-impressions-but-have-0-_ad-requests_-"></a>
