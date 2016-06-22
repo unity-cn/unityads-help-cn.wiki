@@ -188,7 +188,7 @@ public class UnityAdsBuildProcessor : Editor
 2. 从 **Platform** 中选择iOS或者Android.
 3. 选择 **Switch Platform**.
 
-**Step 2:** 下载并导入 [Unity Ads 资源包 ( asset package )][1].
+**Step 2:** 下载并导入 [Unity Ads 资源包 ( asset package )][14].
 
 **Step 3:** 创建一个名 _UnityAdsExample_ 的 GameObject.
 
@@ -408,6 +408,7 @@ public class UnityAdsRewardedButton : MonoBehaviour
 [10]: http://docs.unity3d.com/ScriptReference/Advertisements.AdvertisementSettings.html
 [11]: https://unityads.unity3d.com/admin/#/games
 [12]: http://docs.unity3d.com/ScriptReference/Advertisements.Advertisement.Initialize.html
+[14]: https://www.assetstore.unity3d.com/cn/#!/content/21027
 [101]: ../help/resources
 [102]: ../legal/terms-publisher
 [103]: s2s-redeem-callbacks
