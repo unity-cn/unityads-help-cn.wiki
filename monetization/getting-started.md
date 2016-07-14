@@ -18,6 +18,11 @@ Unity Ads 是一个简单易用的移动游戏广告网络.
 >
 > _**对于更多细节以及如何使用UDN登录的介绍, 可以查看[账号迁移通知(Account Migration Notice)][2].**_
 
+## Unity Ads Publisher Dashboard (开发者控制台)
+* 请牢记[开发者控制台的地址](http://dashboard.unityads.unity3d.com/) <http://dashboard.unityads.unity3d.com/>
+* 在 Unity Ads开发中, 最重要的 Game ID 和 Placement ID 都要从dashboard 上找到.
+* Integration ID = Placement ID = Zone ID <br> 在一些旧的 API 中, Placement ID 使用了 Zone ID 这个名字. 在现在的开发者控制台上, 它在每个广告位(Placement)下边, 也叫作 Integration ID.
+
 ## Unity Ads SDKs
 如果您使用Unity引擎之外的框架或其他引擎开发游戏, 那么可以使用iOS或者Android平台的SDK进行原生的集成:
 
@@ -49,6 +54,6 @@ Unity Ads 是一个简单易用的移动游戏广告网络.
 [5]: integration-guide-unity
 [6]: integration-guide-unity#using-the-services-window
 [7]: integration-guide-unity#using-the-asset-package
-[8]: ../help/resources
+[8]: http://unityads.unity3d.com/help/help/resources
 [101]: https://id.unity.com
 [102]: http://unityads.unity3d.com/admin
