@@ -15,6 +15,7 @@ Sort: 2
 * [我在中国, 为什么我游戏的视频广告总是卡住](#buffering-china)
 * [Unity Ads是否支持Cocos2d-x](#supporting-cocos2dx)
 * [iOS和Android的Game ID是否通用?](#ios-android-game-ids-cross-use)
+* [如何添加测试设备(Test Devices)](https://unityadscn.com/2016/08/10/如何添加测试设备test-devices/)
 * [我看到有些文档里写的Zone ID或者Placement ID, 它们是什么呢?](#what-is-zoneid)
 
 <a name="stats-faqs"></a>
