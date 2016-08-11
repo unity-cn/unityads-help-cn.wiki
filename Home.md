@@ -2,7 +2,7 @@
 
 
 ## 置顶
-* 2016.08.11, [Unity Ads 中文信息站](https://unityadscn.com)上线了. 用于查看最新通知和博文!
+* 2016.08.11, [Unity Ads 中文信息站](https://unityadscn.com)上线了. 用于发布最新通知和博文!
 * 2016.08.10, [FAQ](monetization) 中增加了如何添加测试设备
 * 2016.08.01, 制作了[有中文注释的银行信息表](https://oc.unity3d.com/index.php/s/jhlYb5k4WckPGbX)
 * 2016.07, 发现 Unity 5.3 的 Services window 有的时候 gameid 不更新, 所以使用 5.3 及以前 Services window 的开发者, 不要忘记对照 dashboard 上检查 gameid是否正确.
