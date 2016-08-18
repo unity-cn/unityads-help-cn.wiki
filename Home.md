@@ -1,17 +1,23 @@
 ![](https://t.gyazo.com/teams/unity/cc72ecbb6fd9e32ede0e4936c9003713.png)
 
+## 头条
+Unity Ads SDK 2.0 正式版版已经发布了!<br>
+[发布声明](sdk-2-anouncement)
+
 
 ## 置顶
+* 2016.08.18, Unity Ads SDK 2.0 正式版版已经发布了!
 * 2016.08.11, [Unity Ads 中文信息站](https://unityadscn.com)上线了. 用于发布最新通知和博文!
 * 2016.08.10, [FAQ](monetization) 中增加了如何添加测试设备
 * 2016.08.01, 制作了[有中文注释的银行信息表](https://oc.unity3d.com/index.php/s/jhlYb5k4WckPGbX)
 * 2016.07, 发现 Unity 5.3 的 Services window 有的时候 gameid 不更新, 所以使用 5.3 及以前 Services window 的开发者, 不要忘记对照 dashboard 上检查 gameid是否正确.
 
-## 头条
+
 * [欢迎使用 Unity Ads！](index)
 * [Unity Developer Network 账号转移](account-migration-notice)
 * [开发者简易手册](https://oc.unity3d.com/index.php/s/6UeVXJAoQJrTIPl) 制作完成
 * [广告主简易手册](https://oc.unity3d.com/index.php/s/oxH6kslKw4ClfQ7) 制作完成
+
 
 ## 欢迎使用 Unity Ads！
 * [欢迎使用 Unity Ads！](index)
