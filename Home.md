@@ -18,15 +18,42 @@ Unity Ads SDK 2.0 正式版版已经发布了!<br>
 * [广告主简易手册](https://oc.unity3d.com/index.php/s/oxH6kslKw4ClfQ7) 制作完成
 
 
-## Unity Ads 1.5.x 开发者, 流量变现成指导
 
-* [开始流量变现](getting-started)
+## Unity Ads 流量变现成指南
+
 * [为视频广告进行设计](design-guide)
 * [广告位(Placement)的介绍](placements)
+* [统计API](stats-api)
+
+## Unity Ads 集成文档
+#### 集成指南
+* [开始集成](chinese_sdk_integration_start)
+* [iOS 集成指南](chinese_sdk_ios_integration_guide)
+* [iOS 升级指南(如果之前在使用1.5的话)](chinese_sdk_ios_transition_guide)
+* [Android 集成指南](chinese_sdk_android_integration_guide)
+* [Android 升级指南(如果之前在使用1.5的话)](chinese_sdk_android_transition_guide)
+
+#### iOS API 文档
+* [UnityAds 和 UnityAdsDelegate](chinese_sdk_ios_api_reference)
+* [UnityAdsPlacementState](chinese_sdk_ios_api_placementstates)
+* [UnityAdsFinishState](chinese_sdk_ios_api_finishstates)
+* [UnityAdsError](chinese_sdk_ios_api_errors)
+
+#### Android API 文档
+* [UnityAds 和 IUnityAdsListener](chinese_sdk_android_api_reference)
+* [UnityAds.PlacementState](chinese_sdk_android_api_placementstates)
+* [UnityAds.FinishState](chinese_sdk_android_api_finishstates)
+* [UnityAds.UnityAdsError](chinese_sdk_android_api_errors)
+
+
+## Unity Ads 1.5.x 集成文档
+Unity Ads 1.5.x 已过时, 只会在未来有限的时间内得到支持.
+
+* [开始流量变现](getting-started)
 * [Unity Ads 1.5.x iOS集成指导](integration-guide-ios)
 * [Unity Ads 1.5.x Android集成指导](integration-guide-android)
 * [Unity编辑器集成指导](integration-guide-unity)
-* [统计API](stats-api)
+
 
 ## Unity Ads 广告主展示广告指导
 
