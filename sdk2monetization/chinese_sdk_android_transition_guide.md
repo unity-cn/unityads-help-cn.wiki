@@ -26,9 +26,3 @@ onFetchFailed 回调方法, onUnityAdsReady 回调方法会携带一个广告位
 
 广告开始和关闭事件可以使用 onUnityAdsStart 和 onUnityAdsFinish 回调来处理. 如果您想要在观看完成后奖励 (reward) 玩家, 您应该在 onUnityAdsFinish  回调里检查 UnityAds.FinishState, 在这里您可以检查玩家是看完了视频还是选择了跳过. 
 
-#### Metadata
-
-在普通 API 之外, 一些额外的信息会通过 metadata API 来传递. 一些特殊情况可以参考其他的文档:
-
-* [Guide for Server-to-Server (S2S) Redeem callbacks](sdk_metadata_s2s_callbacks)
-* [Guide for mediation adapters](sdk_metadata_mediation)

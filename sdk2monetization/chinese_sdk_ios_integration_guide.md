@@ -27,12 +27,6 @@ Unity Ads SDK 2.0 在任何一次调用展示(show)方法时候, 都需要传入
 
 更多信息请参考 [Unity Ads iOS API 文档](sdk_ios_api_reference). 也可以参考 [示例应用][4] 来了解如何在您的项目中集成 Unity Ads.
 
-## Advanced Use Cases
-
-一些高级的使用场景可以使用 Unity Ads 2.0 MetaData 库实现. 请参考以下指南以获得更多信息:
-
-* [Guide for Server-to-Server (S2S) Redeem callbacks](sdk_metadata_s2s_callbacks)
-* [Guide for mediation adapters](sdk_metadata_mediation)
 
 [1]:https://dashboard.unityads.unity3d.com
 [2]:https://github.com/Unity-Technologies/unity-ads-ios/releases/latest

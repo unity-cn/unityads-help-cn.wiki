@@ -3,7 +3,7 @@
 ## 头条
 Unity Ads SDK 2.0 正式版版已经发布了!<br>
 [发布声明](sdk-2-anouncement)
-
+> 如无特殊版本标注, Unity Ads SDK 的版本均指 2.0 .
 
 ## 置顶
 * 2016.08.18, Unity Ads SDK 2.0 正式版版已经发布了!
@@ -46,7 +46,7 @@ Unity Ads SDK 2.0 正式版版已经发布了!<br>
 * [UnityAds.UnityAdsError](chinese_sdk_android_api_errors)
 
 
-## Unity Ads 1.5.x 集成文档
+## Unity Ads 1.5.x (旧版 Unity Ads SDK) 集成文档
 Unity Ads 1.5.x 已过时, 只会在未来有限的时间内得到支持.
 
 * [开始流量变现](getting-started)
