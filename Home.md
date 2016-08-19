@@ -25,6 +25,7 @@ Unity Ads SDK 2.0 正式版版已经发布了!<br>
 * [广告位(Placement)的介绍](placements)
 * [统计API](stats-api)
 
+<a name="i1" />
 ## Unity Ads 集成文档
 #### 集成指南
 * [开始集成](chinese_sdk_integration_start)
