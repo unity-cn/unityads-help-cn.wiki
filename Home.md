@@ -13,22 +13,18 @@ Unity Ads SDK 2.0 正式版版已经发布了!<br>
 * 2016.07, 发现 Unity 5.3 的 Services window 有的时候 gameid 不更新, 所以使用 5.3 及以前 Services window 的开发者, 不要忘记对照 dashboard 上检查 gameid是否正确.
 
 
-* [欢迎使用 Unity Ads！](index)
 * [Unity Developer Network 账号转移](account-migration-notice)
-* [开发者简易手册](https://oc.unity3d.com/index.php/s/6UeVXJAoQJrTIPl) 制作完成
+* [Unity Ads 1.5.x 开发者简易手册](https://oc.unity3d.com/index.php/s/6UeVXJAoQJrTIPl) 制作完成
 * [广告主简易手册](https://oc.unity3d.com/index.php/s/oxH6kslKw4ClfQ7) 制作完成
 
 
-## 欢迎使用 Unity Ads！
-* [欢迎使用 Unity Ads！](index)
-
-## Unity Ads 开发者, 流量变现成指导
+## Unity Ads 1.5.x 开发者, 流量变现成指导
 
 * [开始流量变现](getting-started)
 * [为视频广告进行设计](design-guide)
 * [广告位(Placement)的介绍](placements)
-* [iOS集成指导](integration-guide-ios)
-* [Android集成指导](integration-guide-android)
+* [Unity Ads 1.5.x iOS集成指导](integration-guide-ios)
+* [Unity Ads 1.5.x Android集成指导](integration-guide-android)
 * [Unity编辑器集成指导](integration-guide-unity)
 * [统计API](stats-api)
 

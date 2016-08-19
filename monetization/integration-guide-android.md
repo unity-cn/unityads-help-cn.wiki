@@ -1,12 +1,14 @@
 
 
+> 注意: 这篇是Unity Ads 1.5.x集成文档, Unity Ads 2.0 已经推出, 1.5.x将只会在未来有限的时间内获得支持.
+
 > 注意: 这篇是Android开发时候集成的文档, 并不是使用Unity Editor开发时的集成方法. 如果需要查看Unity开发时候的集成文档, 请查阅本站的其他文档.
 
 Unity Ads的集成包括两部分:
 - 一部分是在游戏中集成
 - 另一部分是在开发者控制台上进行配置 [Unity Ads Publisher Dashboard][1]
 
-### 在 Android 游戏中集成Unity Ads
+### 在 Android 游戏中集成Unity Ads 1.5.x
 > 如果还没下载的话, 可以 [从 Github 上下载 Unity Ads SDK][2].
 
 
