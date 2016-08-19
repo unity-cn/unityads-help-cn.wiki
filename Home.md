@@ -27,6 +27,12 @@ Unity Ads SDK 2.0 正式版版已经发布了!<br>
 
 <a name="i1" />
 ## Unity Ads 集成文档
+
+#### SDK 下载地址
+
+* [iOS SDK 下载地址](https://github.com/Unity-Technologies/unity-ads-ios)
+* [Android SDK 下载地址](https://github.com/Unity-Technologies/unity-ads-android)
+
 #### 集成指南
 * [开始集成](chinese_sdk_integration_start)
 * [iOS 集成指南](chinese_sdk_ios_integration_guide)
