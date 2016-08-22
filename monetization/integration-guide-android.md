@@ -1,6 +1,6 @@
 
 
-> 注意: 这篇是Unity Ads 1.5.x集成文档, Unity Ads 2.0 已经推出, 1.5.x将只会在未来有限的时间内获得支持.
+> 注意: 这篇是Unity Ads 1.5.x集成文档, Unity Ads 2.0 已经推出, 1.5.x将只会在未来有限的时间内获得支持. Unity Ads 2.0 的文档请参考[这里](https://github.com/unity-cn/unityads-help-cn/wiki#i1)
 
 > 注意: 这篇是Android开发时候集成的文档, 并不是使用Unity Editor开发时的集成方法. 如果需要查看Unity开发时候的集成文档, 请查阅本站的其他文档.
 

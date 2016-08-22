@@ -4,7 +4,7 @@ Description: A guide to integrating the Unity Ads SDK for iOS
 Sort: 11  
 */
 
-> 注意: 这篇是针对Unity Ads 1.5.x集成文档, Unity Ads SDK 2.0 已经推出, 1.5.x将只会在未来有限的时间内获得支持.
+> 注意: 这篇是针对Unity Ads 1.5.x集成文档, Unity Ads SDK 2.0 已经推出, 1.5.x将只会在未来有限的时间内获得支持. Unity Ads 2.0 的文档请参考[这里](https://github.com/unity-cn/unityads-help-cn/wiki#i1)
 
 
 Unity Ads iOS 集成包括下边2个方面的操作:

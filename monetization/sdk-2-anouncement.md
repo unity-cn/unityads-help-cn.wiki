@@ -12,15 +12,12 @@
 https://github.com/Unity-Technologies/unity-ads-android <br>
 https://github.com/Unity-Technologies/unity-ads-ios <br>
 
-### Unity Ads SDK 2.0 的安装与使用说明:
-Android: https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_integration_guide <br>
-iOS: https://github.com/Unity-Technologies/unity-ads-ios/wiki/sdk_ios_integration_guide <br>
+### Unity Ads SDK 2.0 的中文文档:
+Unity Ads 2.0 的中文文档请参考[这里](https://github.com/unity-cn/unityads-help-cn/wiki#i1)
 
 ### 迁移文档
-#### 对于已经在使用 Unity Ads SDK 1.5 的开发者, 我们有迁移说明:
-
-Android: https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_transition_guide <br>
-iOS: https://github.com/Unity-Technologies/unity-ads-ios/wiki/sdk_ios_transition_guide <br>
+#### 对于已经在使用 Unity Ads SDK 1.5 的开发者, 我们的中文文档中包括迁移指导:
+Unity Ads 2.0 的中文文档请参考[这里](https://github.com/unity-cn/unityads-help-cn/wiki#i1)
 
 ### Unity Ads SDK 1.5 已经过时
 如果您扔在使用 Unity Ads SDK 1.5 的话, 它已经被官方标记为过时. 并且您只会在未来有限的一段时间内得到支持.
