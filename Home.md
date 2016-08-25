@@ -14,7 +14,7 @@ Unity Ads SDK 2.0 正式版版已经发布了!<br>
 
 
 * [Unity Developer Network 账号转移](account-migration-notice)
-* [Unity Ads 1.5.x(旧版)开发者简易手册](https://oc.unity3d.com/index.php/s/6UeVXJAoQJrTIPl) 制作完成
+* [Unity Ads 1.5.x(旧版)开发者简易手册](https://oc.unity3d.com/index.php/s/T32WIYXTMp1rJde) 制作完成
 * [广告主简易手册](https://oc.unity3d.com/index.php/s/oxH6kslKw4ClfQ7) 制作完成
 
 
