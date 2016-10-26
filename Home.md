@@ -32,6 +32,8 @@ Unity Ads SDK 2.0 正式版版已经发布了!<br>
 
 * [iOS SDK 下载地址](https://github.com/Unity-Technologies/unity-ads-ios/releases)
 * [Android SDK 下载地址](https://github.com/Unity-Technologies/unity-ads-android/releases)
+* [Unity Ads 2.0 资源包(Assetpackage)下载地址](https://www.assetstore.unity3d.com/en/#!/content/66123)
+> 目前的Unity版本, 如果直接在编辑器中开启Unity Ads服务的话, 那么它并没有使用Unity Ads 2.0, 如果想要使用最新的Unity Ads 2.0的话, 需要使用资源包的方式进行集成.
 
 #### 集成指南
 * [开始集成](chinese_sdk_integration_start)
