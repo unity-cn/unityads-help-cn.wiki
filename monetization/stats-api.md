@@ -8,7 +8,6 @@ Unity Ads 为开发者和广告主提供CSV格式的数据统计API(Statistics A
 
 ### 概览
 统计API有2个阶段的工作: 首先用户发出一个GET请求进行验证, 当验证通过后会返回一个302的重定向消息. 这个返回里会包含最终统计服务器的链接.
-The statistics API works in two stages: First, the user performs a GET request to an authentication server which, after a successful authentication, responds with a 302 HTTP redirect message. This response contains the final URL to the statistics server.
 之后, 再发出一个GET请求, 服务器会返回一个body中包含一个CSV格式的消息.
 
 ```
