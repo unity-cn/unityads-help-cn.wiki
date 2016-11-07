@@ -20,8 +20,9 @@ Sort: 2
 
 <a name="stats-faqs"></a>
 #### 数据 FAQ
-
+* [在报表里的, ad requests(广告请求), available(可用广告), fill rate(填充率), view(观看), impression(展示) 这些字段都是什么意思?](#fields-mean)
 * [有没有可能有 impression, _ad requests_ 却是0?](#is-it-possible-to-have-impressions-but-have-0-_ad-requests_-)
+* [有没有可能自动生成报表?](#auto-generate-report)
 * [统计数据多久更新一次呢?](#how-often-are-monetization-stats-updated-)
 
 <a name="revenue-faqs"></a>
@@ -142,14 +143,40 @@ Zone ID = Placement ID = Integration ID
 
 ----
 
+<a name="fields-mean"></a>
+#### 在报表里的, ad requests(广告请求), available(可用广告), fill rate(填充率), view(观看), impression(展示) 这些字段都是什么意思?
 
+一般在SDK初始化的时候产生 ad request. Available 是指 ad request 所返回的可用广告数. Fill rate (填充率) 标志广告请求与返回之间的关系.
 
+需要注意以下几点:
 
+1. 可用广告的内容是最多可达25个广告的列表.
+
+2. 不管返回了几个可用广告, 只算作1个available(一个有可用广告的返回).
+
+3. 由于性能原因, 在报表中的请求和有可用广告的返回, 都是仅显示采样数据, 而非真实数据. 每第23个请求和可用才被采集, 所以您可能会注意到, 这些数字都是23的倍数. 
+
+4. 在初始化之后, 每展示10个广告后, 会重新发起一次广告请求, 来获取最新的可用广告列表.
+
+最后, 展示(impression)是代表广告开始量的数据, 观看(view, completed view)是代表玩家观看完整视频数量的数据. 展示和观看都是真实数据, 而不是请求和可用那种采样数据.
+
+[⇧ Back to top](#stats-faqs)
+
+----
 <a name="is-it-possible-to-have-impressions-but-have-0-_ad-requests_-"></a>
 #### 有没有可能有 impression, _ad requests_ 却是0?
 
 有可能的 因为**ad requests**只是采样的数据.
 每次视频**开始(started)**会产生Impression, 但只有每第23个**ad request**才会作为标本进行采样. 但在统计数据中, 却只有每第13个标本才加入了进去.
+
+[⇧ Back to top](#stats-faqs)
+
+----
+
+<a name="auto-generate-report"></a>
+#### 有没有可能自动生成报表?
+
+您可以从开发者控制台(Dashboard)上进行配置. 到 报表(Reports) 标签页, 点击添加新报表(Add new report)按钮, 在弹出的配置选项中配置好相关的属性, 并填好接收报表的邮件地址, 点击保存(save). 这样配置好后, 就可以在邮箱中收到定期自动发送的报表了.
 
 [⇧ Back to top](#stats-faqs)
 
