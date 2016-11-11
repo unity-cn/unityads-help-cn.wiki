@@ -40,6 +40,7 @@ Sort: 2
 * [发票上哪些信息是必须的?](#what-information-is-required-in-the-invoice-)
 * [我是个人, 不是公司的话, 也能收到支付吗?](#can-i-be-paid-as-an-individual-instead-of-as-a-comnpany-)
 * [作为个人, 我需要付税费吗?](#do-i-need-to-pay-taxes-on-payments-as-an-individual-)
+* [为什么我收到的付款比发票上的少了?](#less-than-invoiced)
 * [我需要提供VAT号码吗?](#do-i-need-to-provide-a-vat-number-)
 * [我多久才能收到付款?](#when-can-i-expect-to-be-paid-)
 * [我的收入已经被减掉了, 但我还是没收到给我的打款呀. 可能是什么原因呢?](#my-earnings-balance-was-deducted-by-the-amount-invoiced-but-i-have-yet-to-receive-payment-what-is-the-reason-for-this-)
@@ -232,7 +233,7 @@ Unity Ads 现在只支持电汇的方式支付给开发者收入. 每次想要�
 <a name="can-you-send-payments-to-my-paypal-account-"></a>
 #### 可以付到我的贝宝(PayPal)或者支付宝账户吗?
 
-非常遗憾现在Unity Ads并不支持其他支付方式呢. 但我们正在积极的发展跟多的支付方式以方便开发者收款.
+开发者可以选择使用贝宝(Paypal)账户进行收款. 想要使用贝宝账户收款的话, 只要在[银行信息表][18]的银行账号一览填写您的贝宝账号即可.
 
 [⇧ Back to top](#payment-faqs)
 
@@ -267,11 +268,25 @@ https://secure.applifier.com/unityads/files/UnityAds_payment_request_october.pdf
 
 如果需要税率等相关信息的需要, 请向您当地的税务相关机构咨询.
 
-**我们并不会在支付过程中扣除任何税费.**
+> **Unity 并不会在支付过程中扣除任何税费.**
 
 [⇧ Back to top](#payment-faqs)
 
 ----
+
+<a name="less-than-invoiced"></a>
+#### 为什么我收到的付款比发票上的少了?
+
+Unity并不会在支付过程中扣除任何费用, 并会从支付端缴纳汇款服务费. 但在国际汇款的过程中, 中间银行可能会收取一定的费用(常见的如10-30美元), 这并不在Unity的可控范围内, 也没有办法预测或帮忙支付.
+
+如果是支付金额很小的话, 开发者可以选择使用贝宝(Paypal)账户进行收款, 这样只会在开发者端产生非常少的手续费. 想要使用贝宝账户收款的话, 只要在[银行信息表][18]的银行账号一览填写您的贝宝账号即可.
+
+
+[⇧ Back to top](#payment-faqs)
+
+----
+
+
 <a name="do-i-need-to-provide-a-vat-number-"></a>
 #### 我需要提供VAT号码吗?
 
