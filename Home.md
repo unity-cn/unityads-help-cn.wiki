@@ -42,6 +42,7 @@ Unity Ads SDK 2.0 正式版版已经发布了!<br>
 * [iOS 升级指南(如果之前在使用1.5的话)](chinese_sdk_ios_transition_guide)
 * [Android 集成指南](chinese_sdk_android_integration_guide)
 * [Android 升级指南(如果之前在使用1.5的话)](chinese_sdk_android_transition_guide)
+* [服务器端到服务器端的校验回调开发指南](chinese_sdk_metadata_s2s_callbacks)
 * 视频集成示例: [Swift版](http://v.qq.com/x/page/a0323gl69od.html), [Objective C版](http://v.qq.com/x/page/x0323jt87ay.html), [Android版](http://v.qq.com/x/page/l0323i9ph0x.html)
 
 #### iOS API 文档
@@ -58,11 +59,8 @@ Unity Ads SDK 2.0 正式版版已经发布了!<br>
 
 
 ## Unity Ads 1.5.x (旧版 Unity Ads SDK) 集成文档
-Unity Ads 1.5.x 已过时, 只会在未来有限的时间内得到支持.
+Unity Ads 1.5.x 已于2016年8月过时, 只会在未来很短的时间内得到支持.
 
-* [开始流量变现](getting-started)
-* [Unity Ads 1.5.x iOS集成指导](integration-guide-ios)
-* [Unity Ads 1.5.x Android集成指导](integration-guide-android)
 * [Unity编辑器集成指导](integration-guide-unity)
 
 
