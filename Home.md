@@ -7,7 +7,7 @@ Unity Ads SDK 2.0 正式版版已经发布了!<br>
 
 ## 置顶
 * 2016.12.14, [Unity Ads 开发者手册](https://oc.unity3d.com/index.php/s/zvY8AL2lcx0W75S)更新至2.0.
-* 2016.11.11, Unity Ads 开发者控制台增加了对简体中文的支持.
+* 2016.11.11, [Unity Ads 开发者控制台](http://dashboard.unityads.unity3d.com/)增加了对简体中文的支持.
 * 2016.08.18, Unity Ads SDK 2.0 正式版版已经发布了!
 * 2016.08.11, [Unity Ads 中文信息站](https://unityadscn.com)上线了. 用于发布最新通知和博文!
 * 2016.08.10, [FAQ](monetization) 中增加了如何添加测试设备
