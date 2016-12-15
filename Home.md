@@ -2,7 +2,7 @@
 
 ## 置顶
 * [流量变现常见问题(中文FAQ)](monetization)
-* [开发者合同下载](https://oc.unity3d.com/index.php/s/FaWp2DkhyU2tElQ)
+* [开发者合同下载](https://oc.unity3d.com/index.php/s/FaWp2DkhyU2tElQ/download)
 
 ## 头条
 * 2016.12.14, [Unity Ads 开发者手册](https://oc.unity3d.com/index.php/s/zvY8AL2lcx0W75S)更新至2.0.
