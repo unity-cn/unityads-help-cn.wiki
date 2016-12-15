@@ -68,7 +68,7 @@
 
 * [流量变现相关 FAQ](monetization)
 
-## 查询
+## 咨询
 
 * [联系方式](contact)
 
