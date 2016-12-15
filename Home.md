@@ -1,11 +1,10 @@
 ![](https://t.gyazo.com/teams/unity/cc72ecbb6fd9e32ede0e4936c9003713.png)
 
-## 头条
-Unity Ads SDK 2.0 正式版版已经发布了!<br>
-[发布声明](sdk-2-anouncement)
-> 如无特殊版本标注, Unity Ads SDK 的版本均指 2.0 .
-
 ## 置顶
+* [流量变现常见问题(中文FAQ)](monetization)
+* [开发者合同下载](https://oc.unity3d.com/index.php/s/FaWp2DkhyU2tElQ)
+
+## 头条
 * 2016.12.14, [Unity Ads 开发者手册](https://oc.unity3d.com/index.php/s/zvY8AL2lcx0W75S)更新至2.0.
 * 2016.11.11, [Unity Ads 开发者控制台](http://dashboard.unityads.unity3d.com/)增加了对简体中文的支持.
 * 2016.08.18, Unity Ads SDK 2.0 正式版版已经发布了!
@@ -25,6 +24,7 @@ Unity Ads SDK 2.0 正式版版已经发布了!<br>
 * [为视频广告进行设计](design-guide)
 * [广告位(Placement)的介绍](placements)
 * [统计API](stats-api)
+
 
 <a name="i1" />
 ## Unity Ads 集成文档
@@ -59,12 +59,6 @@ Unity Ads SDK 2.0 正式版版已经发布了!<br>
 * [UnityAds.UnityAdsError](chinese_sdk_android_api_errors)
 
 
-## Unity Ads 1.5.x (旧版 Unity Ads SDK) 集成文档
-Unity Ads 1.5.x 已于2016年8月过时, 只会在未来很短的时间内得到支持.
-
-* [Unity编辑器集成指导](integration-guide-unity)
-
-
 ## Unity Ads 广告主展示广告指导
 
 * [广告主简易手册](https://oc.unity3d.com/index.php/s/oxH6kslKw4ClfQ7)
@@ -78,10 +72,12 @@ Unity Ads 1.5.x 已于2016年8月过时, 只会在未来很短的时间内得到
 * [联系方式](contact)
 
 
-## 服务条款
+## 合同和服务条款
 
 * [Privacy policy](http://unity3d.com/legal/privacy-policy)
-* [Terms of service - Advertisers](terms-advertiser)
-* [Terms of service - Ads publishers](terms-publisher)
+* [Unity Ads - Terms of Service for Advertisers(广告主)](https://unity3d.com/legal/ads-advertisers-terms-of-service)
+* [Unity Ads - Terms of Service for Publishers(开发者)](https://unity3d.com/legal/ads-publishers-terms-of-service)
+* [开发者合同下载](https://oc.unity3d.com/index.php/s/FaWp2DkhyU2tElQ)
+
 
 
