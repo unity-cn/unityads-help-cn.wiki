@@ -1,22 +1,23 @@
 ## [Home](Home)
 
-## 头条
-* [欢迎使用 Unity Ads！](index)
-* [Unity Developer Network 账号转移](account-migration-notice)
-* [开发者简易手册](https://oc.unity3d.com/index.php/s/0CmeEWZnVujzxGe) 制作完成
-* [广告主简易手册](https://oc.unity3d.com/index.php/s/oxH6kslKw4ClfQ7) 制作完成
+## 置顶
+* [流量变现常见问题(中文FAQ)](monetization)
+* [开发者集成与操作手册](https://oc.unity3d.com/index.php/s/zvY8AL2lcx0W75S)
+* [开发者合同下载](https://oc.unity3d.com/index.php/s/FaWp2DkhyU2tElQ/download)
 
-## 欢迎使用 Unity Ads！
-* [欢迎使用 Unity Ads！](index)
+## 头条
+* 2016.12.14, [Unity Ads 开发者手册](https://oc.unity3d.com/index.php/s/zvY8AL2lcx0W75S)更新至2.0.
+* 2016.11.11, [Unity Ads 开发者控制台](http://dashboard.unityads.unity3d.com/)增加了对简体中文的支持.
+* 2016.08.18, Unity Ads SDK 2.0 正式版版已经发布了!
+* 2016.08.11, [Unity Ads 中文信息站](https://unityadscn.com)上线了. 用于发布最新通知和博文!
+* 2016.08.10, [FAQ](monetization) 中增加了如何添加测试设备
+* 2016.08.01, 制作了[有中文注释的银行信息表](https://oc.unity3d.com/index.php/s/jhlYb5k4WckPGbX)
+* 2016.07, 发现 Unity 5.3 的 Services window 有的时候 gameid 不更新, 所以使用 5.3 及以前 Services window 的开发者, 不要忘记对照 dashboard 上检查 gameid是否正确.
 
 ## Unity Ads 开发者, 流量变现成指导
 
-* [开始流量变现](getting-started)
 * [为视频广告进行设计](design-guide)
 * [广告位(Placement)的介绍](placements)
-* [iOS集成指导](integration-guide-ios)
-* [Android集成指导](integration-guide-android)
-* [Unity编辑器集成指导](integration-guide-unity)
 * [统计API](stats-api)
 
 ## Unity Ads 广告主展示广告指导
@@ -34,10 +35,11 @@
 
 ## 联系方式
 
-* [Privacy policy](privacy)
-* [Terms of service - Advertisers](terms-advertiser)
-* [Terms of service - Ads publishers](terms-publisher)
+* [Privacy policy](http://unity3d.com/legal/privacy-policy)
+* [Unity Ads - Terms of Service for Advertisers(广告主)](https://unity3d.com/legal/ads-advertisers-terms-of-service)
+* [Unity Ads - Terms of Service for Publishers(开发者)](https://unity3d.com/legal/ads-publishers-terms-of-service)
+* [开发者合同下载](https://oc.unity3d.com/index.php/s/FaWp2DkhyU2tElQ)
 
-## 查询
+## 咨询
 
 * [联系方式](contact)
