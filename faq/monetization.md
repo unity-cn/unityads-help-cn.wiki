@@ -185,7 +185,7 @@ Zone ID = Placement ID = Integration ID
 <a name="how-often-are-monetization-stats-updated-"></a>
 #### 统计数据多久更新一次呢?
 
-每小时的统计数据在每个整点的几分钟之后, 每小时的统计数据在UTC 0点的15分钟之后.
+每小时的统计数据在每个整点的几分钟之后, 每天的统计数据在UTC 0点的15分钟之后.
 
 [⇧ Back to top](#stats-faqs)
 
