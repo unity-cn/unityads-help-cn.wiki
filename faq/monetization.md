@@ -51,9 +51,10 @@ Sort: 2
 
 建议使用最新的稳定版.
 
-如果您使用 Unity 5.2 或者之后的版本, 建议使用引擎内 [Services window in Unity][3].
+如果您使用 Unity 5.5 或者之后的版本, 可以使用引擎内 [Services window in Unity][3].
+(您也许会看到有文档中说5.2之后即可, 但由于稳定性等原因, 在5.2-5.4的所有版本中, 还是建议使用asset package. )
 
-如果使用 Unity 4.3 及以上版本, 那么可以使用Unity资源包 [Unity Ads asset package][4] 的形式
+如果使用 Unity 4.7 及以上版本, 那么可以使用Unity资源包 [Unity Ads asset package][4] 的形式
 
 不管以哪种形式, 都建议使用最新的 Unity Ads.
 
@@ -147,19 +148,13 @@ Zone ID = Placement ID = Integration ID
 <a name="fields-mean"></a>
 #### 在报表里的, ad requests(广告请求), available(可用广告), fill rate(填充率), view(观看), impression(展示) 这些字段都是什么意思?
 
-一般在SDK初始化的时候产生 ad request. Available 是指 ad request 所返回的可用广告数. Fill rate (填充率) 标志广告请求与返回之间的关系.
+1. adrequest是指向服务器发出请求询问是否有广告.
+2. available是对adrequest的回应, 如果结果是有广告可用的话就计一个available.
+3. fill rate是指available/adrequest的比率. 
+4. view是指观看完成的数量.
+5. impression是指开是观看的数量.
 
-需要注意以下几点:
-
-1. 可用广告的内容是最多可达25个广告的列表.
-
-2. 不管返回了几个可用广告, 只算作1个available(一个有可用广告的返回).
-
-3. 由于性能原因, 在报表中的请求和有可用广告的返回, 都是仅显示采样数据, 而非真实数据. 每第23个请求和可用才被采集, 所以您可能会注意到, 这些数字都是23的倍数. 
-
-4. 在初始化之后, 每展示10个广告后, 会重新发起一次广告请求, 来获取最新的可用广告列表.
-
-最后, 展示(impression)是代表广告开始量的数据, 观看(view, completed view)是代表玩家观看完整视频数量的数据. 展示和观看都是真实数据, 而不是请求和可用那种采样数据.
+额外需要注意的是, 由于性能原因, 在报表中的请求和有可用广告的返回, 都是仅显示采样数据, 而非真实数据. 每第23个请求和可用才被采集, 所以您可能会注意到, 这些数字都是23的倍数.  展示和观看的数据是真实数据, 而不是请求和可用那种采样数据.
 
 [⇧ Back to top](#stats-faqs)
 
