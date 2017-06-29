@@ -152,7 +152,7 @@ Zone ID = Placement ID = Integration ID
 2. available是对adrequest的回应, 如果结果是有广告可用的话就计一个available.
 3. fill rate是指available/adrequest的比率. 
 4. view是指观看完成的数量.
-5. impression是指开是观看的数量.
+5. impression是指开始观看的数量.
 
 额外需要注意的是, 由于性能原因, 在报表中的请求和有可用广告的返回, 都是仅显示采样数据, 而非真实数据. 每第23个请求和可用才被采集, 所以您可能会注意到, 这些数字都是23的倍数.  展示和观看的数据是真实数据, 而不是请求和可用那种采样数据.
 
