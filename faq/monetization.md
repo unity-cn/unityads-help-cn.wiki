@@ -328,6 +328,6 @@ VAT (Value Added Tax)是欧盟(European Union)需要的.
 [17]: https://secure.applifier.com/unityads/files/Invoice_example-UnityAds.xlsx
 [18]: https://secure.applifier.com/unityads/files/WireTransferForm-UnityAds.pdf
 [19]: https://secure.applifier.com/unityads/files/PaymentRequest-UnityAds.pdf
-[20]: https://oc.unity3d.com/index.php/s/mqSLP3A33jVlDsi
+[20]: https://oc.unity3d.com/index.php/s/mqSLP3A33jVlDsi/download
 [100]: ../help/contact
 [200]: mailto:accountspayable-fi@unity3d.com
