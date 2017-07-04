@@ -215,7 +215,7 @@ Zone ID = Placement ID = Integration ID
 <a name="how-does-the-payment-process-work-"></a>
 #### 付款流程是什么样的?
 
-Unity Ads 现在只支持电汇的方式支付给开发者收入. 每次想要请求支付, 开发者需要向[accountspayable-fi@unity3d.com][200]提交一个发票, [模板在这里][17]. 最小的提交金额是 $100 USD.
+Unity Ads 现在只支持电汇的方式支付给开发者收入. 每次想要请求支付, 开发者需要向[accountspayable-fi@unity3d.com][200]提交一个发票, [模板在这里][20]. 最小的提交金额是 $100 USD.
 
 在第一次提交发票的同时, 还需要包含一份[银行信息表][18].
 另外也可以参考[有中文注释的银行信息表](https://oc.unity3d.com/index.php/s/jhlYb5k4WckPGbX).
@@ -236,7 +236,7 @@ Unity Ads 现在只支持电汇的方式支付给开发者收入. 每次想要�
 <a name="what-information-is-required-in-the-invoice-"></a>
 #### 发票上哪些信息是必须的?
 
-可以参考[发票模板][17]以及[支付说明文档(Payment Request Documentation)][19]
+可以参考[发票模板][20]以及[支付说明文档(Payment Request Documentation)][19]
 
 [⇧ Back to top](#payment-faqs)
 
@@ -296,7 +296,7 @@ VAT (Value Added Tax)是欧盟(European Union)需要的.
 <a name="when-can-i-expect-to-be-paid-"></a>
 #### 我多久才能收到付款?
 
-从收到发票开始, 我们要花30天的时间来处理和付款. 之后的汇款途径中可能也会经过几个工作日的时间. 请使用[发票模板][17]并发给正确的邮箱地址[accountspayable-fi@unity3d.com][200], 这样我们的系统就能够正确的处理啦.
+从收到发票开始, 我们要花30天的时间来处理和付款. 之后的汇款途径中可能也会经过几个工作日的时间. 请使用[发票模板][20]并发给正确的邮箱地址[accountspayable-fi@unity3d.com][200], 这样我们的系统就能够正确的处理啦.
 
 [⇧ Back to top](#payment-faqs)
 
@@ -328,5 +328,6 @@ VAT (Value Added Tax)是欧盟(European Union)需要的.
 [17]: https://secure.applifier.com/unityads/files/Invoice_example-UnityAds.xlsx
 [18]: https://secure.applifier.com/unityads/files/WireTransferForm-UnityAds.pdf
 [19]: https://secure.applifier.com/unityads/files/PaymentRequest-UnityAds.pdf
+[20]: https://oc.unity3d.com/index.php/s/mqSLP3A33jVlDsi
 [100]: ../help/contact
 [200]: mailto:accountspayable-fi@unity3d.com

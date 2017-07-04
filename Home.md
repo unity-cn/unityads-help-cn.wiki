@@ -6,6 +6,7 @@
 * [开发者合同下载](https://oc.unity3d.com/index.php/s/FaWp2DkhyU2tElQ/download)
 
 ## 头条
+* 2017.7.04, FAQ中所下载的invoice模板, 增加了中文注释.
 * 2016.12.20, [Unity Ads 开发者后台操作完全手册](https://oc.unity3d.com/index.php/s/BHGsof6cEBS9dwE)制作完成
 * 2016.12.14, [Unity Ads 开发者手册](https://oc.unity3d.com/index.php/s/zvY8AL2lcx0W75S)更新至2.0.
 * 2016.11.11, [Unity Ads 开发者控制台](http://dashboard.unityads.unity3d.com/)增加了对简体中文的支持.
