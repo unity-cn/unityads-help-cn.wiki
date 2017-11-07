@@ -51,9 +51,10 @@ Sort: 2
 
 建议使用最新的稳定版.
 
-如果您使用 Unity 5.2 或者之后的版本, 建议使用引擎内 [Services window in Unity][3].
+如果您使用 Unity 5.5 或者之后的版本, 可以使用引擎内 [Services window in Unity][3].
+(您也许会看到有文档中说5.2之后即可, 但由于稳定性等原因, 在5.2-5.4的所有版本中, 还是建议使用asset package. )
 
-如果使用 Unity 4.3 及以上版本, 那么可以使用Unity资源包 [Unity Ads asset package][4] 的形式
+如果使用 Unity 4.7 及以上版本, 那么可以使用Unity资源包 [Unity Ads asset package][4] 的形式
 
 不管以哪种形式, 都建议使用最新的 Unity Ads.
 
@@ -147,19 +148,13 @@ Zone ID = Placement ID = Integration ID
 <a name="fields-mean"></a>
 #### 在报表里的, ad requests(广告请求), available(可用广告), fill rate(填充率), view(观看), impression(展示) 这些字段都是什么意思?
 
-一般在SDK初始化的时候产生 ad request. Available 是指 ad request 所返回的可用广告数. Fill rate (填充率) 标志广告请求与返回之间的关系.
+1. adrequest是指向服务器发出请求询问是否有广告.
+2. available是对adrequest的回应, 如果结果是有广告可用的话就计一个available.
+3. fill rate是指available/adrequest的比率. 
+4. view是指观看完成的数量.
+5. impression是指开始观看的数量.
 
-需要注意以下几点:
-
-1. 可用广告的内容是最多可达25个广告的列表.
-
-2. 不管返回了几个可用广告, 只算作1个available(一个有可用广告的返回).
-
-3. 由于性能原因, 在报表中的请求和有可用广告的返回, 都是仅显示采样数据, 而非真实数据. 每第23个请求和可用才被采集, 所以您可能会注意到, 这些数字都是23的倍数. 
-
-4. 在初始化之后, 每展示10个广告后, 会重新发起一次广告请求, 来获取最新的可用广告列表.
-
-最后, 展示(impression)是代表广告开始量的数据, 观看(view, completed view)是代表玩家观看完整视频数量的数据. 展示和观看都是真实数据, 而不是请求和可用那种采样数据.
+额外需要注意的是, 由于性能原因, 在报表中的请求和有可用广告的返回, 都是仅显示采样数据, 而非真实数据. 每第23个请求和可用才被采集, 所以您可能会注意到, 这些数字都是23的倍数.  展示和观看的数据是真实数据, 而不是请求和可用那种采样数据.
 
 [⇧ Back to top](#stats-faqs)
 
@@ -220,7 +215,7 @@ Zone ID = Placement ID = Integration ID
 <a name="how-does-the-payment-process-work-"></a>
 #### 付款流程是什么样的?
 
-Unity Ads 现在只支持电汇的方式支付给开发者收入. 每次想要请求支付, 开发者需要向[accountspayable-fi@unity3d.com][200]提交一个发票, [模板在这里][17]. 最小的提交金额是 $100 USD.
+Unity Ads 现在只支持电汇的方式支付给开发者收入. 每次想要请求支付, 开发者需要向[accountspayable-fi@unity3d.com][200]提交一个发票, [模板在这里][20]. 最小的提交金额是 $100 USD.
 
 在第一次提交发票的同时, 还需要包含一份[银行信息表][18].
 另外也可以参考[有中文注释的银行信息表](https://oc.unity3d.com/index.php/s/jhlYb5k4WckPGbX).
@@ -241,7 +236,7 @@ Unity Ads 现在只支持电汇的方式支付给开发者收入. 每次想要�
 <a name="what-information-is-required-in-the-invoice-"></a>
 #### 发票上哪些信息是必须的?
 
-可以参考[发票模板][17]以及[支付说明文档(Payment Request Documentation)][19]
+可以参考[发票模板][20]以及[支付说明文档(Payment Request Documentation)][19]
 
 [⇧ Back to top](#payment-faqs)
 
@@ -301,7 +296,7 @@ VAT (Value Added Tax)是欧盟(European Union)需要的.
 <a name="when-can-i-expect-to-be-paid-"></a>
 #### 我多久才能收到付款?
 
-从收到发票开始, 我们要花30天的时间来处理和付款. 之后的汇款途径中可能也会经过几个工作日的时间. 请使用[发票模板][17]并发给正确的邮箱地址[accountspayable-fi@unity3d.com][200], 这样我们的系统就能够正确的处理啦.
+从收到发票开始, 我们要花30天的时间来处理和付款. 之后的汇款途径中可能也会经过几个工作日的时间. 请使用[发票模板][20]并发给正确的邮箱地址[accountspayable-fi@unity3d.com][200], 这样我们的系统就能够正确的处理啦.
 
 [⇧ Back to top](#payment-faqs)
 
@@ -333,5 +328,6 @@ VAT (Value Added Tax)是欧盟(European Union)需要的.
 [17]: https://secure.applifier.com/unityads/files/Invoice_example-UnityAds.xlsx
 [18]: https://secure.applifier.com/unityads/files/WireTransferForm-UnityAds.pdf
 [19]: https://secure.applifier.com/unityads/files/PaymentRequest-UnityAds.pdf
+[20]: https://oc.unity3d.com/index.php/s/mqSLP3A33jVlDsi/download
 [100]: ../help/contact
 [200]: mailto:accountspayable-fi@unity3d.com
