@@ -3,26 +3,22 @@ Title: Monetization Stats API
 Sort: 21
 */
 
-Unity Ads 为开发者和广告主提供CSV格式的数据统计API(Statistics API, Stats API). 统计API 可以用来把游戏和广告统计数据抓取开发者自己的系统里. 一种比较常见的做法是做一个自动读取它的功能经常自动把数据取得到自己的系统里.
+Unity Ads 为开发者提供了CSV格式的数据统计API(Statistics API, Stats API). 数据统计API所抓到的数据与开发者在[开发者后台](https://operate.dashboard.unity3d.com/)里看到的相同. 数据统计API可以用来通过编程的方式拉取数据以便使用在自己的系统里.
 
 
 ### 概览
-统计API有2个阶段的工作: 首先用户发出一个GET请求进行验证, 当验证通过后会返回一个302的重定向消息. 这个返回里会包含最终统计服务器的链接.
-之后, 再发出一个GET请求, 服务器会返回一个body中包含一个CSV格式的消息.
+统计API会做2个阶段的事情: 
 
-```
-Date,Target campaign id,Target name,clicks
-2013-02-28 00:00:00,"5065e1f1fdeb285e4d0430ce","Campaign 1",129
-2013-02-28 00:00:00,"50ed569d57fe1e324415fbf7","Campaign 2",428
-2013-02-28 00:00:00,"50eeb7c39610c9d21c0225cb","Campaign 3",812
-2013-02-28 00:00:00,"511e5f7a73452a3363062d5d","Campaign 4",130
-...
-```
+1. 首先用户发出一个GET请求进行验证, 当验证通过后会返回一个302的重定向消息. 这个返回里会包含最终统计服务器的链接.
+2. 之后, 再发出一个GET请求, 服务器会返回一个body中包含一个CSV格式的消息.
+
+
 
 ### 验证
-想要使用Unity Ads统计API, 首先你要在[开发者控制台(Dashboard)][1]上拿到一个API key.
+要使用Unity Ads统计API, 需要在[开发者控制台(Dashboard)](https://operate.dashboard.unity3d.com/)上拿到一个API key.
 
-API key需要放在验证请求URL的 `apikey` HTTP GET 参数值处.
+API key需要放在验证请求URL的参数 `apikey`的值里.
+
 在成功完成验证后, 服务器会返回一个`HTTP 302`重定向消息. 统计数据的目标地址会在这个重定向消息的`Location` HTTP-header里. 真正的数据会在这个`Location`的URL里. 
 如果验证失败的话, 会返回一个 `HTTP 500` 的消息, 消息体里包含错误信息.
 
