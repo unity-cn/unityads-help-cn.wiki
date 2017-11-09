@@ -2,10 +2,11 @@
 
 ## 置顶
 * [流量变现常见问题(中文FAQ)](monetization)
-* [《开发者集成与操作手册》](https://oc.unity3d.com/index.php/s/zvY8AL2lcx0W75S) , [《Unity Ads 开发者后台操作完全手册》](https://oc.unity3d.com/index.php/s/BHGsof6cEBS9dwE)
+* [《开发者集成与操作手册》](https://oc.unity3d.com/index.php/s/zvY8AL2lcx0W75S) , [《Unity Ads 开发者后台操作手册》](https://oc.unity3d.com/index.php/s/5V9GATHdLeG33IU)
 * [开发者合同下载](https://oc.unity3d.com/index.php/s/FaWp2DkhyU2tElQ/download)
 
 ## 头条
+* 2017.11.9, Unity Ads开发者后台操作手册更新
 * 2017.7.04, FAQ中所下载的invoice模板, 增加了中文注释.
 * 2016.12.20, [Unity Ads 开发者后台操作完全手册](https://oc.unity3d.com/index.php/s/BHGsof6cEBS9dwE)制作完成
 * 2016.12.14, [Unity Ads 开发者手册](https://oc.unity3d.com/index.php/s/zvY8AL2lcx0W75S)更新至2.0.
