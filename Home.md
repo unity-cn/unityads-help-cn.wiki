@@ -6,6 +6,7 @@
 * [开发者合同下载](https://oc.unity3d.com/index.php/s/FaWp2DkhyU2tElQ/download)
 
 ## 头条
+* 2017.11.10, 常见问题新增Unity视频广告设计指南
 * 2017.11.9, Unity Ads开发者后台操作手册更新
 * 2017.7.04, FAQ中所下载的invoice模板, 增加了中文注释.
 * 2016.12.20, [Unity Ads 开发者后台操作完全手册](https://oc.unity3d.com/index.php/s/BHGsof6cEBS9dwE)制作完成
