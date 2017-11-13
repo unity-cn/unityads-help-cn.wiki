@@ -13,8 +13,7 @@
 插页广告并非一无是处，但我们需要了解这类广告的局限性，以及如何设计流程才能将对玩家体验的影响降至最低。偶尔让玩家休息一会，这种游戏设计反而会带来更佳的效果。在持续高度紧张的游戏过程中，玩家不可能无限保持高度集中的精力，尤其是在手机或平板等移动设备上。如果不给玩家喘息的机会，玩家可能会放弃这款游戏，甚至将其视为疲劳的代名词从此加入黑名单。长远来看，玩家需要一段自然冷却的时间。从设计角度来说，可以将玩家的参与度视为钟摆，向中心摆动时玩家参与度逐步提高，指针走到正下方时到达顶峰，然后随着指针向上摆动玩家逐渐放松，放松之后再随着钟摆回到高潮。《Dumb Ways to Die 2》就是采用这种设计的最佳案例之一。
 
 ### 视频广告
-
-<embed height="415" width="544" quality="high" allowfullscreen="true" type="application/x-shockwave-flash" src="//static.hdslb.com/miniloader.swf" flashvars="aid=16284638&page=4" pluginspage="//www.adobe.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash"></embed>
+<iframe height= 300 width= 100% src="https://www.bilibili.com/video/av16284638/index_4.html" frameborder=0 allowfullscreen></iframe>
 
 在[《Dumb Ways to Die 2》](https://vid.me/y1d)中，随着玩家理解游戏机制、成功执行任务并缩短任务时间，游戏体验的紧张程度也会不断升级。如果玩家在游戏中死亡，也可以很快重新开始，但如果回到地图（带有很多小游戏菜单的界面），游戏就会展示广告。这时玩家已经做出了改变，所以对游戏体验影响最小。
 
@@ -33,8 +32,7 @@
 更重要的是，观看视频广告后获得奖励本质上就是游戏体验的一部分。玩家不用下载广告中的游戏就可以获得奖励，如果下载一定是因为玩家真正感兴趣。这样做最终会为开发者带来可观收入，同时也有利于保持玩家的参与度。
 
 ### 加入激励
-
-<embed height="415" width="544" quality="high" allowfullscreen="true" type="application/x-shockwave-flash" src="//static.hdslb.com/miniloader.swf" flashvars="aid=16284638&page=2" pluginspage="//www.adobe.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash"></embed>
+<iframe height= 300 width= 100% src="https://www.bilibili.com/video/av16284638/index_2.html" frameborder=0 allowfullscreen></iframe>
 
 这让我们有了新的认识，就是观看视频广告获得的奖励必须具有吸引力，而且是玩家想要的。在游戏《Angry Birds Transformers》中，成功跑完一局后玩家会有面板显示玩家分数，并提供观看视频让分数翻倍的机会。对于这类动作游戏来说，这是在游戏过程与广告体验中奖励玩家的完美方式。
 
@@ -44,7 +42,7 @@
 
 ### 免费金币
 
-<embed height="415" width="544" quality="high" allowfullscreen="true" type="application/x-shockwave-flash" src="//static.hdslb.com/miniloader.swf" flashvars="aid=16284638&page=1" pluginspage="//www.adobe.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash"></embed>
+<iframe height= 300 width= 100% src="https://www.bilibili.com/video/av16284638/index_1.html" frameborder=0 allowfullscreen></iframe>
 
 [《Hill Climb Racing》](https://vid.me/g1j)等游戏表明，游戏内货币对玩家来说是有真正价值的。它可以帮助玩家获得新车型、燃料、地图以及其它奖励。这些都是短期内一次性获得的资源，对于游戏变现来说是完美选择。但也有例外，有些游戏货币就相当于玩家游戏进度的代理。如果将其作为观看视频的奖励就有些难度。在游戏《Hill Climb Racing》中他们更加强调购买金币而非获得“免费金币”，将“免费金币”作为购买行为的最终选项。对于有些游戏来说，这种做法可能会适得其反，更佳的方式是观看视频来获得金币或游戏资源。
 
@@ -52,7 +50,7 @@
 
 ### 最佳案例
 
-<embed height="415" width="544" quality="high" allowfullscreen="true" type="application/x-shockwave-flash" src="//static.hdslb.com/miniloader.swf" flashvars="aid=16284638&page=3" pluginspage="//www.adobe.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash"></embed>
+<iframe height= 300 width= 100% src="https://www.bilibili.com/video/av16284638/index_3.html" frameborder=0 allowfullscreen></iframe>
 
 由Hipster Whale开发的优秀游戏[《天天过马路》](https://vid.me/ZKPU)充分说明了接入广告完全不用牺牲用户体验。我们可以事先告诉玩家观看广告带来的收益，这样毫不突兀，玩家也可以自行选择。可以在结算页的分数及重新开始旁边放上广告选项。该选项并非随时可见，所以玩家不需要主动忽视它。还会给予玩家动机，因为可能只要“56个金币”就可以获得一个随机角色，而观看广告可以直接获得20个金币。玩家不会觉得反感，而是被激励。在《天天过马路》中观看广告成为了一种娱乐，同时也是发现新道具的方式，还可以通过拉杆来获得新角色。损失的金币通过观看广告就可以轻松赚回来，玩家也会乐在其中。
 
@@ -66,6 +64,7 @@
 * 如何保证它不会打扰游戏体验？
 
 希望以上内容对大家有帮助。有兴趣的读者还可观看下面的视频了解更多信息：
+
 <embed height="415" width="544" quality="high" allowfullscreen="true" type="application/x-shockwave-flash" src="//static.hdslb.com/miniloader.swf" flashvars="aid=16284638&page=5" pluginspage="//www.adobe.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash"></embed>
 
 原文链接：[https://blogs.unity3d.com/cn/2015/04/15/a-designers-guide-to-using-video-ads/](https://blogs.unity3d.com/cn/2015/04/15/a-designers-guide-to-using-video-ads/)
