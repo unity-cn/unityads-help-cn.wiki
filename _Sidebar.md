@@ -2,11 +2,12 @@
 
 ## 置顶
 * [流量变现常见问题(中文FAQ)](monetization)
-* [开发者集成与操作手册](https://oc.unity3d.com/index.php/s/zvY8AL2lcx0W75S)
+* [《基本操作与集成手册》](https://oc.unity3d.com/index.php/s/givVc2BgC1GiJIk)
 * [《Unity Ads 开发者后台操作手册》](https://oc.unity3d.com/index.php/s/5V9GATHdLeG33IU)
 * [开发者合同下载](https://oc.unity3d.com/index.php/s/FaWp2DkhyU2tElQ/download)
 
 ## 头条
+* 2017.11.16, 更新了[《基本操作与集成手册》](https://oc.unity3d.com/index.php/s/givVc2BgC1GiJIk)
 * 2017.11.16, Unity Ads 流量变现指南新增[奖励性视频广告最佳实践](https://github.com/unity-cn/unityads-help-cn/blob/master/Best%20Practice.pdf)
 * 2017.11.10, Unity Ads 流量变现指南新增[Unity视频广告设计指南](Unity视频广告设计指南)
 * 2017.11.9, [Unity Ads开发者后台操作手册](https://oc.unity3d.com/index.php/s/5V9GATHdLeG33IU)更新
