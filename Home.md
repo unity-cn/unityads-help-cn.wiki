@@ -6,9 +6,9 @@
 * [开发者合同下载](https://oc.unity3d.com/index.php/s/FaWp2DkhyU2tElQ/download)
 
 ## 头条
-* 2017.11.16, 常见问题新增奖励性视频广告最佳实践
-* 2017.11.10, 常见问题新增Unity视频广告设计指南
-* 2017.11.9, Unity Ads开发者后台操作手册更新
+* 2017.11.16, Unity Ads 流量变现指南新增[奖励性视频广告最佳实践](https://github.com/unity-cn/unityads-help-cn/blob/master/Best%20Practice.pdf)
+* 2017.11.10, Unity Ads 流量变现指南新增[Unity视频广告设计指南](Unity视频广告设计指南)
+* 2017.11.9, [Unity Ads开发者后台操作手册](https://oc.unity3d.com/index.php/s/5V9GATHdLeG33IU)更新
 * 2017.7.04, FAQ中所下载的invoice模板, 增加了中文注释.
 * 2016.12.20, [Unity Ads 开发者后台操作完全手册](https://oc.unity3d.com/index.php/s/BHGsof6cEBS9dwE)制作完成
 * 2016.12.14, [Unity Ads 开发者手册](https://oc.unity3d.com/index.php/s/zvY8AL2lcx0W75S)更新至2.0.
@@ -24,9 +24,10 @@
 
 
 
-## Unity Ads 流量变现成指南
+## Unity Ads 流量变现指南
 
-* [为视频广告进行设计](design-guide)
+* [视频广告设计指南](Unity视频广告设计指南)
+* [奖励性视频广告最佳实践](https://github.com/unity-cn/unityads-help-cn/blob/master/Best%20Practice.pdf)
 * [广告位(Placement)的介绍](placements)
 * [统计API](stats-api)
 
@@ -71,8 +72,6 @@
 ## 常见问题（FAQ）
 
 * [流量变现相关 FAQ](monetization)
-* [Unity视频广告设计指南](Unity视频广告设计指南)
-* [奖励性视频广告最佳实践](奖励性视频广告最佳实践)
 
 ## 合同和服务条款
 
