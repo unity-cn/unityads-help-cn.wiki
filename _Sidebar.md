@@ -7,6 +7,7 @@
 * [开发者合同下载](https://oc.unity3d.com/index.php/s/FaWp2DkhyU2tElQ/download)
 
 ## 头条
+* 2017.11.17, Unity Ads 流量变现指南新增[移动视频广告白皮书](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ad%20Whitepaper%20CN.pdf)
 * 2017.11.16, 更新了[《基本操作与集成手册》](https://oc.unity3d.com/index.php/s/givVc2BgC1GiJIk)
 * 2017.11.16, Unity Ads 流量变现指南新增[奖励性视频广告最佳实践](https://github.com/unity-cn/unityads-help-cn/blob/master/Best%20Practice.pdf)
 * 2017.11.10, Unity Ads 流量变现指南新增[Unity视频广告设计指南](Unity视频广告设计指南)
@@ -22,8 +23,8 @@
 * 2016.07, 发现 Unity 5.3 的 Services window 有的时候 gameid 不更新, 所以使用 5.3 及以前 Services window 的开发者, 不要忘记对照 dashboard 上检查 gameid是否正确.
 
 ## Unity Ads 开发者, 流量变现成指导
-
-* [为视频广告进行设计](design-guide)
+* [移动视频广告白皮书](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ad%20Whitepaper%20CN.pdf)
+* [视频广告设计指南](Unity视频广告设计指南)
 * [广告位(Placement)的介绍](placements)
 * [统计API](stats-api)
 
