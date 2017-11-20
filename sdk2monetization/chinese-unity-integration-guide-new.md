@@ -1,105 +1,102 @@
 /*  
-Title: Integration Guide for Unity
+Title: Unity 编辑器集成指南
 Description: A guide to integrating Unity Ads in Unity  
 Sort: 11  
 */
 
-This guide covers both methods for integrating Unity Ads in the Unity engine:
+这篇指南中包含以下两种在Unity里集成UnityAds的方式。
 
-* Services Window integration
-* Asset Package integration
+* 服务窗口（Services Window）方式。
+* 资源包（Asset Package）方式。
 
-**Contents**
+**大纲**
 
-* Setting build targets
-* Enabling the Ads Service
-    * Services Window method
-    * Asset Package method
-* Showing an ad
-* Rewarding players for watching ads
-    * Example rewarded ads button code
-* Managing Settings in the Ads Dashboard
+* 设置 build targets
+* 使用Unity Ads
+    * 服务窗口（Services Window）方式
+    * 资源包（Asset Package）方式
+* 展示广告
+* 奖励玩家
+    * 奖励按钮示例
+* 在Dashboard上管理设置
 
-## Setting build targets
+## 设置 build targets
 
-Configure your project for a supported platform using the [Build Settings window](BuildSettings).
+在 [Build Settings window](BuildSettings) 中配置一个支持的平台.
 
-Set the platform to __iOS__ or __Android__, then click __Switch Platform__.
+选择 __iOS__ 或者 __Android__, 然后点击 __Switch Platform__.
 
 ![The Build Settings window](https://docs.unity3d.com/uploads/Main/BuildTargets.png "The Build Settings window")
 
-## Enabling the Ads Service
+## 使用Unity Ads
 
-This process varies slightly depending on your integration preference; the Services Window method or the Asset Package method.
+使用Services Window或者Asset Package的方式及城市，所需的步骤略微有些不同。
 
-### Services Window method
-To enable Ads, you need to configure your project for Unity Services. This requires setting an __Organization__ and __Project Name__. See documentation on [setting up Services](https://docs.unity3d.com/Manual/SettingUpProjectServices.html). 
+### 服务窗口（Services Window）方式
+开启广告服务的前提是项目关联了（已有或新建）的Unity服务项目。详细步骤请参考 [配置服务（Services）](https://docs.unity3d.com/Manual/SettingUpProjectServices.html). 
 
-With Services set up, you can enable Unity Ads:
+Service配置好后，就可以开启Unity Ads了:
 
-1. In the Unity Editor, select __Window__ > __Services__ to open the Services window.
-2. Select __Ads__ from the Services window menu.
-3. Click the toggle to the right to enable the Ads Service (see image below).
-4. Specify whether your product targets children under 13, by clicking in the checkbox then click __Continue__.
+1. 在Unity编辑器里开启服务窗口： 选择 __Window__ > __Services__ .
+2. 从服务列表里选择 __Ads__ 。
+3. 点击开关来开启服务（如图所示）。
+4. 如果您的游戏遵从美国儿童隐私保护法，专门为美国13岁以下的儿童定制，请勾选 your product targets children under 13 （一般不需要勾选）, 然后点击继续（__Continue__）。
 
-![Services Window](https://docs.unity3d.com/uploads/Main/ServicesWindow.png "Services window in the Unity Editor (left) and the Ads section of the Services window with the enable toggle  (middle, right)")
+![Services Window](https://docs.unity3d.com/uploads/Main/ServicesWindow.png)
 
-### Asset Package method
-Before integrating Ads the Asset Package, you need to create a Unity Ads Game ID, as described below.
+### 资源包（Asset Package）的方式
+在上面使用服务窗口的方法里，由于关联了一个项目，所以它能读取到GameID从而为开发者进行初始化。使用Asset Package时，与Service Window唯一的区别是需要在源代码中传入GameID对UnityAds进行初始化。
 
-**Create a Unity Ads Game ID**
+**获得GameID**
 
-1. In your web browser, navigate to the [Unity Ads Dashboard](https://dashboard.unityads.unity3d.com/), using your Unity Developer Network [UDN](https://id.unity.com/account/new) Account, and select __Add new project__.<br/><br/>![Add a new project](https://docs.unity3d.com/uploads/Main/NewProject.png)
+1. 在浏览器中打开 [UnityAds开发者操作台](https://operate.dashboard.unity3d.com/organizations/12369529519373/projects), 选择已有的项目或者新建一个项目.
 
-2. Select applicable platforms (iOS, Android, or both).<br/><br/>![Select your platform](https://docs.unity3d.com/uploads/Main/SelectPlatforms.png)
+2. 选择一个平台 (iOS, Android, or both).
+ 
+![Select your platform](https://docs.unity3d.com/uploads/Main/SelectPlatforms.png)
 
-3. Locate the platform-specific `Game ID` and copy it for later.<br/><br/>![Locate your Game ID](https://docs.unity3d.com/uploads/Main/CopyGameID.png)
+3. 您可以看到每个平台所对应的 `Game ID` 。同一个游戏，您可能想要发布到不同的平台，每个平台会对应一个Game ID。
 
-**Integrate Ads to the Asset Package**
+![Locate your Game ID](https://docs.unity3d.com/uploads/Main/CopyGameID.png)
 
-1. Declare the Unity Ads namespace, `UnityEngine.Advertisements` in the header of your script (see [UnityEngine.Advertisements](https://docs.unity3d.com/ScriptReference/Advertisements.Advertisement.html) documentation): <br/>
-      
+> 更详细的如何创建和管理项目及平台，请参见[中文文档](https://github.com/unity-cn/unityads-help-cn/wiki)中的《后台操作手册》
+
+**初始化Unity Ads**
+
+
+使用前面取得的Game ID 初始化Unity Ads, `gameId`: <br/>
+
+  ```
+      Advertisement.Initialize(string gameId)
+  ```
+
+**注意**: 通常需要尽早初始化UnityAds。比如在一个Start()方法里。
+
+## 展示广告
+
+
+1. 声明使用Unity Ads命名空间, `UnityEngine.Advertisements`t (详见 [UnityEngine.Advertisements](https://docs.unity3d.com/ScriptReference/Advertisements.Advertisement.html) ): <br/>
+    ​    
     ```
         using UnityEngine.Advertisements;
     ```
 
-2. Inititalize Unity Ads in your script using the copied Game ID string, `gameId`: <br/>
-
-	```
-	    Advertisement.Initialize(string gameId)
-	```
-	
-**Note**: The initialization call typically goes in the `Start()` function of your code.
-
-## Showing ads
-
-**Note**: Unity Ads is available from the Services Window in Unity 5.2 or later.
-
-With the Service enabled, you can implement the code in any script to display ads.
-
-1. Declare the Unity Ads namespace, `UnityEngine.Advertisement` in the header of your script (see [ UnityEngine.Advertisements](https://docs.unity3d.com/ScriptReference/Advertisements.Advertisement.html) documentation): <br/>
-      
-   ```
-   using UnityEngine.Advertisements;   
-   ```
-
-2. Call the `Show()` function to display an ad: <br/> 
+2. 调用 `Show()` 展示一个视频广告 <br/> 
 
     ```
     Advertisement.Show()
     ```
 
-## Rewarding players for watching ads
+## 对看完视频的玩家给予奖励
 
-Rewarding players for watching ads increases user engagement, resulting in higher revenue. For example, games may reward players with in-game currency, consumables, additional lives, or experience-multipliers.
+对看完视频的玩家给与奖励，可以提高玩家的参与度，从而带来更高的收入。比如可以奖励游戏内货币，消费品，更多生命，或者经验翻倍等。
 
-To reward players for completing a video ad, use the `HandleShowResult` callback method in the example below. Be sure to check that the `result` is equal to `ShowResult.Finished`, to verify that the user hasn't skipped the ad.
+使用ShowOptions的resultCallback属性来在展示视频的时候挂接一个callback方法。需要确保检查`ShowResult.Finished`以确保奖励在玩家观看完整视频后才被给与。
 
-1. In your script, add a callback method.
-2. Pass the method as a parameter when when calling `Show()`.
-3. Call `Show()` with the `"rewardedVideo"` placement to make the video unskippable.
+1. 在脚本里，添加一个callback处理方法HandleShowResult。
+2. 把配置号resultCallback的ShowOptions传入 `Show()`方法。
 
-**Note**: See [Unity Ads documentation](https://unityads.unity3d.com/help/monetization/placements) for more detailed information on `placements`.
+**注意**: 在调用Show()的时候，可以传入指定的PlacementID，关于Placement的详细信息，请见[Unity Ads documentation](https://unityads.unity3d.com/help/monetization/placements)。
 
 ```cs
 void ShowRewardedVideo ()
@@ -107,7 +104,7 @@ void ShowRewardedVideo ()
     ShowOptions options = new ShowOptions();
 	options.resultCallback = HandleShowResult;
 	
-	Advertisement.Show("rewardedVideo", options);
+	Advertisement.Show(options);
 }
 
 void HandleShowResult (ShowResult result)
@@ -124,16 +121,16 @@ void HandleShowResult (ShowResult result)
 }
 ```
 
-### Example rewarded ads button code
+### 一个奖励视频广告的按钮示例
 
-Use the code below to create a rewarded ads button. The ads button displays an ad when pressed as long as ads are available.
+使用下面代码来创建一个奖励视频广告的按钮。在有广告加载好的时候，点击这个按钮会展示一个视频广告。
 
-1. Select __Game Object__ > __UI__ > __Button__ to add a button to your [Scene](https://docs.unity3d.com/Manual/UsingTheSceneView.html).
-2. Select the button you added to your Scene, then add a script component to it using the [Inspector](https://docs.unity3d.com/Manual/UsingTheInspector.html). (In the Inspector, select  __Add Component__ > __New Script__ .)
-3. [Open the script](https://docs.unity3d.com/Manual/CreatingAndUsingScripts.html) and add the following code: <br/> <br/>**Note**: The two sections of code that are specific to Asset Package integration are called out in comments. <br/> 
+1. 选择 __Game Object__ > __UI__ > __Button__ 在您的 [Scene](https://docs.unity3d.com/Manual/UsingTheSceneView.html)里添加一个按钮。
+2. 选择刚刚添加的这个按钮，为其添加一个脚本组件，在 [Inspector](https://docs.unity3d.com/Manual/UsingTheInspector.html)中，, 选择  __Add Component__ > __New Script__ 。
+3. [Open the script](https://docs.unity3d.com/Manual/CreatingAndUsingScripts.html) 添加如下代码 <br/> 
 
 ``` cs
- using UnityEngine;
+using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.Advertisements;
 
@@ -201,21 +198,22 @@ public class UnityAdsButton : MonoBehaviour
 }
 ```
 
-4. Press __Play__ in the Unity Editor to test the Ads button integration.
-
-For further guidance, see the [Unity Ads forum](https://forum.unity3d.com/forums/unity-ads.67).
+4. 在UnityEditor里点击 __Play__ 来测试是否集成成功。
 
 -------------------------------------------------------------------------
 
-## Managing settings in the Ads Dashboard
+## 在开发者控制台上管理Unity Ads的设置
 
-Use settings to modify placements and other game-specific settings in your project. (See [Unity Ads documentation](https://unityads.unity3d.com/help/monetization/placements) for further information on placements.)
+在Unity Ads的开发者控制台上,可以针对平台,以及广告位层面调整一些设置。
 
-1. In your web browser, navigate to the [Unity Ads Dashboard](https://dashboard.unityads.unity3d.com/), using your Unity Developer Network [UDN](https://id.unity.com/account/new) Account, and locate the project for your game. <br/> <br/>
+1. 在浏览器里打开 [Unity Ads Dashboard](https://dashboard.unityads.unity3d.com/), 选择您想要查看或者修改的游戏项目. 
+
     ![Unity Ads Dashboard with project selection highlighted](https://docs.unity3d.com/uploads/Main/DashSelectProject.png "Unity Ads Dashboard with project selection highlighted")
 
-2. Select an applicable platform (iOS or Android). <br/><br/> 
+2. 选择想要修改的平台 (iOS 或者 Android). 
+
     ![Unity Ads Dashboard with platform selection highlighted](https://docs.unity3d.com/uploads/Main/DashSelectStore.png "Unity Ads Dashboard with platform selection highlighted")
 
-3. Select placement. (See [Unity Ads documentation](https://unityads.unity3d.com/help/monetization/placements).) <br/><br/> 
+3. 选择编辑一个广告位. (参见 [Unity Ads documentation](https://unityads.unity3d.com/help/monetization/placements).)
+
     ![Unity Ads Dashboard showing placement information](https://docs.unity3d.com/uploads/Main/DashSelectPlacement.png "Unity Ads Dashboard showing placement information")
