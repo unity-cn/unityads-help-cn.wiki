@@ -48,7 +48,7 @@
 
 #### 集成指南
 * [开始集成](chinese_sdk_integration_start)
-* [Unity Editor 集成指南](chinese-unity-integration-guide)
+* [Unity Editor 集成指南](chinese-unity-integration-guide-new)
 * [iOS 集成指南](chinese_sdk_ios_integration_guide)
 * [iOS 升级指南(如果之前在使用1.5的话)](chinese_sdk_ios_transition_guide)
 * [Android 集成指南](chinese_sdk_android_integration_guide)
