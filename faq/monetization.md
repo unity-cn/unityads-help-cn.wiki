@@ -12,7 +12,6 @@ Sort: 2
 * [为什么我只能看到2, 3个广告呢?](#why-am-i-only-seeing-2-or-3-ads-at-a-time-)
 * [正在使用 Unity Ads 的游戏例子?](#what-are-some-games-that-currently-use-unity-ads-)
 * [能否阻止特定开发者?](#is-it-possible-to-block-ads-from-certain-developers-)
-* [我在中国, 为什么我游戏的视频广告总是卡住](#buffering-china)
 * [Unity Ads是否支持Cocos2d-x](#supporting-cocos2dx)
 * [iOS和Android的Game ID是否通用?](#ios-android-game-ids-cross-use)
 * [如何添加测试设备(Test Devices)](https://unityadscn.com/2016/08/10/如何添加测试设备test-devices/)
@@ -106,15 +105,6 @@ Unity Ads 有很多著名的成功案例.
 #### 能否阻止特定开发者?
 
 联系 unityads-support@unity3d.com 寻求帮助.
-
-[⇧ Back to top](#integration-faqs)
-
-----
-
-<a name="buffering-china"></a>
-#### 我在中国, 为什么我游戏的视频广告总是卡住?
-
-在中国有的运营商网络确实存在这个问题, 我们可以帮助您进行优化. 请通过[开发者控制台](http://dashboard.unityads.unity3d.com/)上Contact Support来把您想要优化的gameid发给我们. 或者直接通过开发者支持邮件 unityads-support@unity3d.com 来寻求优化, 请在邮件中写明需要优化的游戏名字和gameid, 但通过支持邮件的话需要处理的时间可能会比Contact Support慢一些.
 
 [⇧ Back to top](#integration-faqs)
 
