@@ -194,9 +194,7 @@ Zone ID = Placement ID = Integration ID
 <a name="how-much-money-can-i-expect-to-make-with-my-game-"></a>
 #### 我的游戏能赚多少钱?
 
-能赚多少钱取决于很多因素, 但大都是要看开发者自己. 比如发布到哪个平台上, 发布到哪个国家, 广告位设计, 以及玩家的数量等.
-
-比较典型的每1000个视频收入范围在6-12美元, 不同的国家可能差别很大.
+能赚多少钱取决于很多因素. 比如发布到哪个平台上, 发布到哪个国家, 广告位设计等，但最主要的因素是积极参与的玩家的数。[视频广告最佳实践](https://unityads.unity3d.com/help/monetization/best-practices)提供了有效的广告位设计策略等信息。
 
 
 [⇧ Back to top](#revenue-faqs)
