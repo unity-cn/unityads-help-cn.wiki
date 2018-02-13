@@ -6,7 +6,7 @@
 
 ## 主要功能
 
-从项目列表中选定某个启用了广告服务的Unity项目（请查看[项目](Projects)）后，就可以查看Unity Ads后台的主要功能。
+从项目列表中选定某个启用了广告服务的Unity项目（请查看[项目]()）后，就可以查看Unity Ads后台的主要功能。
 
 ### 数据统计（Statistics）
 
@@ -14,7 +14,7 @@
 
 ### 平台（Platforms）
 
-**平台（Platforms）**页面包含各个应用商店的**Game ID**，在[游戏中集成Unity Ads](https://oc.unity3d.com/index.php/s/iH9bsF74maiBgeh)时需要使用Game ID。选择某个平台后会看到该平台的**广告位（Placements）**列表，广告位对于集成Unity Ads至关重要，想了解更多关于Placement的信息，请您查看[广告位与广告过滤]()。
+**平台（Platforms）**页面包含各个应用商店的**Game ID**，在[游戏中集成Unity Ads](https://oc.unity3d.com/index.php/s/iH9bsF74maiBgeh)时需要使用Game ID。选择某个平台后会看到该平台的**广告位（Placements）**列表，广告位对于集成Unity Ads至关重要，想了解更多关于Placement的信息，请您查看[广告位与广告过滤](PlacementsAndFilters)。
 
 #### 应用商店（非必填）
 
