@@ -6,11 +6,11 @@
 
 ## 主要功能
 
-从项目列表中选定某个启用了广告服务的Unity项目（请查看[项目]()）后，就可以查看Unity Ads后台的主要功能。
+从项目列表中选定某个启用了广告服务的Unity项目后，就可以查看Unity Ads后台的主要功能。
 
 ### 数据统计（Statistics）
 
-数据统计（Statistics）页面提供自动发送数据报表的功能，您可以根据数据报表来分析广告性能并优化盈利。想了解更多关于数据报表的信息，请您查看[变现数据报表]()。
+数据统计（Statistics）页面提供自动发送数据报表的功能，您可以根据数据报表来分析广告性能并优化盈利。想了解更多关于数据报表的信息，请您查看[变现数据报表](MonetizationStatistics)。
 
 ### 平台（Platforms）
 
@@ -46,7 +46,7 @@
 
 **注意**：您也可以从Unity编辑器中直接访问Unity Ads后台，打开Services窗口 (**Window** > **Services**)，依次点击**Ads** > **Go to Dashboard**即可。
 
-在项目列表中选定项目后，可以查看该项目的[广告位(Placements)]()以及[数据报表(Statistics)]()。您可以随时点击项目名称上方的箭头返回项目列表，或在下拉列表中查看其它项目。
+在项目列表中选定项目后，可以查看该项目的[广告位(Placements)](PlacementsAndFilters)以及[数据报表(Statistics)](MonetizationStatistics)。您可以随时点击项目名称上方的箭头返回项目列表，或在下拉列表中查看其它项目。
 
 ![DashNavigation](../images/DashNavigation.png)
 
@@ -72,7 +72,7 @@ Unity Ads后台可在现有项目中开启广告服务，从下拉列表中选�
 2. 点击**创建新项目并开启Unity Ads**，然后输入项目名称。
 ![NewAdsProject](../images/NewAdsProject.png)
 
-3. 选择项目发行的平台（Apple App Store 或 Google Play）。如果项目仍在开发中，可以勾选**这个游戏还没发布**。如果已发布，则输入游戏在应用商店的ID来查找游戏，更多信息请查看[应用商店]()。
+3. 选择项目发行的平台（Apple App Store 或 Google Play）。如果项目仍在开发中，可以勾选**这个游戏还没发布**。如果已发布，则输入游戏在应用商店的ID来查找游戏，更多信息请查看[应用商店](#应用商店)。
 ![EditPlatforms](../images/EditPlatforms.png)
 
 #### 编辑项目
