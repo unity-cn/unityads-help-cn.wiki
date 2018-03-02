@@ -97,5 +97,5 @@ Unity Ads后台可在现有项目中开启广告服务，从下拉列表中选�
 1. 打开开发者控制台的[Operate标签](https://operate.dashboard.unity3d.com/)，点击左侧菜单中的**Test Devices**。
 2. 在第一个框中输入设备名称。
 3. 在第二个框中输入设备的**IDFA(广告ID)**。想了解更多关于IDFA的信息，请您查看[此文章](https://www.mparticle.com/how-to-find-your-mobile-device-identifiers/)。
-![](RegisterTestDevice)
+![](https://github.com/unity-cn/unityads-help-cn/wiki/images/RegisterTestDevice.png)
 
