@@ -16,7 +16,7 @@ Unity Ads提供数据报表工具来帮助您分析游戏变现性能。您可�
 1. 访问[Unity Ads后台](https://operate.dashboard.unity3d.com/)，点击左侧导航菜单中的**Statistics**。
 2. 在页面下方的**下载CSV格式的原始数据**中配置报表参数。指定报表日期、分割依据（按运行平台、国家或广告位）以及报表的时间粒度。
 3. 点击**下载**按钮下载报表。
-![DownloadRawCSV](../images/DownloadRawCSV.png)
+![DownloadRawCSV](https://github.com/unity-cn/unityads-help-cn/wiki/images/DownloadRawCSV.png)
 
 如果想下载某个项目的数据报表，则在**Operate**标签下选中项目后再按照上面的步骤继续。
 
@@ -27,9 +27,9 @@ Unity Ads提供数据报表工具来帮助您分析游戏变现性能。您可�
 
 1. 访问[Unity Ads后台](https://operate.dashboard.unity3d.com/)，点击左侧导航菜单中的**Statistics**。
 2. 在**配置自动报表**中点击**创建新报表**。
-![AutomatedReport](../images/AutomatedReport.png)
+![AutomatedReport](https://github.com/unity-cn/unityads-help-cn/wiki/images/AutomatedReport.png)
 3. 在弹出窗口中填写报表名称、数据分割依据（按国家、广告位或运行平台）及报表时间粒度，然后选择数据报表发送频率以及邮箱（如有多个请按英文逗号(,)分割）
-![ConfigureAutomatedReport](../images/ConfigureAutomatedReport.png)
+![ConfigureAutomatedReport](https://github.com/unity-cn/unityads-help-cn/wiki/images/ConfigureAutomatedReport.png)
 
 ## Unity Ads变现数据解析
 

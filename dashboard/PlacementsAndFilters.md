@@ -17,7 +17,7 @@
 * **Video**，默认允许玩家在广告视频播放5秒后跳过
 * **RewardedVideo**，需要玩家主动选择观看广告来获取游戏奖励，且不可跳过
 
-![PlatformPlacementsList](../images/PlatformPlacementsList.png)
+![PlatformPlacementsList](https://github.com/unity-cn/unityads-help-cn/wiki/images/PlatformPlacementsList.png)
 
 Unity Ads通常在游戏的奖励性视频广告位中表现更佳。请查看[Unity视频广告设计指南](Unity视频广告设计指南)了解更多信息。
 
@@ -32,7 +32,7 @@ Unity Ads通常在游戏的奖励性视频广告位中表现更佳。请查看[U
 * 如果希望广告视频默认没有声音，可以勾选**静音**。
 * 如果该广告位为可跳过视频，可以设置**几秒后允许跳过**。
 
-![CreateNewPlacement](../images/CreateNewPlacement.png)
+![CreateNewPlacement](https://github.com/unity-cn/unityads-help-cn/wiki/images/CreateNewPlacement.png)
 
 ### 编辑广告位
 
