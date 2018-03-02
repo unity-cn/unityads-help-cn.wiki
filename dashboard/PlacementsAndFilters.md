@@ -2,7 +2,7 @@
 
 ## 介绍
 
-广告位（Placement）可用于在游戏中展示Unity网络中的广告。如何设计广告位完全取决于开发者。[Unity视频广告设计指南]()也提供了一些较好的设计案例。您可以在[Unity Ads后台](Dashboard Guide)中设置广告位属性。
+广告位（Placement）可用于在游戏中展示Unity网络中的广告。如何设计广告位完全取决于开发者。[Unity视频广告设计指南](Unity视频广告设计指南)也提供了一些较好的设计案例。您可以在[Unity Ads后台](DashboardGuide)中设置广告位属性。
 
 ## 管理广告位
 
@@ -44,7 +44,7 @@ Unity Ads通常在游戏的奖励性视频广告位中表现更佳。请查看[U
 
 #### 初始化
 
-在使用Unity Ads之前您必须先初始化。如果在Unity编辑器的Services窗口中启用广告，Ads会自动初始化。如果您是在开发者控制台启用Unity Ads服务，则必须在代码中调用初始化函数来初始化Unity Ads。请查看[Unity Ads集成指南]()了解更多信息。
+在使用Unity Ads之前您必须先初始化。如果在Unity编辑器的Services窗口中启用广告，Ads会自动初始化。如果您是在开发者控制台启用Unity Ads服务，则必须在代码中调用初始化函数来初始化Unity Ads。请查看[Unity Ads集成手册](https://oc.unity3d.com/index.php/s/iH9bsF74maiBgeh)了解更多信息。
 
 #### 在代码中使用广告位
 

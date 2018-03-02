@@ -16,6 +16,7 @@
 
 **平台（Platforms）**页面包含各个应用商店的**Game ID**，在[游戏中集成Unity Ads](https://oc.unity3d.com/index.php/s/iH9bsF74maiBgeh)时需要使用Game ID。选择某个平台后会看到该平台的**广告位（Placements）**列表，广告位对于集成Unity Ads至关重要，想了解更多关于Placement的信息，请您查看[广告位与广告过滤](PlacementsAndFilters)。
 
+<a name="app-store"></a>
 #### 应用商店（非必填）
 
 点击**添加应用商店**可将Game ID链接至已发布至应用商店的游戏，链接成功后将会在后台显示您的游戏图标，而非默认的Google Play或App Store图标。
@@ -24,11 +25,11 @@
 
 绑定Google Play平台的游戏需要输入**bundleID**，您可以在应用商店链接中查看bundleID，如下图蓝色高亮区域所示：
 
-![GoogleBundleID](../images/GoogleBundleID.png)
+![GoogleBundleID](GoogleBundleID.png)
 
 绑定App Store平台的游戏需要输入应用商店链接中的**storeID**，如下图蓝色高亮区域所示：
 
-![AppStoreID](../images/AppleStoreID.png)
+![AppStoreID](AppleStoreID.png)
 
 **注意**：如果您的游戏才发布不久，可能需要过一段时间才能被搜索到。
 
@@ -48,7 +49,7 @@
 
 在项目列表中选定项目后，可以查看该项目的[广告位(Placements)](PlacementsAndFilters)以及[数据报表(Statistics)](MonetizationStatistics)。您可以随时点击项目名称上方的箭头返回项目列表，或在下拉列表中查看其它项目。
 
-![DashNavigation](../images/DashNavigation.png)
+![DashNavigation](DashNavigation.png)
 
 ### 管理项目
 
@@ -70,10 +71,10 @@ Unity Ads后台可在现有项目中开启广告服务，从下拉列表中选�
 
 1. 在**项目列表（Projects）**页面，选择**添加新项目**。
 2. 点击**创建新项目并开启Unity Ads**，然后输入项目名称。
-![NewAdsProject](../images/NewAdsProject.png)
+![NewAdsProject](NewAdsProject.png)
 
-3. 选择项目发行的平台（Apple App Store 或 Google Play）。如果项目仍在开发中，可以勾选**这个游戏还没发布**。如果已发布，则输入游戏在应用商店的ID来查找游戏，更多信息请查看[应用商店](#应用商店)。
-![EditPlatforms](../images/EditPlatforms.png)
+3. 选择项目发行的平台（Apple App Store 或 Google Play）。如果项目仍在开发中，可以勾选**这个游戏还没发布**。如果已发布，则输入游戏在应用商店的ID来查找游戏，更多信息请查看[应用商店](#app-store)。
+![EditPlatforms](EditPlatforms.png)
 
 #### 编辑项目
 
@@ -96,5 +97,5 @@ Unity Ads后台可在现有项目中开启广告服务，从下拉列表中选�
 1. 打开开发者控制台的[Operate标签](https://operate.dashboard.unity3d.com/)，点击左侧菜单中的**Test Devices**。
 2. 在第一个框中输入设备名称。
 3. 在第二个框中输入设备的**IDFA(广告ID)**。想了解更多关于IDFA的信息，请您查看[此文章](https://www.mparticle.com/how-to-find-your-mobile-device-identifiers/)。
-![RegisterTestDevice](../images/RegisterTestDevice.png)
+![RegisterTestDevice](RegisterTestDevice.png)
 
