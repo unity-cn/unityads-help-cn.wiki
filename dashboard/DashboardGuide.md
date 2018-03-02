@@ -25,11 +25,11 @@
 
 绑定Google Play平台的游戏需要输入**bundleID**，您可以在应用商店链接中查看bundleID，如下图蓝色高亮区域所示：
 
-![GoogleBundleID](GoogleBundleID.png)
+![](GoogleBundleID)
 
 绑定App Store平台的游戏需要输入应用商店链接中的**storeID**，如下图蓝色高亮区域所示：
 
-![AppStoreID](AppleStoreID.png)
+![](AppleStoreID)
 
 **注意**：如果您的游戏才发布不久，可能需要过一段时间才能被搜索到。
 
@@ -49,7 +49,7 @@
 
 在项目列表中选定项目后，可以查看该项目的[广告位(Placements)](PlacementsAndFilters)以及[数据报表(Statistics)](MonetizationStatistics)。您可以随时点击项目名称上方的箭头返回项目列表，或在下拉列表中查看其它项目。
 
-![DashNavigation](DashNavigation.png)
+![](DashNavigation)
 
 ### 管理项目
 
@@ -71,10 +71,10 @@ Unity Ads后台可在现有项目中开启广告服务，从下拉列表中选�
 
 1. 在**项目列表（Projects）**页面，选择**添加新项目**。
 2. 点击**创建新项目并开启Unity Ads**，然后输入项目名称。
-![NewAdsProject](NewAdsProject.png)
+![](NewAdsProject)
 
 3. 选择项目发行的平台（Apple App Store 或 Google Play）。如果项目仍在开发中，可以勾选**这个游戏还没发布**。如果已发布，则输入游戏在应用商店的ID来查找游戏，更多信息请查看[应用商店](#app-store)。
-![EditPlatforms](EditPlatforms.png)
+![](EditPlatforms)
 
 #### 编辑项目
 
@@ -97,5 +97,5 @@ Unity Ads后台可在现有项目中开启广告服务，从下拉列表中选�
 1. 打开开发者控制台的[Operate标签](https://operate.dashboard.unity3d.com/)，点击左侧菜单中的**Test Devices**。
 2. 在第一个框中输入设备名称。
 3. 在第二个框中输入设备的**IDFA(广告ID)**。想了解更多关于IDFA的信息，请您查看[此文章](https://www.mparticle.com/how-to-find-your-mobile-device-identifiers/)。
-![RegisterTestDevice](RegisterTestDevice.png)
+![](RegisterTestDevice)
 
