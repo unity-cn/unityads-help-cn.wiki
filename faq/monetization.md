@@ -8,8 +8,6 @@ Sort: 2
 
 * [我应该使用哪个版本的Unity呢?](#which-version-of-unity-should-i-be-using-)
 * [Unity Ads都支持什么平台?](#which-platforms-are-supported-with-unity-ads-)
-* [为什么我的游戏里看不到广告呢?](#why-am-i-not-able-to-see-any-ads-in-game-)
-* [为什么我只能看到2, 3个广告呢?](#why-am-i-only-seeing-2-or-3-ads-at-a-time-)
 * [正在使用 Unity Ads 的游戏例子?](#what-are-some-games-that-currently-use-unity-ads-)
 * [能否阻止特定开发者?](#is-it-possible-to-block-ads-from-certain-developers-)
 * [Unity Ads是否支持Cocos2d-x](#supporting-cocos2dx)
@@ -73,19 +71,7 @@ Unity Ads 只支持 iOS and Android:
 
 [⇧ Back to top](#integration-faqs)
 
-----
-<a name="why-am-i-not-able-to-see-any-ads-in-game-"></a>
-#### 为什么我的游戏里看不到广告呢?
-<a name="why-am-i-only-seeing-2-or-3-ads-at-a-time-"></a>
-#### 为什么我只能看到2, 3个广告呢?
 
-我们并没法保证广告可用与否, 以及可用的广告数. 所以才需要开发者自己检查广告的可用和数量.
-
-**一个玩家在一个游戏里, 一天只能看25个广告. 以24小时为轮回. 并且同一个广告在1小时内只能观看一次.**
-
-对于大多数欧洲和北美地区, 这些数量并不会有什么问题. 但在有些地区, 比如打广告的广告主比较少啦, 比如可能只有12家广告主每家只打了1个广告啦, 那么这个地区的玩家24小时内同一个游戏里就只能观看到12个视频了.
-
-[⇧ Back to top](#integration-faqs)
 
 ----
 <a name="what-are-some-games-that-currently-use-unity-ads-"></a>
