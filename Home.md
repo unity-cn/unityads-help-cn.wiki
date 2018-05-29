@@ -1,6 +1,7 @@
 ![](https://t.gyazo.com/teams/unity/cc72ecbb6fd9e32ede0e4936c9003713.png)
 
 ## 置顶
+* [Unity Ads与GDPR](gdpr)
 * [流量变现常见问题(中文FAQ)](monetization)
 * [《基本操作与集成手册》](https://oc.unity3d.com/index.php/s/iH9bsF74maiBgeh) , [《Unity Ads 开发者后台操作完全手册》](https://oc.unity3d.com/index.php/s/5V9GATHdLeG33IU)
 * [开发者合同下载](https://oc.unity3d.com/index.php/s/FaWp2DkhyU2tElQ/download)
@@ -8,6 +9,8 @@
 
 
 ## <a name="top">头条</a>
+
+* 2018.05.29, 新增关于GDPR的文档[Unity Ads与GDPR](gdpr)
 
 * 2018.01.29，自2018年3月1号起，Unity Ads 2.0的beta版就不再支持了。版本包括：2.0.0-beta2, 2.0.0-beta3, 2.0.0-beta4, 2.0.0-beta5 and 2.0.0-rc1。使用了这些或者更旧版本Unity Ads的用户，将可能接收不到广告。
 

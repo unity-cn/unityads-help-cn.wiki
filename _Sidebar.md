@@ -1,6 +1,7 @@
 ## [Home](Home)
 
 ## 置顶
+* [Unity Ads与GDPR](gdpr)
 * [流量变现常见问题(中文FAQ)](monetization)
 * [《基本操作与集成手册》](https://oc.unity3d.com/index.php/s/iH9bsF74maiBgeh)
 * [《Unity Ads 开发者后台操作手册》](https://oc.unity3d.com/index.php/s/5V9GATHdLeG33IU)
@@ -8,6 +9,7 @@
 
 ## 头条
 
+* 2018.05.29, 新增关于GDPR的文档[Unity Ads与GDPR](gdpr)
 * 2018.02.28, 新增[变现盈利与提款流程](RevenueAndPayment)。
 * 2018.02.28, 新增[变现与统计数据分析](MonetizationStatistics)。
 * 2018.02.13, 新增[广告位与广告过滤说明文档](PlacementsAndFilters)。
