@@ -49,8 +49,7 @@ curl -L "https://gameads-admin.applifier.com/stats/monetization-api?apikey=a0db6
 - `<apikey>` 是从 [开发者控制台](https://dashboard.unityads.unity3d.com)中拿到的
 - `<fields>` 包含逗号隔开的参数列表:
   - `adrequests` – 从服务器查询的广告数量
-  - `available` – 有多少次的存量
-  - `offers` – offer screen打开了多少次
+  - `available` – 经查询后所返回的拥有存量的次数
   - `started` – 用户开始看了多少次视频
   - `views` – 用户看完了多少次视频
   - `revenue` – 赚了多少收入
