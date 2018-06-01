@@ -9,6 +9,7 @@
 
 ## 头条
 
+* 2018.06.01, 更新[提款流程](RevenueAndPayment)文档，Unity Ads现在支持自动付款。
 * 2018.05.29, 新增关于GDPR的文档[Unity Ads与GDPR](gdpr)
 * 2018.02.28, 新增[变现盈利与提款流程](RevenueAndPayment)。
 * 2018.02.28, 新增[变现与统计数据分析](MonetizationStatistics)。
