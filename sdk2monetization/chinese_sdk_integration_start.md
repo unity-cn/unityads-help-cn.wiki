@@ -1,21 +1,26 @@
-Unity Ads SDK 2.0 - 集成指南
+Unity Ads SDK 2.x - 集成指南
 =====================================
 
-感谢使用 Unity Ads. 这里是 Unity Ads 集成文档首页.
+感谢使用 Unity Ads. 这里是 Unity Ads 集成文档首页.  
 
-To get started, please select from the articles listed below based on your project's development environment and target release platform.
+您可以在Unity引擎环境下进行广告集成，也可以在iOS、Android项目环境下集成.  
+但无论您采用何种集成方式，您都需要先在Unity广告后台注册广告位以获取集成广告所必须的Game ID和Placement ID.
 
-## Unity Engine
-Unity Editor 会在晚些时候开始支持 Unity Ads SDK 2.0.
 
-## Native (Android and iOS)
+## 注册Unity Ads Game ID
 
-1. 登入 [Unity Ads dashboard][1]. 如果还没有 Unity Developer(UDN) 账号, 请尽快注册一个.
+1. 使用浏览器访问Unity广告后台[Unity Ads dashboard][1]，使用您的Unity Developer Network [UDN][2] 账号进行登录, 如果您还没有UDN账户，请根据页面提示进行注册.
 * 选择一个组织(organization).
-* 选择 **Create Project** 并输入项目名字.
-* 选择想要开启支持的平台. 这样做会为每个平台生成一个Game ID, 可以用来初始化Unity Ads SDK:  
-  ![image][2]
-* 可选: 之后也可以选择任何平台进行设置. 可以修改或者创建广告位等.
+* 选择 **NEW PROJECT** 并输入项目名字、Store ID、COPPA等信息.
+* 系统默认会为每个平台各生成一个Game ID, 后面初始化Unity Ads SDK会用到Game ID. 
+* 选择新建好的项目 > 选择变现(Monetization) > 选择平台(Platforms),即可见生成的Game ID:  
+  ![image][3]
+* 可选: 之后也可以选择任何平台进行进一步设置，修改或者创建广告位等.
+
+### Unity integration
+
+* [Services Window 集成指南](chinese-unity-integration-guide-new)
+* [Asset Package 集成指南](chinese-unity-integration-guide-new)
 
 ### Android integration
 
@@ -30,5 +35,6 @@ Unity Editor 会在晚些时候开始支持 Unity Ads SDK 2.0.
 * [Unity Ads iOS API 参考](chinese_sdk_ios_api_reference)
 
 
-[1]:https://dashboard.unityads.unity3d.com
-[2]:https://github.com/Unity-Technologies/unity-ads-android/wiki/ads_dashboard_project.png
+[1]:https://operate.dashboard.unity3d.com/
+[2]:https://id.unity.com/account/new
+[3]:https://github.com/unity-cn/unityads-help-cn/wiki/images/ads_dashboard_project.png
