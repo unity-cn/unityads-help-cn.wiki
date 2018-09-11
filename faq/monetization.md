@@ -34,7 +34,6 @@ Sort: 2
 
 * [付款流程是什么样的?](#how-does-the-payment-process-work-)
 * [可以付到我的贝宝(PayPal)或者支付宝账户吗?](#can-you-send-payments-to-my-paypal-account-)
-* [发票上哪些信息是必须的?](#what-information-is-required-in-the-invoice-)
 * [我是个人, 不是公司的话, 也能收到支付吗?](#can-i-be-paid-as-an-individual-instead-of-as-a-comnpany-)
 * [作为个人, 我需要付税费吗?](#do-i-need-to-pay-taxes-on-payments-as-an-individual-)
 * [为什么我收到的付款比发票上的少了?](#less-than-invoiced)
@@ -189,7 +188,7 @@ Zone ID = Placement ID = Integration ID
 <a name="how-does-the-payment-process-work-"></a>
 #### 付款流程是什么样的?
 
-Unity Ads 现在只支持自动付款，详情请查阅[提款流程](RevenueAndPayment)[19].
+Unity Ads 现在只支持自动付款，详情请查阅[提款流程](RevenueAndPayment).
 
 [⇧ Back to top](#payment-faqs)
 
@@ -197,15 +196,7 @@ Unity Ads 现在只支持自动付款，详情请查阅[提款流程](RevenueAnd
 <a name="can-you-send-payments-to-my-paypal-account-"></a>
 #### 可以付到我的贝宝(PayPal)或者支付宝账户吗?
 
-开发者可以选择使用贝宝(Paypal)账户进行收款. 想要使用贝宝账户收款的话, 只要在[银行信息表][18]的银行账号一览填写您的贝宝账号(邮件地址)即可.
-
-[⇧ Back to top](#payment-faqs)
-
-----
-<a name="what-information-is-required-in-the-invoice-"></a>
-#### 发票上哪些信息是必须的?
-
-可以参考[发票模板][20]以及[支付说明文档(Payment Request Documentation)][19]
+开发者可以选择使用贝宝(Paypal)账户进行收款. 想要使用贝宝账户收款的话, 只要在Unity ID的付款信息中填写您的收款方式为Paypal且添加贝宝账号(邮件地址)即可.
 
 [⇧ Back to top](#payment-faqs)
 
@@ -218,9 +209,6 @@ Unity Ads 现在只支持自动付款，详情请查阅[提款流程](RevenueAnd
 - 在问到公司名的地方, 请输入个人的名字.
 
 - 如果不知道什么是VAT或者没有它的话, 就输入none. 这是个欧盟特有的税务相关的号码, 一般都该是没有的.
-
-可以这个文档里查看更详细的说明:
-https://secure.applifier.com/unityads/files/UnityAds_payment_request_october.pdf
 
 [⇧ Back to top](#payment-faqs)
 
@@ -295,8 +283,6 @@ VAT (Value Added Tax)是欧盟(European Union)需要的.
 [15]: https://itunes.apple.com/fi/app/dumb-ways-to-die/id639930688?mt=8
 [16]: https://play.google.com/store/apps/details?id=air.au.com.metro.DumbWaysToDie
 [17]: https://secure.applifier.com/unityads/files/Invoice_example-UnityAds.xlsx
-[18]: https://secure.applifier.com/unityads/files/WireTransferForm-UnityAds.pdf
-[19]: https://secure.applifier.com/unityads/files/PaymentRequest-UnityAds.pdf
 [20]: https://oc.unity3d.com/index.php/s/mqSLP3A33jVlDsi/download
 [100]: ../help/contact
 [200]: mailto:accountspayable-fi@unity3d.com
