@@ -189,12 +189,7 @@ Zone ID = Placement ID = Integration ID
 <a name="how-does-the-payment-process-work-"></a>
 #### 付款流程是什么样的?
 
-Unity Ads 现在只支持电汇的方式支付给开发者收入. 每次想要请求支付, 开发者需要向[accountspayable-fi@unity3d.com][200]提交一个发票, [模板在这里][20]. 最小的提交金额是 $100 USD.
-
-在第一次提交发票的同时, 还需要包含一份[银行信息表][18].
-另外也可以参考[有中文注释的银行信息表](https://oc.unity3d.com/index.php/s/jhlYb5k4WckPGbX).
-
-更详细的信息可以查看 [支付文档(Payment Request Documentation)][19].
+Unity Ads 现在只支持自动付款，详情请查阅[提款流程](RevenueAndPayment)[19].
 
 [⇧ Back to top](#payment-faqs)
 
