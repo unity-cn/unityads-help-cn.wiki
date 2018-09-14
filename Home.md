@@ -10,6 +10,7 @@
 
 ## <a name="top">头条</a>
 
+* 2018.09.12, 更新了[《基本操作与集成手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Integration%20Manual.pdf)
 * 2018.06.01, 更新[提款流程](RevenueAndPayment)文档，Unity Ads现在支持自动付款。
 * 2018.05.29, 新增关于GDPR的文档[Unity Ads与GDPR](gdpr)
 * 2018.01.29，自2018年3月1号起，Unity Ads 2.0的beta版就不再支持了。版本包括：2.0.0-beta2, 2.0.0-beta3, 2.0.0-beta4, 2.0.0-beta5 and 2.0.0-rc1。使用了这些或者更旧版本Unity Ads的用户，将可能接收不到广告。
