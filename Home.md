@@ -3,13 +3,14 @@
 ## 置顶
 * [Unity Ads与GDPR](gdpr)
 * [流量变现常见问题(中文FAQ)](monetization)
-* [《基本操作与集成手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Integration%20Manual.pdf) , [《Unity Ads 开发者后台操作完全手册》](https://oc.unity3d.com/index.php/s/5V9GATHdLeG33IU)
+* [《基本操作与集成手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Integration%20Manual.pdf) , [《Unity Ads 开发者后台操作完全手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Operate%20Dashboard%20Manual.pdf)
 * [开发者合同下载](https://oc.unity3d.com/index.php/s/FaWp2DkhyU2tElQ/download)
 * [关于中国大陆地区Android商店的声明](announcement)
 
 
 ## <a name="top">头条</a>
 
+* 2018.09.14, 更新了[《Unity Ads 开发者后台操作完全手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Operate%20Dashboard%20Manual.pdf)
 * 2018.09.12, 更新了[《基本操作与集成手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Integration%20Manual.pdf)
 * 2018.06.01, 更新[提款流程](RevenueAndPayment)文档，Unity Ads现在支持自动付款。
 * 2018.05.29, 新增关于GDPR的文档[Unity Ads与GDPR](gdpr)
