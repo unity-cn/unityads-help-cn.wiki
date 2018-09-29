@@ -9,6 +9,9 @@
 
 ## 头条
 
+* 2018.09.29, 增加了[黑屏广告处理办法](black-screen-steps)
+* 2018.09.14, 更新了[《Unity Ads 开发者后台操作完全手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Operate%20Dashboard%20Manual.pdf)
+* 2018.09.12, 更新了[《基本操作与集成手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Integration%20Manual.pdf)
 * 2018.06.01, 更新[提款流程](RevenueAndPayment)文档，Unity Ads现在支持自动付款。
 * 2018.05.29, 新增关于GDPR的文档[Unity Ads与GDPR](gdpr)
 * 2018.02.28, 新增[变现盈利与提款流程](RevenueAndPayment)。
@@ -43,7 +46,7 @@
 ## 常见问题（FAQ）
 
 * [流量变现相关 FAQ](monetization)
-
+* [黑屏广告处理办法](black-screen-steps)
 
 ## 其他
 * [Unity Developer Network 账号变化](account-migration-notice)
