@@ -9,6 +9,7 @@
 
 ## 头条
 
+* 2018.09.30, 增加了[应用被Google Play下架处理办法](PrivacyPolicyforGooglePlay)
 * 2018.09.29, 增加了[黑屏广告处理办法](black-screen-steps)
 * 2018.09.14, 更新了[《Unity Ads 开发者后台操作完全手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Operate%20Dashboard%20Manual.pdf)
 * 2018.09.12, 更新了[《基本操作与集成手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Integration%20Manual.pdf)
