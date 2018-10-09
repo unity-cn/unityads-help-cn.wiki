@@ -12,13 +12,12 @@ Sort: 2
 * [能否阻止特定开发者?](#is-it-possible-to-block-ads-from-certain-developers-)
 * [Unity Ads是否支持Cocos2d-x](#supporting-cocos2dx)
 * [iOS和Android的Game ID是否通用?](#ios-android-game-ids-cross-use)
-* [如何添加测试设备(Test Devices)](https://unityadscn.com/2016/08/10/如何添加测试设备test-devices/)
 * [我看到有些文档里写的Zone ID或者Placement ID, 它们是什么呢?](#what-is-zoneid)
 
 <a name="stats-faqs"></a>
 #### 数据 FAQ
 * [在报表里的, ad requests(广告请求), available(可用广告), fill rate(填充率), view(观看), impression(展示) 这些字段都是什么意思?](#fields-mean)
-* [有没有可能有 impression, _ad requests_ 却是0?](#is-it-possible-to-have-impressions-but-have-0-_ad-requests_-)
+* [为什么statistics report里会看到started(即impression)有值但adrequests和available却是0的情况?](#is-it-possible-to-have-impressions-but-have-0-_ad-requests_-)
 * [有没有可能自动生成报表?](#auto-generate-report)
 * [统计数据多久更新一次呢?](#how-often-are-monetization-stats-updated-)
 
@@ -39,7 +38,6 @@ Sort: 2
 * [为什么我收到的付款比发票上的少了?](#less-than-invoiced)
 * [我需要提供VAT号码吗?](#do-i-need-to-provide-a-vat-number-)
 * [我多久才能收到付款?](#when-can-i-expect-to-be-paid-)
-* [我的收入已经被减掉了, 但我还是没收到给我的打款呀. 可能是什么原因呢?](#my-earnings-balance-was-deducted-by-the-amount-invoiced-but-i-have-yet-to-receive-payment-what-is-the-reason-for-this-)
 
 ----
 <a name="which-version-of-unity-should-i-be-using-"></a>
@@ -47,10 +45,9 @@ Sort: 2
 
 建议使用最新的稳定版.
 
-如果您使用 Unity 5.5 或者之后的版本, 可以使用引擎内 [Services window in Unity][3].
-(您也许会看到有文档中说5.2之后即可, 但由于稳定性等原因, 在5.2-5.4的所有版本中, 还是建议使用asset package. )
+如果您使用 Unity 5.5 或者之后的版本, 可以使用引擎内置广告服务 [Services window in Unity][3].
 
-如果使用 Unity 4.7 及以上版本, 那么可以使用Unity资源包 [Unity Ads asset package][4] 的形式
+如果您使用 Unity 4.7 或者之后的版本, 那么可以使用Unity资源包 [Unity Ads asset package][4] 的形式
 
 不管以哪种形式, 都建议使用最新的 Unity Ads.
 
@@ -76,8 +73,9 @@ Unity Ads 只支持 iOS and Android:
 <a name="what-are-some-games-that-currently-use-unity-ads-"></a>
 #### 正在使用 Unity Ads 的游戏例子?
 
-Unity Ads 有很多著名的成功案例. 
-* _**Crossy Road**_ ([iOS][5], [Android][6]) -- [Made with Unity][7].
+Unity Ads 有很多著名的成功案例.  
+
+* _**Crossy Road**_ ([iOS][5], [Android][6]) -- [Made with Unity][7].  
 * _**Temple Run 2**_ ([iOS][8], [Android][9]) -- [Made with Unity][10].
 * _**Sonic Dash**_ ([iOS][11], [Android][12]) -- Made with Unity.
 * _**4 Pics 1 Word**_ ([iOS][13], [Android][14]) -- Native SDK integration.
@@ -100,6 +98,8 @@ Unity Ads 有很多著名的成功案例.
 
 Unity Ads提供支持iOS和Android平台的SDK. 在iOS上, 您可以使用一个C的头文件作为桥梁实现Cocos2dx集成Unity Ads. 在Android上, 您可以使用JNI, 让您的项目支持了JNI后, 仍然是使用一个C的文件和实现作为桥梁来让Cocos2dx实现集成Unity Ads.
 
+[⇧ Back to top](#integration-faqs)
+
 ----
 
 
@@ -108,15 +108,17 @@ Unity Ads提供支持iOS和Android平台的SDK. 在iOS上, 您可以使用一个
 
 不可以哦, 会初始化不成功的!
 
+[⇧ Back to top](#integration-faqs)
+
 ----
-
-
 
 <a name="what-is-zoneid"></a>
 #### 我看到有些文档里写的Zone ID或者Placement ID, 它们是什么呢?
 
-Zone ID = Placement ID = Integration ID
-都是指广告位的唯一标识. 在一些SDK中使用了zoneid的名词, 现在在[开发者控制台(dashboard)](https://dashboard.unityads.unity3d.com)上使用了INTEGRATION ID这个名字.
+Zone ID = Placement ID  
+都是指广告位的唯一标识. 在一些SDK中使用了zoneid的名词, 现在在[开发者控制台(dashboard)][0]上使用了Placement ID这个名字.
+
+[⇧ Back to top](#integration-faqs)
 
 ----
 
@@ -129,16 +131,14 @@ Zone ID = Placement ID = Integration ID
 4. view是指观看完成的数量.
 5. impression是指开始观看的数量.
 
-额外需要注意的是, 由于性能原因, 在报表中的请求和有可用广告的返回, 都是仅显示采样数据, 而非真实数据. 每第23个请求和可用才被采集, 所以您可能会注意到, 这些数字都是23的倍数.  展示和观看的数据是真实数据, 而不是请求和可用那种采样数据.
-
 [⇧ Back to top](#stats-faqs)
 
 ----
 <a name="is-it-possible-to-have-impressions-but-have-0-_ad-requests_-"></a>
-#### 有没有可能有 impression, _ad requests_ 却是0?
+#### 为什么statistics report里会看到started(即impression)有值但adrequests和available却是0的情况?
 
-有可能的 因为**ad requests**只是采样的数据.
-每次视频**开始(started)**会产生Impression, 但只有每第23个**ad request**才会作为标本进行采样. 但在统计数据中, 却只有每第13个标本才加入了进去.
+这是因为Adrequests和available不支持split by广告位(placement/zone).  
+因此同时使用时会出现started(即impression)有值但adrequests和available为0，和Adrequests和available有值但started为0	的情况.
 
 [⇧ Back to top](#stats-faqs)
 
@@ -147,7 +147,7 @@ Zone ID = Placement ID = Integration ID
 <a name="auto-generate-report"></a>
 #### 有没有可能自动生成报表?
 
-您可以从开发者控制台(Dashboard)上进行配置. 到 报表(Reports) 标签页, 点击添加新报表(Add new report)按钮, 在弹出的配置选项中配置好相关的属性, 并填好接收报表的邮件地址, 点击保存(save). 这样配置好后, 就可以在邮箱中收到定期自动发送的报表了.
+您可以从[开发者控制台(Dashboard)][0]上进行配置. 到 Operate > Ad Data Export > Email & CSV 页面, 点击添加新报表(Add new report)按钮, 在弹出的配置选项中配置好相关的属性, 并填好接收报表的邮件地址, 点击保存(save). 这样配置好后, 就可以在邮箱中收到定期自动发送的报表了.
 
 [⇧ Back to top](#stats-faqs)
 
@@ -179,7 +179,7 @@ Zone ID = Placement ID = Integration ID
 <a name="how-much-money-can-i-expect-to-make-with-my-game-"></a>
 #### 我的游戏能赚多少钱?
 
-能赚多少钱取决于很多因素. 比如发布到哪个平台上, 发布到哪个国家, 广告位设计等，但最主要的因素是积极参与的玩家的数。[视频广告最佳实践](https://unityads.unity3d.com/help/monetization/best-practices)提供了有效的广告位设计策略等信息。
+能赚多少钱取决于很多因素. 比如发布到哪个平台上, 发布到哪个国家, 广告位设计等，但最主要的因素是积极参与的玩家的数量。[视频广告最佳实践](https://unityads.unity3d.com/help/monetization/best-practices)提供了有效的广告位设计策略等信息。
 
 
 [⇧ Back to top](#revenue-faqs)
@@ -188,7 +188,8 @@ Zone ID = Placement ID = Integration ID
 <a name="how-does-the-payment-process-work-"></a>
 #### 付款流程是什么样的?
 
-Unity Ads 现在只支持自动付款，详情请查阅[提款流程](RevenueAndPayment).
+Unity Ads现在支持自动付款, 最小的起付金额是 $100 USD.  
+更详细的信息可以查看 [变现盈利与提款流程(RevenueAndPayment)][19].
 
 [⇧ Back to top](#payment-faqs)
 
@@ -196,7 +197,7 @@ Unity Ads 现在只支持自动付款，详情请查阅[提款流程](RevenueAnd
 <a name="can-you-send-payments-to-my-paypal-account-"></a>
 #### 可以付到我的贝宝(PayPal)或者支付宝账户吗?
 
-开发者可以选择使用贝宝(Paypal)账户进行收款. 想要使用贝宝账户收款的话, 只要在Unity ID的付款信息中填写您的收款方式为Paypal且添加贝宝账号(邮件地址)即可.
+Unity仅支持Paypal和银行转账的方式进行付款（注意，美国地区仅支持境内转账）,不支持支付宝账户付款.
 
 [⇧ Back to top](#payment-faqs)
 
@@ -204,11 +205,7 @@ Unity Ads 现在只支持自动付款，详情请查阅[提款流程](RevenueAnd
 <a name="can-i-be-paid-as-an-individual-instead-of-as-a-comnpany-"></a>
 #### 我是个人, 不是公司的话, 也能收到支付吗?
 
-个人和企业是平等支付的! 但支付相关的具体细节稍有不同:
-
-- 在问到公司名的地方, 请输入个人的名字.
-
-- 如果不知道什么是VAT或者没有它的话, 就输入none. 这是个欧盟特有的税务相关的号码, 一般都该是没有的.
+个人和企业是平等支付的! 但支付相关的具体细节稍有不同, 您可以在完善Payout Profile时选择个人Individual, 并根据相应提示完成操作.
 
 [⇧ Back to top](#payment-faqs)
 
@@ -231,7 +228,7 @@ Unity Ads 现在只支持自动付款，详情请查阅[提款流程](RevenueAnd
 
 Unity并不会在支付过程中扣除任何费用, 并会从支付端缴纳汇款服务费. 但在国际汇款的过程中, 中间银行可能会收取一定的费用(常见的如10-30美元), 这并不在Unity的可控范围内, 也没有办法预测或帮忙支付.
 
-如果是支付金额很小的话, 开发者可以选择使用贝宝(Paypal)账户进行收款, 这样只会在开发者端产生非常少的手续费. 想要使用贝宝账户收款的话, 只要在[银行信息表][18]的银行账号一览填写您的贝宝账号(邮件地址)即可.
+如果是支付金额很小的话, 开发者可以选择使用贝宝(Paypal)账户进行收款, 这样只会在开发者端产生非常少的手续费. 
 
 
 [⇧ Back to top](#payment-faqs)
@@ -245,7 +242,7 @@ Unity并不会在支付过程中扣除任何费用, 并会从支付端缴纳汇�
 VAT (Value Added Tax)是欧盟(European Union)需要的.
 如果没有填写”No VAT”即可. 
 
-如果您有的话, 请在发票的指定栏里按照欧盟指定格式填写.
+如果您有的话, 请在指定栏里按照欧盟指定格式填写.
 
 [⇧ Back to top](#payment-faqs)
 
@@ -253,24 +250,22 @@ VAT (Value Added Tax)是欧盟(European Union)需要的.
 <a name="when-can-i-expect-to-be-paid-"></a>
 #### 我多久才能收到付款?
 
-从收到发票开始, 我们要花30天的时间来处理和付款. 之后的汇款途径中可能也会经过几个工作日的时间. 请使用[发票模板][20]并发给正确的邮箱地址[accountspayable-fi@unity3d.com][200], 这样我们的系统就能够正确的处理啦.
+Unity会以账期60天来每月处理汇款，这表示您所获得的收益会在60天内全额付清，只要您账户中的余额满足您所设置的最小提现额度.  
 
-[⇧ Back to top](#payment-faqs)
+例如，如果您设置的最小提现额度为100美元，您在三月所获得的收益为200美元，您在此前获得的所有收益（200美元）将于五月底付清.
 
-----
-<a name="my-earnings-balance-was-deducted-by-the-amount-invoiced-but-i-have-yet-to-receive-payment-what-is-the-reason-for-this-"></a>
-#### 我的收入已经被减掉了, 但我还是没收到给我的打款呀. 可能是什么原因呢?
+在相同的额度设置下，如果您在三月获得了50美元，然后四月又挣了50美元，那么累计的费用刚好满足最低提现额度，这些费用将在六月底支付.
 
-收入被减掉是在处理向您付款过程中的一个清算步骤实现的, 这并不代表已经付款了. 从收到发票开始, 需要30天的时间来处理和付款. 之后的汇款途径中可能也需要几个工作日的时间, 所以请耐心关注您的收入不用担心.
 
 [⇧ Back to top](#payment-faqs)
 
 
+[0]: https://operate.dashboard.unity3d.com/
 [1]: http://unity3d.com/get-unity/download/archive
 [2]: http://unity3d.com/unity/qa/patch-releases
-[3]: http://docs.unity3d.com/Manual/UnityAdsHowTo.html
-[4]: https://www.assetstore.unity3d.com/en/#!/content/21027
-[5]: https://itunes.apple.com/en/app/crossy-road-endless-arcade/id924373886?mt=8
+[3]: https://unityads.unity3d.com/help/monetization/integration-guide-unity
+[4]: https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123
+[5]: https://itunes.apple.com/qa/app/crossy-road-endless-arcade/id924373886
 [6]: https://play.google.com/store/apps/details?id=com.yodo1.crossyroad
 [7]: http://madewith.unity.com/games/crossy-road
 [8]: https://itunes.apple.com/us/app/temple-run-2/id572395608?mt=8
@@ -283,6 +278,6 @@ VAT (Value Added Tax)是欧盟(European Union)需要的.
 [15]: https://itunes.apple.com/fi/app/dumb-ways-to-die/id639930688?mt=8
 [16]: https://play.google.com/store/apps/details?id=air.au.com.metro.DumbWaysToDie
 [17]: https://secure.applifier.com/unityads/files/Invoice_example-UnityAds.xlsx
-[20]: https://oc.unity3d.com/index.php/s/mqSLP3A33jVlDsi/download
+[18]: https://secure.applifier.com/unityads/files/WireTransferForm-UnityAds.pdf
+[19]: https://github.com/unity-cn/unityads-help-cn/wiki/RevenueAndPayment
 [100]: ../help/contact
-[200]: mailto:accountspayable-fi@unity3d.com
