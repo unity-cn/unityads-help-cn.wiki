@@ -32,7 +32,6 @@ Sort: 2
 #### 付款(Unity向开发者) FAQ
 
 * [付款流程是什么样的?](#how-does-the-payment-process-work-)
-* [可以付到我的贝宝(PayPal)或者支付宝账户吗?](#can-you-send-payments-to-my-paypal-account-)
 * [我是个人, 不是公司的话, 也能收到支付吗?](#can-i-be-paid-as-an-individual-instead-of-as-a-comnpany-)
 * [作为个人, 我需要付税费吗?](#do-i-need-to-pay-taxes-on-payments-as-an-individual-)
 * [为什么我收到的付款比发票上的少了?](#less-than-invoiced)
@@ -190,14 +189,6 @@ Zone ID = Placement ID
 
 Unity Ads现在支持自动付款, 最小的起付金额是 $100 USD.  
 更详细的信息可以查看 [变现盈利与提款流程(RevenueAndPayment)][19].
-
-[⇧ Back to top](#payment-faqs)
-
-----
-<a name="can-you-send-payments-to-my-paypal-account-"></a>
-#### 可以付到我的贝宝(PayPal)或者支付宝账户吗?
-
-Unity仅支持Paypal和银行转账的方式进行付款（注意，美国地区仅支持境内转账）,不支持支付宝账户付款.
 
 [⇧ Back to top](#payment-faqs)
 
