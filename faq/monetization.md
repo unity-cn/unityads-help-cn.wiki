@@ -46,7 +46,7 @@ Sort: 2
 
 如果您使用 Unity 5.5 或者之后的版本, 可以使用引擎内置广告服务 [Services window in Unity][3].
 
-如果您使用 Unity 4.7 或者之后的版本, 那么可以使用Unity资源包 [Unity Ads asset package][4] 的形式
+如果您使用 Unity 4.6 或者之后的版本, 那么可以使用Unity资源包 [Unity Ads asset package][4] 的形式
 
 不管以哪种形式, 都建议使用最新的 Unity Ads.
 
