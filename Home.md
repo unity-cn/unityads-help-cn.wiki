@@ -10,6 +10,7 @@
 
 ## <a name="top">头条</a>
 
+* 2018.10.09, 更新了[流量变现常见问题(中文FAQ)](monetization)
 * 2018.09.30, 增加了[应用被Google Play下架处理办法](PrivacyPolicyforGooglePlay)
 * 2018.09.29, 增加了[黑屏广告处理办法](black-screen-steps)
 * 2018.09.14, 更新了[《Unity Ads 开发者后台操作完全手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Operate%20Dashboard%20Manual.pdf)
