@@ -132,10 +132,10 @@ void HandleShowResult (ShowResult result)
 使用下面代码来创建一个奖励视频广告的按钮。在有加载好的广告时，点击这个按钮会展示一个视频广告。
 
 1. 选择 __Game Object__ > __UI__ > __Button__ 在您的 [Scene](https://docs.unity3d.com/Manual/UsingTheSceneView.html)里添加一个按钮。
-2. 选择刚刚添加的这个按钮，使用 [Inspector](https://docs.unity3d.com/Manual/UsingTheInspector.html) 为其添加一个脚本组件(在Inspectir面板选择  __Add Component__ > __New Script__), 给脚本命名为 UnityAdsButton 以和类名保持一致。
+2. 选择刚刚添加的这个按钮，使用 [Inspector](https://docs.unity3d.com/Manual/UsingTheInspector.html) 为其添加一个脚本组件(在 Inspector 面板选择  __Add Component__ > __New Script__), 给脚本命名为 UnityAdsButton 以和类名保持一致。
 3. [Open the script](https://docs.unity3d.com/Manual/CreatingAndUsingScripts.html) 并添加如下代码 <br/>  
 
->__注意：__如果您并非使用__Asset Package__方式集成，请记得删除标注了 ONLY NECESSARY FOR ASSET PACKAGE INTEGRATION 部分的代码。
+>__注意:__ 如果您不是使用 Asset Package 方式集成，请记得删除掉标注在 ONLY NECESSARY FOR ASSET PACKAGE INTEGRATION 部分内的代码。
 
 ``` cs
 using UnityEngine;
@@ -151,7 +151,7 @@ public class UnityAdsButton : MonoBehaviour
 	#elif UNITY_ANDROID
 	private string gameId = "1486550";
 	#endif
-	//-------------------------------------------------------------------//
+//-------------------------------------------------------------------//
 	
     Button m_Button;
 
@@ -188,7 +188,7 @@ public class UnityAdsButton : MonoBehaviour
     void HandleShowResult (ShowResult result)
     {
         if(result == ShowResult.Finished) {
-        	Debug.Log("Video completed - Offer a reward to the player");
+        Debug.Log("Video completed - Offer a reward to the player");
 
         }else if(result == ShowResult.Skipped) {
             Debug.LogWarning("Video was skipped - Do NOT reward the player");
@@ -208,7 +208,8 @@ public class UnityAdsButton : MonoBehaviour
 
 ## 在开发者控制台上管理Unity Ads的设置
 
-在Unity Ads的开发者控制台上,可以针对平台,以及广告位层面调整一些设置。更多操作截图请参见[《后台操作手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Operate%20Dashboard%20Manual.pdf)
+在Unity Ads的开发者控制台上,可以针对平台,以及广告位层面调整一些设置。  
+更多操作截图请参见[《后台操作手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Operate%20Dashboard%20Manual.pdf)
 
 1. 使用[UDN](https://id.unity.com/account/new)账户登录 [UnityAds开发者操作台](https://operate.dashboard.unity3d.com) > __Projects__, 选择一个项目. 
 
