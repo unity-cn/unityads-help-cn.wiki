@@ -51,13 +51,13 @@ Services配置好后，就可以开启Unity Ads了:
 
 1. 使用[UDN](https://id.unity.com/account/new)账户登录 [UnityAds开发者操作台](https://operate.dashboard.unity3d.com) > __Projects__, 选择已有的项目或者新建一个项目.
 
-2. 填写项目信息.  
+2. 新建项目需填写项目信息.  
  
-	![New a Project](https://docs.unity3d.com/uploads/Main/20181010_NewProject.png)  
+	![New a Project](https://github.com/unity-cn/unityads-help-cn/wiki/images/20181010_NewProject.png)  
 
 3. 选中一个项目 > __Monetization__ > __Platforms__ > __GAME ID__, 您可以看到Unity自动为iOS和Android平台分别生成的对应 `GAME ID` 。  
   
-	![Locate your Game ID](https://docs.unity3d.com/uploads/Main/20181010_GameID.png)
+	![Locate your Game ID](https://github.com/unity-cn/unityads-help-cn/wiki/images/20181010_GameID.png)
 
 > 更详细的如何创建和管理项目及平台，请参见[《后台操作手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Operate%20Dashboard%20Manual.pdf)。
 
@@ -212,12 +212,12 @@ public class UnityAdsButton : MonoBehaviour
 
 1. 使用[UDN](https://id.unity.com/account/new)账户登录 [UnityAds开发者操作台](https://operate.dashboard.unity3d.com) > __Projects__, 选择一个项目. 
 
-    ![Unity Ads Dashboard with project selection highlighted](https://docs.unity3d.com/uploads/Main/20181010_SelectProject.png "Unity Ads Dashboard with project selection highlighted")
+    ![Unity Ads Dashboard with project selection highlighted](https://github.com/unity-cn/unityads-help-cn/wiki/images/20181010_SelectProject.png "Unity Ads Dashboard with project selection highlighted")
 
 2. 选择想要修改的平台 (iOS 或者 Android). 
 
-    ![Unity Ads Dashboard with platform selection highlighted](https://docs.unity3d.com/uploads/Main/20181010_SelectPlatform.png "Unity Ads Dashboard with platform selection highlighted")
+    ![Unity Ads Dashboard with platform selection highlighted](https://github.com/unity-cn/unityads-help-cn/wiki/images/20181010_SelectPlatform.png "Unity Ads Dashboard with platform selection highlighted")
 
 3. 选择编辑一个广告位. (参见 [广告位和广告过滤](https://unityads.unity3d.com/help/monetization/placements-and-filters))
 
-    ![Unity Ads Dashboard showing placement information](https://docs.unity3d.com/uploads/Main/20181010_SelectPlacement.png "Unity Ads Dashboard showing placement information")
+    ![Unity Ads Dashboard showing placement information](https://github.com/unity-cn/unityads-help-cn/wiki/images/20181010_SelectPlacement.png "Unity Ads Dashboard showing placement information")
