@@ -7,10 +7,10 @@ Unity Ads SDK 2.0 - iOS Integration Guide (Xcode)
 
 下载最新版本的 [Unity Ads Framework][2]
 
-英文教学视频：
+教学视频：
 
-* ObjC: [YouTube](https://www.youtube.com/watch?v=T6VIC5E_Wt0&p=OBJECTIVEC) (5:41)
-* Swift: [YouTube](https://www.youtube.com/watch?v=Dhxivc9wWZ8&p=SWIFT) (6:34)  
+* [ObjC](http://v.qq.com/x/page/x0323jt87ay.html)
+* [Swift](http://v.qq.com/x/page/a0323gl69od.html)  
 
 您也可以到 GitHub 下载我们的 [示例项目][3] 作为参考。  
 
@@ -51,7 +51,7 @@ Unity Ads SDK 2.0 - iOS Integration Guide (Xcode)
 > 点击跳转[Objective-C方式](#integrate-unity-ads-in-objtiveC) 
   
 
-####导入Unity Ads
+#### 导入Unity Ads
 
 下载最新版本的 [Unity Ads Framework][2]  
 
@@ -84,7 +84,7 @@ func unityAdsDidFinish(_ placementId: String, with state: UnityAdsFinishState) {
 到此步骤，您的项目应该可以成功通过编译。  
 #### 初始化 Unity Ads 和 展示广告  
 使用 `UnityAds.initialize()` 初始化SDK。  
-将您从开发者后台获取的7位数字格式的 **Game ID** 以String类型，以及代表ViewController的 **self** 作为参数传入：  
+将您从开发者后台获取的 **Game ID** 以String类型，以及代表ViewController的 **self** 作为参数传入：  
 
 ```
 override func viewDidLoad() {
@@ -134,7 +134,7 @@ func unityAdsDidFinish(_ placementId: String, with state: UnityAdsFinishState) {
 ---
 <a name="integrate-unity-ads-in-objtiveC"></a>
 ### Objective-C 集成 Unity Ads
-####导入Unity Ads
+#### 导入Unity Ads  
 下载最新版本的 [Unity Ads Framework][2]  
 
 拖拽UnityAds.framework到您的项目，添加时勾选 **Copy items**.  
@@ -166,7 +166,7 @@ func unityAdsDidFinish(_ placementId: String, with state: UnityAdsFinishState) {
 到此步骤，您的项目应该可以成功通过编译。  
 #### 初始化 Unity Ads 和 展示广告  
 使用 `UnityAds.initialize()` 初始化SDK。  
-将您从开发者后台获取的7位数字格式的 **Game ID** 以String类型，以及代表ViewController的 **self** 作为参数传入：  
+将您从开发者后台获取的 **Game ID** 以String类型，以及代表ViewController的 **self** 作为参数传入：  
 
 ```
 - (void)viewDidLoad {
@@ -186,6 +186,7 @@ func unityAdsDidFinish(_ placementId: String, with state: UnityAdsFinishState) {
 
 ```
 if ([UnityAds isReady:@"rewardedVideo"]) {
+  //广告加载完成 且 广告位合法
   [UnityAds show:self placementId:@"rewardedVideo"];
 }
 ```  
