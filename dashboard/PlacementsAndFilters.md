@@ -34,7 +34,7 @@ Unity Ads 通常在游戏中以奖励性视频广告位的表现更佳。请参�
 * 添加 **Placement name**  
 
 > **注意：**  
-> Unity 会根据Placement name自动生成小写字母开头的 **Placement ID**, 您[集成 Unity Ads](chinese_sdk_integration_start)时会用到 Placement ID.   
+> Unity 会根据Placement name自动生成小写字母开头的 **Placement ID**, 您[集成 Unity Ads](#implement-placement)时会用到 Placement ID.   
 > 广告位创建后，只能修改Placement name，**不支持修改Placement ID**   
  
 * 选择广告位模板类型 Rewarded 或 Non-rewarded  
@@ -50,7 +50,7 @@ Unity Ads 通常在游戏中以奖励性视频广告位的表现更佳。请参�
 
 在广告位列表页面点击您想要编辑的广告位，即可查看并编辑当前广告位的属性设置。  
 
-<img src="https://github.com/unity-cn/unityads-help-cn/wiki/images/201810_EditPlacement.png" height="500">  
+<img src="https://github.com/unity-cn/unityads-help-cn/wiki/images/201810_EditPlacement.png" height="400">  
 
 这些广告位属性控制了广告在您游戏中展示时的行为表现，定义如下：  
 
@@ -64,7 +64,7 @@ Unity Ads 通常在游戏中以奖励性视频广告位的表现更佳。请参�
 
 2. **Status**  
 
-	广告位的默认状态是 **启用 Live** . 您可以通过编辑将其改为 **禁用Disabled**.  
+	广告位的默认状态是 **启用 Live** . 您可以通过编辑将其改为 **禁用 Disabled**.  
  
 3. **Placement Name**   
 
@@ -72,11 +72,11 @@ Unity Ads 通常在游戏中以奖励性视频广告位的表现更佳。请参�
  
 4. **Ad types**  
 
-	广告位默认支持 **Video** 和 **Playable** 广告类型. 您可以通过编辑进行增加或减少：
+	广告位默认支持 **Video** 和 **Playable** 广告类型. 您可以通过编辑增加或减少广告类型：
 	 
 	* **Video** 全屏视频广告.
 	* **Display** 全屏图片广告.
-	* **Playable** 全屏用户试玩广告.  
+	* **Playable** 全屏用户试玩广告.    
 	
 	> **提示：**  
 	> 对于激励广告 rewarded ads, 我们建议您同时勾选 Video 和 Playable;  
@@ -97,7 +97,7 @@ Unity Ads 通常在游戏中以奖励性视频广告位的表现更佳。请参�
 
 ## 过滤广告内容
 
-[Unity Ads后台][1] 提供工具帮助您通过 广告受众年龄 和 广告类别 设置特定的广告过滤机制。
+Unity Ads后台提供工具帮助您通过 广告年龄评级 和 广告类别 设置特定的广告过滤机制。
 
 1. 在 [Operate 开发者后台][1]，选择 **Projects**，然后选中一个项目。
 2. 在左侧导航栏中选择 **Monetization** > **Platforms**。
@@ -112,19 +112,19 @@ Unity Ads 通常在游戏中以奖励性视频广告位的表现更佳。请参�
 <img src="https://github.com/unity-cn/unityads-help-cn/wiki/images/201810_AdContentFilters.png" height="500">   
  
 
-结合使用以上三种过滤类型可以有效帮助您屏蔽不想要的广告内容。比如，如果您的游戏面向的是13岁以下的玩家，可以通过如下过滤设置有效降低玩家看到赌博相关内容广告的可能性：  
+结合使用以上三种过滤类型可以有效帮助您屏蔽不想要的广告内容。比如，如果您的游戏面向的是13岁以下的玩家，可以通过勾选如下过滤设置有效降低玩家看到赌博相关内容广告的可能性：  
 
    * 游戏分类：赌博游戏
    * 其它分类：乐透与赌博
    * 排除内容：阻止评级13+的广告  
  
 **注意：**  
-> 过滤广告内容通常是有好处的，但由于它降低了可用广告范围，以为会对广告收益产生一定负面影响。想了解更多相关信息，请查看[Unity视频广告设计指南](Unity视频广告设计指南)。
+> 过滤广告内容通常是有好处的，但由于它降低了可用广告范围，因此会对广告收益产生一定负面影响。想了解更多相关信息，请查看[Unity视频广告设计指南](Unity视频广告设计指南)。
 
 如果您对广告屏蔽功能有其他疑问，或需要屏蔽某个特定广告，请您联系[Unity Ads 支持][2]。
 	
 
-
+<a name="implement-placement"></a>
 ## 广告位集成代码
 
 ### 初始化
@@ -145,7 +145,7 @@ if(Advertisement.IsReady(“placementID”))
 }
 ```  
 
-如果您方法没有指定广告位，Unity 将会使用 [默认广告位](#default-placement)： 
+如果您方法中没有指定广告位，Unity 将会使用 [默认广告位](#default-placement)，新建项目的默认广告位是 **video** ： 
 
 ```
 // 如果默认广告位准备就绪，则展示广告
@@ -153,9 +153,7 @@ if(Advertisement.IsReady())
 {
     Advertisement.Show();
 }
-```
-
-新建项目的默认广告位是 **video** 。
+```  
 
 不同平台下的代码范例：
 
@@ -187,7 +185,7 @@ if (UnityAds.isReady())
 
 ## 广告填充率
 
-Unity Ads 全球平均填充率高于95%，但在美国及欧洲以外的某些地区，可能会存在因广告资源不够丰富而有时无广告填充的情况。以为我们建议在展示广告之前，一定要先检查是否有广告可用。
+Unity Ads 全球平均填充率高于95%，但在美国及欧洲以外的某些地区，可能会存在因广告资源不够丰富而有时无广告填充的情况。因此我们建议在展示广告之前，一定要先检查是否有广告可用。
 
 想了解更多关于优化广告展示的信息，请查看[Unity视频广告设计指南](Unity视频广告设计指南)。如果您希望限制玩家每天最多可观看的广告数，请您联系[Unity Ads 支持][2]。
 
