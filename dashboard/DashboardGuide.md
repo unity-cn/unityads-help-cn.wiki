@@ -18,7 +18,7 @@
 
 ### 平台 Platforms
 
-平台页面显示了 Unity 自动分配给各个应用商店的 **Game ID**，您在[游戏中集成Unity Ads](chinese_sdk_integration_start)时会用到这些 Game ID。  
+平台页面显示了 Unity 自动分配给各个应用商店的 Unity **Game ID**，您在[游戏中集成Unity Ads](chinese_sdk_integration_start)时会用到这些 Game ID。  
 您可以选择某个平台后管理该平台的设置，更多操作，请参考[《Unity Ads 开发者后台操作完全手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Operate%20Dashboard%20Manual.pdf)。
 
 <a name="app-store"></a>
@@ -86,7 +86,7 @@
 
 请参照以下步骤新建一个项目用于广告：
 
-1. 在**项目列表（Projects）**页面，选择 **NEW PROJECT**。
+1. 在 **项目列表 Projects** 页面，选择 **NEW PROJECT**。
 2. 输入项目名称，应用商店信息，设置 COPPA, 然后点击 **Add PROJECT** 保存即可。  
 
 	<img src="https://github.com/unity-cn/unityads-help-cn/wiki/images/20181010_NewProject.png" height="600">  
@@ -107,7 +107,7 @@
 
 #### 添加测试设备
 
-您可以添加iOS、Android系统的手机或平板为测试设备用于测试 Unity Ads 集成是否成功，在测试设备上观看测试广告不会产生广告收益。  
+您可以添加iOS、Android系统的手机或平板作为测试设备用于测试 Unity Ads 集成是否成功，在测试设备上观看测试广告不会产生广告收益。  
 
 1. 在[Operate开发者后台][1]点击左侧菜单中的 **Ad Data Export**。
 2. 在展开菜单中点击 **Test Devices**。
