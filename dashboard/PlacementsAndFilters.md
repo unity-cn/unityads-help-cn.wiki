@@ -2,53 +2,140 @@
 
 ## 介绍
 
-广告位（Placement）可用于在游戏中展示Unity网络中的广告。如何设计广告位完全取决于开发者。[Unity视频广告设计指南](Unity视频广告设计指南)也提供了一些较好的设计案例。您可以在[Unity Ads后台](DashboardGuide)中设置广告位属性。
+广告位 Placement 用于在您的游戏中展示Unity广告。如何将广告位集成到您的游戏中完全取决于开发者。我们在[Unity视频广告设计指南](Unity视频广告设计指南)中分享了一些广告设计建议和优秀案例以供您参考。您可以在[Unity Ads后台][1]通过设置广告位属性去控制广告表现行为。
 
 ## 管理广告位
 
-1. 打开开发者控制台的[**Operate**标签](https://operate.dashboard.unity3d.com/)，选择项目。
-2. 从左侧菜单中选择需要进行操作的平台。
-3. 点击平台后编辑广告位。
+1. 在 [Operate 开发者后台][1]，选择 **Projects**，然后选中一个项目。
+2. 在左侧导航栏中选择 **Monetization** > **Placements**。
+3. 点击一个已有广告位进行编辑，或点击 **ADD PLACEMENT** 新建广告位。  
 
+<img src="https://github.com/unity-cn/unityads-help-cn/wiki/images/201810_PlacementsList.png" height="500">  
+
+<a name="default-placement"></a>
 ### 默认广告位
 
-**广告位**标签页会显示当前项目在当前平台下的所有广告位。新建项目默认会包含两个广告位：
+广告位列表 显示了当前项目下的所有广告位，每个广告位都支持iOS和Android平台。新建项目默认会包含两个广告位：
 
-* **Video**，默认允许玩家在广告视频播放5秒后跳过
-* **RewardedVideo**，需要玩家主动选择观看广告来获取游戏奖励，且不可跳过
+* **video**，默认允许玩家在广告视频播放5秒后跳过。
+* **rewardedVideo**，需要玩家主动选择观看广告以获取游戏奖励，但不可跳过观看视频。  
 
-![PlatformPlacementsList](https://github.com/unity-cn/unityads-help-cn/wiki/images/PlatformPlacementsList.png)
+Unity会自动指定 **video** 作为默认广告位，如果您在集成 Unity 广告代码中没有指定 placementID，Unity将使用默认广告位展示广告。  
+您可以通过点击广告位列表页面 ADD PLACEMENT 旁边的齿轮图标，查看和更改项目的默认广告位。  
 
-Unity Ads通常在游戏的奖励性视频广告位中表现更佳。请查看[Unity视频广告设计指南](Unity视频广告设计指南)了解更多信息。
+<img src="https://github.com/unity-cn/unityads-help-cn/wiki/images/201810_DefaultPlacement.png" height="500">  
 
-### 添加广告位
+Unity Ads 通常在游戏中以奖励性视频广告位的表现更佳。请参考[Unity视频广告设计指南](Unity视频广告设计指南)了解更多信息。
 
-点击**添加广告位**按钮会弹出新建广告位窗口，在该窗口中设置以下属性：
+### 新建广告位
 
-* 勾选**视频不可跳过**设置该广告位展示的视频不能跳过。
-* **广告位类别**表示该广告位展示的广告类型，目前仅支持**视频广告**。
-* **名字**表示广告位名称。
-* **广告位ID**用于在代码中展示或获取广告位，会根据广告位名称自动填充。
-* 如果希望广告视频默认没有声音，可以勾选**静音**。
-* 如果该广告位为可跳过视频，可以设置**几秒后允许跳过**。
+点击 **ADD PLACEMENT** , 然后在弹出窗口设置以下属性：
 
-![CreateNewPlacement](https://github.com/unity-cn/unityads-help-cn/wiki/images/CreateNewPlacement.png)
+* 添加 **Placement name**  
+
+> **注意：**  
+> Unity 会根据Placement name自动生成小写字母开头的 **Placement ID**, 您[集成 Unity Ads](chinese_sdk_integration_start)时会用到 Placement ID.   
+> 广告位创建后，只能修改Placement name，**不支持修改Placement ID**   
+ 
+* 选择广告位模板类型 Rewarded 或 Non-rewarded  
+
+> **Rewarded**，广告视频不可跳过，多用于游戏激励广告。  
+> **Non-rewarded**，默认允许玩家在广告视频播放5秒后跳过。  
+
+<img src="https://github.com/unity-cn/unityads-help-cn/wiki/images/201810_CreateNewPlacement.png" height="300">  
+
+完成以上设置后，点击 **CREATE NEW PLACEMENT** 保存广告位.  
 
 ### 编辑广告位
 
-点击广告位右侧的**编辑**按钮即可在弹出窗口中编辑广告位。该过程与新建广告位一致。
+在广告位列表页面点击您想要编辑的广告位，即可查看并编辑当前广告位的属性设置。  
 
-**注意**：您不能直接编辑**广告位ID**，而是通过更改**广告位名字**来更改ID。
+<img src="https://github.com/unity-cn/unityads-help-cn/wiki/images/201810_EditPlacement.png" height="500">  
+
+这些广告位属性控制了广告在您游戏中展示时的行为表现，定义如下：  
+
+1. **Platform specific settings**  
+    
+	想要广告位在iOS和Android平台有不同的广告行为，可以点击 **“1“** 中的更多选项图标，然后在弹出窗口点击 **USE PLATFORM SETTINGS**  
+
+	> **注意：**  
+	> 广告位在启用分平台管理后，您在每个平台上的修改只会影响该平台；  
+	> 分平台管理功能不支持回退操作，即启用后无法再合并平台管理。
+
+2. **Status**  
+
+	广告位的默认状态是 **启用 Live** . 您可以通过编辑将其改为 **禁用Disabled**.  
+ 
+3. **Placement Name**   
+
+	您可以编辑广告位名称，但不会改变 Placement ID.  
+ 
+4. **Ad types**  
+
+	广告位默认支持 **Video** 和 **Playable** 广告类型. 您可以通过编辑进行增加或减少：
+	 
+	* **Video** 全屏视频广告.
+	* **Display** 全屏图片广告.
+	* **Playable** 全屏用户试玩广告.  
+	
+	> **提示：**  
+	> 对于激励广告 rewarded ads, 我们建议您同时勾选 Video 和 Playable;  
+	> 对于插屏广告 interstitial ads, 我们建议您同时勾选 Video 和 Display ads. 
+	
+5. **Muting**  
+
+	广告位默认为视频播放时有声音，用户可以通过广告页面上的静音图标随时关闭声音，且手机在静音模式时，广告也会静音. 您可以通过编辑 勾选 **Mute audio** 设置广告视频播放时默认静音。  
+	
+6. **Allow skip**  
+
+	点击编辑，您可以指定在视频广告播放多少秒数后显示跳过图标，以允许用户跳过观看视频。
+	> **提示：**  
+	> 如果您设置为 **0秒** 或 **No**，则广告位成为激励广告位，用户无法跳过观看广告。  
+  
+  
+	
+
+## 过滤广告内容
+
+[Unity Ads后台][1] 提供工具帮助您通过 广告受众年龄 和 广告类别 设置特定的广告过滤机制。
+
+1. 在 [Operate 开发者后台][1]，选择 **Projects**，然后选中一个项目。
+2. 在左侧导航栏中选择 **Monetization** > **Platforms**。
+3. 点击一个平台，在 **内容过滤** 选项卡内进行编辑：
+	
+	* A) 勾选**游戏分类**下的选项在游戏中屏蔽某类游戏广告。
+	* B) 勾选**其它分类**下的选项在游戏中屏蔽包含某类内容或主题的广告。
+	* C) 勾选**排除内容**下的选项在游戏中屏蔽某些年龄评级的广告。
+	
+4. 点击 **保存** 来应用所选定的设置。  
+
+<img src="https://github.com/unity-cn/unityads-help-cn/wiki/images/201810_AdContentFilters.png" height="500">   
+ 
+
+结合使用以上三种过滤类型可以有效帮助您屏蔽不想要的广告内容。比如，如果您的游戏面向的是13岁以下的玩家，可以通过如下过滤设置有效降低玩家看到赌博相关内容广告的可能性：  
+
+   * 游戏分类：赌博游戏
+   * 其它分类：乐透与赌博
+   * 排除内容：阻止评级13+的广告  
+ 
+**注意：**  
+> 过滤广告内容通常是有好处的，但由于它降低了可用广告范围，以为会对广告收益产生一定负面影响。想了解更多相关信息，请查看[Unity视频广告设计指南](Unity视频广告设计指南)。
+
+如果您对广告屏蔽功能有其他疑问，或需要屏蔽某个特定广告，请您联系[Unity Ads 支持][2]。
+	
+
+
+## 广告位集成代码
+
+### 初始化
+
+想要使用 Unity Ads 服务您必须先进行初始化。如果您是在 Unity编辑器 的 **Window > Services** 中启用的广告服务，Unity 会自动初始化广告；如果您是在[开发者后台][1]启用的广告服务，则必须在代码中通过调用初始化函数来初始化广告。请查看[Unity Ads 集成指南](chinese_sdk_integration_start)了解更多信息。
 
 ### 在代码中使用广告位
 
-#### 初始化
+想要使用指定的广告位在游戏中展示广告，需要将 **Placement ID** 作为字符串参数传入如下广告方法：  
 
-在使用Unity Ads之前您必须先初始化。如果在Unity编辑器的Services窗口中启用广告，Ads会自动初始化。如果您是在开发者控制台启用Unity Ads服务，则必须在代码中调用初始化函数来初始化Unity Ads。请查看[Unity Ads集成手册](https://oc.unity3d.com/index.php/s/iH9bsF74maiBgeh)了解更多信息。
-
-#### 在代码中使用广告位
-
-您可以在代码中传入广告位ID来获取该广告位的状态或展示广告视频。例如：
+> **注意：** 请将代码参数中的 **“placementID”** 替换为您后台实际的 ID, 否则会无法展示广告。  
 
 ```
 // 如果广告位 placementID 准备就绪，则展示广告
@@ -56,9 +143,9 @@ if(Advertisement.IsReady(“placementID”))
 {
     Advertisement.Show(“placementID”);
 }
-```
+```  
 
-如果不指定广告位ID，Unity Ads会选取后台的默认广告位。例如：
+如果您方法没有指定广告位，Unity 将会使用 [默认广告位](#default-placement)： 
 
 ```
 // 如果默认广告位准备就绪，则展示广告
@@ -68,11 +155,11 @@ if(Advertisement.IsReady())
 }
 ```
 
-如果是新项目使用上面的代码，会调用默认的“video”广告位ID。
+新建项目的默认广告位是 **video** 。
 
-不同平台的使用示例如下：
+不同平台下的代码范例：
 
-##### Unity(C#)
+#### Unity (C#)
 
 ```
 if(Advertisement.IsReady("placementID")) 
@@ -80,7 +167,7 @@ if(Advertisement.IsReady("placementID"))
     Advertisement.Show("placementID");
 }
 ```
-##### iOS (Obj-C)
+#### iOS (Obj-C)
 
 ```
 if ([UnityAds isReady]) 
@@ -88,7 +175,7 @@ if ([UnityAds isReady])
     [UnityAds show:self placementId:@"placementID"];
 }
 ```
-##### Android (Java)
+#### Android (Java)
 
 ```
 if (UnityAds.isReady()) 
@@ -97,35 +184,14 @@ if (UnityAds.isReady())
 }
 ```
 
-## 过滤广告内容
-
-Unity Ads后台可以设置特定的广告过滤机制。步骤如下：
-
-1. 打开开发者控制台的[**Operate**标签](https://operate.dashboard.unity3d.com/)，选择项目。
-2. 点击左侧菜单中的**Plaforms**选择需要进行编辑的平台。
-3. 点击**内容过滤**打开配置页面，在此选择需要过滤的广告类型，共分为三块：	
-	* A) 勾选**游戏分类**下的选项在游戏中屏蔽某类游戏的广告。
-	* B) 勾选**其它分类**下的选项在游戏中屏蔽某类应用或某些主题的广告。
-	* C) 勾选**排除内容**下的选项来屏蔽特定年龄段的广告。
-	
-4. 点击**保存**来应用所选定的设置。
-
-![AdContentFilters](../images/AdContentFilters.png)
-
-最佳方式是结合三种过滤类型一起使用。例如，如果您的游戏面向13岁以下的玩家，可以为游戏设置以下过滤类型以降低玩家看到赌博相关内容的可能：
-
-* 游戏分类：赌博游戏
-* 其它分类：乐透与赌博
-* 排除内容：阻止评级13+的广告
-
-**注意**：过滤广告总是有好处的，但由于它降低了可用广告数量可能会对收益有些影响。想了解更多相关信息，请查看[Unity视频广告设计指南](Unity视频广告设计指南)。
-
-如果您需要屏蔽某个特定的游戏广告，请您联系[Unity Ads支持](unityads-support@unity3d.com)。
 
 ## 广告填充率
 
-Unity Ads全球平均填充率高于95%，但在美国及欧洲以外的地区可能会存在广告资源不够丰富的情况。我们建议在展示广告之前，一定要先检查是否有广告可用。
+Unity Ads 全球平均填充率高于95%，但在美国及欧洲以外的某些地区，可能会存在因广告资源不够丰富而有时无广告填充的情况。以为我们建议在展示广告之前，一定要先检查是否有广告可用。
 
-想了解更多关于优化展示的信息，请查看[Unity视频广告设计指南](Unity视频广告设计指南)。如果您希望限制玩家可观看的广告数量，请您联系[Unity Ads支持](unityads-support@unity3d.com)。
+想了解更多关于优化广告展示的信息，请查看[Unity视频广告设计指南](Unity视频广告设计指南)。如果您希望限制玩家每天最多可观看的广告数，请您联系[Unity Ads 支持][2]。
+
+[1]:https://operate.dashboard.unity3d.com/
+[2]:unityads-support@unity3d.com
 
 
