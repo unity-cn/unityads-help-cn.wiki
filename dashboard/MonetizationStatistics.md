@@ -31,16 +31,16 @@ Unity Ads 提供了强大的数据报表工具以帮助您分析您的游戏变�
 
 1. 访问 [Unity Ads后台][1] > **Ad Data Export** > **Email & SCV** 。
 2. 点击**创建新报表**。  
-3. 在弹出的窗口中填写报表名称、数据分割依据（按国家、广告位或运行平台）及报表时间粒度，然后选择数据报表发送频率以及邮箱（如有多个请按英文逗号(,)分割）在创建页面中配置报表: 
+3. 在弹出的窗口中配置报表: 
 	* 名字
 	* 项目或游戏
-	* 分割依据 （运行平台，国家，广告位）
+	* 分隔依据 （运行平台，国家，广告位）
 	* 解析率 （天，小时，总体）
 	* 频率 （天，周，月）
 	* 电子邮件 （支持多个接收人，用英文逗号`,`分隔开）
 3. 点击**保存**。  
 
-<img src="https://github.com/unity-cn/unityads-help-cn/wiki/images/ConfigureAutomatedReport.png" height="400">  
+<img src="https://github.com/unity-cn/unityads-help-cn/wiki/images/201810_ConfigureAutomatedReport.png" height="400">  
 
 
 
@@ -51,8 +51,8 @@ Unity Ads 提供了强大的数据报表工具以帮助您分析您的游戏变�
 
 使用统计API分2个阶段:
 
-1. 用户发起一个 **GET** 请求到验证服务器, 验证通过后服务器会返回一个302的重定向消息，消息里会包含访问统计服务器的最终链接.
-2. 用户发起一个 **GET** 请求到上面收到的统计服务器链接, 统计服务器在返回消息的 **body** 中包含用户请求的CSV格式的数据.  
+1. 用户发起一个 **GET** 请求到验证服务器, 验证通过后服务器会返回一个302 重定向消息，消息里会包含访问统计服务器的最终链接.
+2. 用户发起一个 **GET** 请求到统计服务器链接, 统计服务器在返回消息的 **body** 中包含用户请求的CSV格式数据.  
 
 ### 验证  
 <a name="api-key"></a>
@@ -67,7 +67,7 @@ Unity Ads 提供了强大的数据报表工具以帮助您分析您的游戏变�
 
 成功完成验证后, 服务器会返回一个`HTTP 302`重定向消息，消息的 `Location` HTTP Header里包含了统计数据的目标地址. 
 
-重定向URL可以拿到广告数据，普遍的HTTP client都支持这个标准的HTTP请求行为。例如，在控制台输入如下命令可以直接请求到广告数据：  
+跳转重定向URL则可以获取广告数据，普遍的HTTP client都支持这个标准的HTTP请求行为。例如，在控制台输入如下命令可以直接请求到广告数据：  
 
 `curl -L "https://gameads-admin.applifier.com/stats/monetization-api?apikey=APIKEY" `  
 
@@ -116,55 +116,57 @@ curl -L "https://gameads-admin.applifier.com/stats/monetization-api?apikey=a0db6
 ### # 广告术语
 
 #### Ad request
-游戏客户端在SDK初始化阶段向Unity Ads服务器发送**广告请求（Ad request）**。如果服务器存在**可用广告（available）**，则下发给客户端，客户端缓存广告等待被展示。当玩家观看广告时，游戏客户端会请求新广告。
-
-#### Ad start（即 Impression）
-当广告开始播放即为一次**ad start**，也就是通常所说的**广告展示（Impression）**。游戏中广告展示的数量和质量将会决定您的广告收益。
+游戏客户端在SDK初始化阶段向Unity Ads服务器发送**广告请求（Ad request）**。如果服务器存在**可用广告（available）**，则下发给客户端，客户端缓存广告等待被展示。当玩家观看广告时，游戏客户端会请求新广告。  
 
 #### Available
-收到广告请求时，Unity Ads服务器成功返回一个**可用广告（available）**。
+收到广告请求时，Unity Ads服务器成功返回一个**可用广告（available）**。  
 
-#### eCPM (Effective Cost per Mile)
-**eCPM**是指千次展示 **Impressions** 所产生的平均广告收益。该值取决于游戏所展示广告的价格和转化表现，您可以将 eCPM 作为广告主对您游戏广告位价值定位的参考依据。
-
-#### Fill rate（填充率）
-**Fill rate** = **available** / **Ad request**。Unity Ads的平均填充率通常在95%以上，但某些因素如地域和个别玩家设置可能或影响填充率。
-
-#### Impressions（广告展示，即Ad start）
-**展示**表示客户端播放过的广告数量，在视频开始播放时计数。广告展示可以转化为收入，但这取决于广告展示的质量。请参考[数据分析](#interpret-data)部分。
+#### Ad start = Impression
+当广告开始播放即为一次**ad start**，也就是通常所说的**广告展示（Impression）**。游戏中广告展示的数量和质量将会决定您的广告收益，请参考[数据分析](#interpret-data)部分。  
 
 #### Views（播放完毕）
 玩家完整观看完广告会记为一次view。  
+
+#### Fill rate（填充率）
+**Fill rate** = **Available** / **Ad request**。Unity Ads的平均填充率通常在95%以上，但某些因素如地域和玩家行为可能会影响填充率。   
+ 
+#### eCPM (Effective Cost per Mile)
+**eCPM**是指千次广告展示所产生的平均广告收益。该值取决于游戏所展示广告的价格和表现，您可以将 eCPM 作为广告主衡量您游戏广告位价值的参考依据。
+
+
+
+
+  
 
 ---
 
 <a name="interpret-data"></a>
 ### # 数据分析
-下面介绍一些数据报表中的现象及可能的原因。
+下面介绍一些数据报表中的现象及其出现的可能原因。
 
-#### 有展示却没有Ad request
-这是因为Ad request是采样数据，每次播放视频记为一次展示，但只有每第23个请求才会被采样到数据报表中。
+#### 有广告请求 ad requests 却没有广告展示 ad starts
+使用测试模式 Test Mode 是可能的原因，请检查您是否禁用了测试模式。
 
 #### eCPM过低
-eCPM反映了游戏广告展示的数量及质量，您可以优化广告设计及市场推广来提高eCPM。玩家与广告交互所产生的收益由低到高分别为：
+eCPM反映了您游戏内广告展示的数量和质量，您需要考虑优化广告设计及营销策略来提高eCPM。下面列出了玩家与广告交互的常见方式，数字越大代表广告表现越好，收入潜力也就越高：
 
-1. 观看广告（玩家点击并开始观看视频）
-2. 完整观看广告（玩家完整看完整个视频）
+1. 观看广告（玩家触发了一个广告播放）
+2. 完整观看广告（玩家看完了整个广告视频）
 3. 点击（玩家点击广告并跳转至下载页面）
 4. 安装（玩家下载并安装广告中的应用）
 
-您可以查阅[视频广告设计指南](Unity视频广告设计指南)了解更多广告设计案例。
+请您在策划变现策略时参考这点，我们推荐您参考[视频广告设计指南](Unity视频广告设计指南)了解更多广告设计案例。
 
-#### Impressions与Ad requests比率过低
-Impressions与Ad requests比率过低表示广告初始化的次数大于广告展示次数。SDK初始化时会有一次Ad request，之后在玩家观看广告后才会进行下一次请求。如果玩家从未看过广告，可尝试按照以下方式调整广告设计：
+#### 广告展示/广告请求(Impressions/Ad requests)比率过低
+广告展示/广告请求比率过低说明 Unity SDK 初始化过于频繁，初始化次数超过了广告实际被游戏玩家观看的次数。SDK初始化时会请求一次广告，记一个ad request，请求成功后会缓存广告等待被展示。 如果这些广告没有机会被展示，您可以尝试参考以下方式调整广告设计：
 
 * 将广告位设计得更加明显，更容易被玩家注意到
 * 为玩家提供更具吸引力的游戏内奖励
 
-请查阅[视频广告设计指南](Unity视频广告设计指南)了解更多广告设计案例。
+请参考[视频广告设计指南](Unity视频广告设计指南)了解更多广告设计案例。
 
 #### 数据报告为空（没有ad requests、starts及views）
-请确保Ads后台开启了广告状态，并且使用正确的Game ID。
+请检查[广告后台][1]的广告服务状态为开启，并且您在初始化 Unity Ads 时使用了正确的 Unity Game ID。
 
 [1]:https://operate.dashboard.unity3d.com/
 [2]:unityads-support@unity3d.com

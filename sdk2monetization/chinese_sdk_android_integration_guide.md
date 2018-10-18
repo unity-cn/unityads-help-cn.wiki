@@ -7,6 +7,8 @@ Unity Ads SDK 2.0 - Android Integration Guide
 
 下载最新版本的 [Unity Ads Android SDK][2]
 
+**Unity Android 2.0 SDK 最低支持 API 16 (Android 4.1)**  
+
 可供参考的 [教学视频](http://v.qq.com/x/page/l0323i9ph0x.html)  
 
 您也可以到 GitHub 下载我们的 [示例项目][3] 作为参考。  
@@ -43,7 +45,10 @@ Unity Ads SDK 2.0 - Android Integration Guide
 
 ## 代码集成  
 
-### 使用 Android Studio 集成 Unity Ads
+### 使用 Android Studio 集成 Unity Ads  
+
+> **重要！** Unity SDK 不支持多进程，且所有广告操作要放在主线程。  
+
 #### 导入Unity Ads  
 
 1. 下载最新版本的 [Unity Ads Android SDK][2] 中的 **unity-ads.aar**
@@ -54,8 +59,8 @@ Unity Ads SDK 2.0 - Android Integration Guide
 ![Add Unity Ads Module](https://github.com/unity-cn/unityads-help-cn/wiki/images/201810_AndroidAddModule.png)  
 
 4. 打开 app 的 Module Settings，添加 unity-ads 依赖.  
-
-![Add Unity Ads Dependency1](https://github.com/unity-cn/unityads-help-cn/wiki/images/201810_AndroidAddDependency1.png)  
+ 
+<img src="https://github.com/unity-cn/unityads-help-cn/wiki/images/201810_AndroidAddDependency1.png" height="600">
 
 ![Add Unity Ads Dependency2](https://github.com/unity-cn/unityads-help-cn/wiki/images/201810_AndroidAddDependency2.png)  
 

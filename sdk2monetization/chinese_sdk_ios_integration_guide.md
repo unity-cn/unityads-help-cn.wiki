@@ -5,7 +5,9 @@ Unity Ads SDK 2.0 - iOS Integration Guide (Xcode)
   
 > 如果您是从 SDK 1.5.x 升级的话, 可以参考[iOS升级指南](chinese_sdk_ios_transition_guide)    
 
-下载最新版本的 [Unity Ads Framework][2]
+下载最新版本的 [Unity Ads Framework][2]  
+
+**Unity iOS 2.0 SDK 最低支持 iOS 7.0**  
 
 教学视频：
 
