@@ -70,8 +70,10 @@
 
 > **注意:**   
 > 我们建议您通过以上下载地址,或通过Unity编辑器的Services Window开启Ads服务方式，及时获取并集成**最新**版本的广告SDK.   
-> Unity versions 4.6或更高版本支持Unity Ads Asset package集成方式.   
-> Unity versions 5.5或更高版本，可以通过在编辑器的Services Window启用Ads服务方式导入Unity Ads 2.x.
+> iOS 2.0 SDK 最低支持 iOS 7.0
+> Android 2.0 SDK 最低支持 API 16 (Android 4.1)
+> Unity versions 4.6 或更高版本支持Unity Ads Asset package集成方式.   
+> Unity versions 5.5 或更高版本，可以通过在编辑器的Services Window启用Ads服务方式导入Unity Ads 2.x.
 
 #### 集成指南
 * [开始集成](chinese_sdk_integration_start)
