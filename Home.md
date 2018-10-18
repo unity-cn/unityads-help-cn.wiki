@@ -10,6 +10,9 @@
 
 ## <a name="top">头条</a>
 
+* 2018.10.17, 更新了[变现数据分析](MonetizationStatistics)
+* 2018.10.16, 更新了[广告位与广告过滤](PlacementsAndFilters)
+* 2018.10.15, 更新了[开发者后台操作指南](DashboardGuide)
 * 2018.10.12, 更新了[Android 集成指南](chinese_sdk_android_integration_guide)
 * 2018.10.11, 更新了[iOS 集成指南](chinese_sdk_ios_integration_guide)
 * 2018.10.10, 更新了[Unity Editor 集成指南](chinese-unity-integration-guide-new)
@@ -51,10 +54,8 @@
 * [奖励性视频广告最佳实践](https://github.com/unity-cn/unityads-help-cn/blob/master/Best%20Practice.pdf)
 * [移动视频广告白皮书](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ad%20Whitepaper%20CN.pdf)
 * [开发者后台操作指南](DashboardGuide)
-* [广告位(Placement)的介绍](placements) 
 * [广告位与广告过滤](PlacementsAndFilters)
-* [变现与统计数据分析](MonetizationStatistics)
-* [统计API](stats-api)
+* [变现数据分析](MonetizationStatistics)
 * [变现盈利与支付流程](RevenueAndPayment)
 
 
