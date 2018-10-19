@@ -10,6 +10,7 @@
 
 ## <a name="top">头条</a>
 
+* 2018.10.19, 更新了[服务器端奖励回调实现指南](chinese_sdk_metadata_s2s_callbacks)
 * 2018.10.17, 更新了[变现数据分析](MonetizationStatistics)
 * 2018.10.16, 更新了[广告位与广告过滤](PlacementsAndFilters)
 * 2018.10.15, 更新了[开发者后台操作指南](DashboardGuide)
@@ -83,7 +84,7 @@
 * [iOS 升级指南(如果之前在使用1.5的话)](chinese_sdk_ios_transition_guide)
 * [Android 集成指南](chinese_sdk_android_integration_guide)
 * [Android 升级指南(如果之前在使用1.5的话)](chinese_sdk_android_transition_guide)
-* [服务器端到服务器端的校验回调开发指南](chinese_sdk_metadata_s2s_callbacks)
+* [服务器端奖励回调实现指南](chinese_sdk_metadata_s2s_callbacks)
 * 视频集成示例: [Swift版](http://v.qq.com/x/page/a0323gl69od.html), [Objective C版](http://v.qq.com/x/page/x0323jt87ay.html), [Android版](http://v.qq.com/x/page/l0323i9ph0x.html)
 
 #### iOS API 文档

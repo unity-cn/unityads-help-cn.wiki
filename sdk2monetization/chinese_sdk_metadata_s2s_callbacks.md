@@ -1,4 +1,4 @@
-## Unity Ads SDK 2.0 - Server-to-Server (S2S) Redeem Callbacks
+## Unity Ads Server-to-Server (S2S) Redeem Callbacks
 
 <image style="margin-left:auto; margin-right:auto; display:block;" src="https://docs.unity3d.com/uploads/Main/201810_s2sIllustration.png" height="500">
 
@@ -6,7 +6,8 @@
 
 <a name="setup-callback"></a>
 > **提示：**  
-> 目前服务器端回调设置还没有在开发者后台开放。如果您有游戏需要设置，请联系广告[技术支持][0]并提供以下信息：  
+> 目前服务器端回调设置还没有在开发者后台开放。  
+> 如果您有游戏需要设置，请联系广告[技术支持](mailto:unityads-support@unity3d.com)并提供以下信息：  
 > **Unity Game ID**  
 > **callback URL(s)**   
 > 我们会回复您一个用于签名和验证回调的秘钥。  
@@ -98,16 +99,19 @@ SIGNATURE | 一个 HDMAC-MD5 加密的字符串，比如 `106ed4300f91145aff6378
 回调请求里有一个签名参数。这个签名是通过对，串联回调URL里除`hmac`外的所有key=value参数对(以字母顺序排序，英文逗号`,`分隔)得到的字符串，进行 HDMAC-MD5 加密得到的。  
 
 例如：  
-`https://developer.example.com/award.php?productid=1234&sid=1234567890&oid=0987654321`  
-由 SID 和 OID 参数得到字符串  
+`https://developer.example.com/award.php?productid=1234&sid=1234567890&oid=0987654321`   
+ 
+串联 参数对 得到字符串 (字母顺序排序，英文逗号`,`隔开)  
 `oid=0987654321,productid=1234,sid=1234567890`  
-再以密钥`xyzKEY`加密得到签名 ([技术支持](#setup-callback)在帮您设置回调时会为您提供这个密钥)  
+  
+以密钥`xyzKEY`加密字符串得到签名 ([技术支持](#setup-callback)在帮您设置回调时会为您提供这个密钥)  
 `106ed4300f91145aff6378a355fced73`  
+
 最终发送的回调URL为：  
 [https://developer.example.com/award.php?productid=1234&sid=1234567890&oid=0987654321&hmac=106ed4300f91145aff6378a355fced73](https://developer.example.com/award.php?productid=1234&sid=1234567890&oid=0987654321&hmac=106ed4300f91145aff6378a355fced73)  
 
 > **注意：**  
-> 在生成签名时，请包含回调URL中的所有的参数（除hmac），并以字母顺序排列。否则签名将无法匹配。  
+> 在生成签名时，请包含回调URL中的所有的参数（除hmac），并以字母顺序排列，用英文逗号`,`隔开。否则生成的签名将无法匹配。  
 
 ### 回调响应  
 
@@ -131,7 +135,9 @@ Content-Length: 12
 Duplicate order  
 ```  
 
-### 回调验证样例 `node.js`  
+### 回调验证样例  
+
+#### `node.js`  
   
 下面举例如何使用 node.js + express 实现签名验证：  
 
@@ -191,7 +197,7 @@ app.get('/', function (req, res) {
 });
 ```  
 
-### 回调验证样例 PHP  
+#### PHP  
   
 下面举例如何使用 PHP 实现签名验证：  
 
@@ -231,8 +237,5 @@ header('HTTP/1.1 200 OK');
 echo "1";
 ?>
 ```  
-
-
-
-[0]:unityads-support@unity3d.com  
+ 
 
