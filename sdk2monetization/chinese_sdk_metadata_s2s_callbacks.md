@@ -1,6 +1,6 @@
 ## Unity Ads Server-to-Server (S2S) Redeem Callbacks
 
-<image style="margin-left:auto; margin-right:auto; display:block;" src="https://docs.unity3d.com/uploads/Main/201810_s2sIllustration.png" height="500">
+<image style="margin-left:auto; margin-right:auto; display:block;" src="https://github.com/unity-cn/unityads-help-cn/wiki/images/201810_s2sIllustration.png" height="500">
 
 服务器端回调会在游戏玩家完整观看了一个广告后，发送到您的服务器。您可以使用这些回调作为奖励玩家的依据，和检测并预防玩家作弊。  
 
