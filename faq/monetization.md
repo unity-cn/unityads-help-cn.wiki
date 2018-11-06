@@ -13,6 +13,7 @@ Sort: 2
 * [Unity Ads是否支持Cocos2d-x](#supporting-cocos2dx)
 * [iOS和Android的Game ID是否通用?](#ios-android-game-ids-cross-use)
 * [我看到有些文档里写的Zone ID或者Placement ID, 它们是什么呢?](#what-is-zoneid)
+* [为什么在其它平台填写Unity Ads的API Key时提示API Key失效呢？](#invalid-api-key)
 
 <a name="stats-faqs"></a>
 #### 数据 FAQ
@@ -67,7 +68,6 @@ Unity Ads 只支持 iOS and Android:
 [⇧ Back to top](#integration-faqs)
 
 
-
 ----
 <a name="what-are-some-games-that-currently-use-unity-ads-"></a>
 #### 正在使用 Unity Ads 的游戏例子?
@@ -101,7 +101,6 @@ Unity Ads提供支持iOS和Android平台的SDK. 在iOS上, 您可以使用一个
 
 ----
 
-
 <a name="ios-android-game-ids-cross-use"></a>
 #### iOS和Android的Game ID是否通用?
 
@@ -120,6 +119,17 @@ Zone ID = Placement ID
 [⇧ Back to top](#integration-faqs)
 
 ----
+
+<a name="invalid-api-key"></a>
+#### 为什么在其它平台填写Unity Ads的API Key时提示API Key失效呢？
+
+请检查您当前组织中是否存在可用项目，API Key需要至少创建一个可用项目后生效。
+
+[⇧ Back to top](#integration-faqs)
+
+
+----
+
 
 <a name="fields-mean"></a>
 #### 在报表里的, ad requests(广告请求), available(可用广告), fill rate(填充率), view(观看), impression(展示) 这些字段都是什么意思?
