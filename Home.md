@@ -10,6 +10,7 @@
 
 ## <a name="top">头条</a>
 
+* 2019.03.28, 更新[提款流程](RevenueAndPayment)文档
 * 2018.10.19, 更新了[服务器端奖励回调实现指南](chinese_sdk_metadata_s2s_callbacks)
 * 2018.10.17, 更新了[变现数据分析](MonetizationStatistics)
 * 2018.10.16, 更新了[广告位与广告过滤](PlacementsAndFilters)
