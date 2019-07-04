@@ -10,6 +10,8 @@
 
 ## <a name="top">头条</a>
 
+* 2019.07.04, 更新了[《Unity Ads 开发者后台操作完全手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Operate%20Dashboard%20Manual.pdf)
+* 2019.07.04, 更新了[《基本操作与集成手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Integration%20Manual.pdf)
 * 2019.03.28, 更新[提款流程](RevenueAndPayment)文档
 * 2018.10.19, 更新了[服务器端奖励回调实现指南](chinese_sdk_metadata_s2s_callbacks)
 * 2018.10.17, 更新了[变现数据分析](MonetizationStatistics)
