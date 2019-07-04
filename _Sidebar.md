@@ -3,8 +3,8 @@
 ## 置顶
 * [Unity Ads与GDPR](gdpr)
 * [流量变现常见问题(中文FAQ)](monetization)
-* [《基本操作与集成手册》](https://oc.unity3d.com/index.php/s/iH9bsF74maiBgeh)
-* [《Unity Ads 开发者后台操作手册》](https://oc.unity3d.com/index.php/s/5V9GATHdLeG33IU)
+* [《基本操作与集成手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Integration%20Manual.pdf)
+* [《Unity Ads 开发者后台操作手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Operate%20Dashboard%20Manual.pdf)
 * [开发者合同下载](https://oc.unity3d.com/index.php/s/FaWp2DkhyU2tElQ/download)
 
 ## 头条
