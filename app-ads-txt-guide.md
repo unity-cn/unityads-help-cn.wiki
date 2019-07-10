@@ -38,10 +38,10 @@ unity3d.com, 1234567, DIRECT, 96cabb5fbdde37a7
 
 ##### 注：
 
-*Developer ID可以在Operate Dashboard上的“Settings” 选项卡下找到
+* Developer ID可以在Operate Dashboard上的“Settings” 选项卡下找到
 
-*如有多个Developer ID，可另取一行填写
+* 如有多个Developer ID，可另取一行填写
 
-*Developer ID是由Trustworthy Accountability Group (TAG)认证的Unity特定标识符
+* Developer ID是由Trustworthy Accountability Group (TAG)认证的Unity特定标识符
 
 更多设置app-ads.txt的内容可以在[App-ads.txt Publisher Advisory](https://iabtechlab.com/wp-content/uploads/2018/11/IABTechLab_-App-ads.txt_publisher_advisory.pdf)中找到。
