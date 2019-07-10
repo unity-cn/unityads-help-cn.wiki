@@ -30,12 +30,10 @@ Relationship Type: Direct
 [可选] Ad Source ID: 96cabb5fbdde37a7
 
 示例：
-
 比如Ad Source ID为1234567的发布者可以在app-ads.txt文件中写入：
 unity3d.com, 1234567, DIRECT, 96cabb5fbdde37a7
 
 注：
-
 *Developer ID可以在Operate Dashboard上的“Settings” 选项卡下找到
 
 *如有多个Developer ID，可另取一行填写
