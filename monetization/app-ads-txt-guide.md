@@ -33,6 +33,7 @@ Relationship Type: Direct
 ##### 示例：
 
 比如Develop id为1234567的发布者可以在app-ads.txt文件中写入：
+
 unity3d.com, 1234567, DIRECT, 96cabb5fbdde37a7
 
 注：
