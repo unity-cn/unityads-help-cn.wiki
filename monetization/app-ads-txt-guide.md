@@ -19,7 +19,7 @@
 设置Unity的app-ads.txt只需在txt文件中写入的如下内容：
 URL，Source Developer ID，Relationship Type，Ad Source ID（可选择不写）
 
-#####字段含义：
+##### 字段含义：
 
 URL: unity3d.com
 
@@ -29,7 +29,7 @@ Relationship Type: Direct
 
 [可选] Ad Source ID: 96cabb5fbdde37a7
 
-#####示例：
+##### 示例：
 
 比如Develop id为1234567的发布者可以在app-ads.txt文件中写入：
 unity3d.com, 1234567, DIRECT, 96cabb5fbdde37a7
