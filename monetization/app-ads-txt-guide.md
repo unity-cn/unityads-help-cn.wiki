@@ -16,7 +16,8 @@
 
 ### 怎样设置Unity的app-ads.txt？
 
-设置Unity的app-ads.txt只需在txt文件中写入的如下内容：
+##### 设置Unity的app-ads.txt只需在txt文件中写入的如下内容：
+
 URL，Source Developer ID，Relationship Type，Ad Source ID（可选择不写）
 
 ##### 字段含义：
