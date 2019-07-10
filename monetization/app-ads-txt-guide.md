@@ -1,20 +1,20 @@
-#Unity中app-ads.txt设置指南
+# Unity中app-ads.txt设置指南
 随着2017年9月Authorized Digital Sellers specification(Ads.txt)规范的发布，IAB Tech Lab现在已将该规范进一步扩展到APP生态系统，以打击欺诈并对您的创收产生积极影响。Unity是app-ads.txt的坚定支持者。虽然它不能解决移动交易所中的所有违规行为，但它确实创建了一个更健康的生态系统，在整个供应链中具有更大的问责制和透明度。Unity现已支持对app-ads.txt的设置。
 
 
-###可以通过两个步骤设置app-ads.txt
+### 可以通过两个步骤设置app-ads.txt
 
-####步骤1：
+#### 步骤1：
 应用程序发布者应该确保在应用程序商店中填写的开发者网站（developer website）字段是最新的。填写后该网站将被广告系统用来检索app-ads.txt文件。
 
-####步骤2：
+#### 步骤2：
 应用程序发布者应将名为“app-ads.txt”的文件上传到所填写的网站。将“/app-ads.txt”文件发布在网站的根域和有需要的子域上（特定子域具有不同授权广告系统的情况下）。
 
 示例：https://www.xxx.com/app-ads.txt
 
 更多详细关于的详细信息，请参考：https://iabtechlab.com/ads-txt/
 
-###怎样设置Unity的app-ads.txt？
+### 怎样设置Unity的app-ads.txt？
 
 设置Unity的app-ads.txt只需在txt文件中写入的如下内容：
 URL，Source Developer ID，Relationship Type，Ad Source ID（可选择不写）
@@ -39,4 +39,4 @@ unity3d.com, 1234567, DIRECT, 96cabb5fbdde37a7
 
 *Ad Source ID是由Trustworthy Accountability Group (TAG)认证的Unity特定标识符
 
-更多逐步采用app-ads.txt的过程可以在App-ads.txt Publisher Advisory(https://iabtechlab.com/wp-content/uploads/2018/11/IABTechLab_-App-ads.txt_publisher_advisory.pdf)中找到。
+更多逐步采用app-ads.txt的过程可以在[App-ads.txt Publisher Advisory](https://iabtechlab.com/wp-content/uploads/2018/11/IABTechLab_-App-ads.txt_publisher_advisory.pdf)中找到。
