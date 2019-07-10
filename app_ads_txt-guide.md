@@ -5,7 +5,7 @@
 ### 可以通过两个步骤设置app-ads.txt
 
 #### 步骤1：
-应用程序发布者应该确保在应用程序商店中填写的开发者网站（developer website）字段是最新的。填写后该网站将被广告系统用来检索app-ads.txt文件。
+应用程序发布者应该确保在应用程序商店中填写的开发者网站（Developer website）字段是最新的。填写后该网站将被广告系统用来检索app-ads.txt文件。
 
 #### 步骤2：
 应用程序发布者应将名为“app-ads.txt”的文件上传到所填写的网站。将“/app-ads.txt”文件发布在网站的根域和有需要的子域上（特定子域具有不同授权广告系统的情况下）。
@@ -18,7 +18,7 @@
 
 ##### 设置Unity的app-ads.txt只需在txt文件中写入的如下内容：
 
-URL，Source Developer ID，Relationship Type，Ad Source ID（可选择不写）
+URL，Source Developer ID，Relationship Type，Ad Source ID（可选）
 
 ##### 字段含义：
 
@@ -44,4 +44,4 @@ unity3d.com, 1234567, DIRECT, 96cabb5fbdde37a7
 
 *Developer ID是由Trustworthy Accountability Group (TAG)认证的Unity特定标识符
 
-更多逐步采用app-ads.txt的过程可以在[App-ads.txt Publisher Advisory](https://iabtechlab.com/wp-content/uploads/2018/11/IABTechLab_-App-ads.txt_publisher_advisory.pdf)中找到。
+更多设置app-ads.txt的内容可以在[App-ads.txt Publisher Advisory](https://iabtechlab.com/wp-content/uploads/2018/11/IABTechLab_-App-ads.txt_publisher_advisory.pdf)中找到。
