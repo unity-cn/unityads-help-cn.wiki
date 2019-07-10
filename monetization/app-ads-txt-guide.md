@@ -22,8 +22,11 @@ URL，Source Developer ID，Relationship Type，Ad Source ID（可选择不写�
 字段含义：
 
 URL: unity3d.com
+
 Source Developer ID: 由Unity提供
+
 Relationship Type: Direct
+
 [可选] Ad Source ID: 96cabb5fbdde37a7
 
 示例：
