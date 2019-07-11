@@ -10,7 +10,7 @@
 
 ## <a name="top">头条</a>
 
-* 2019.07.10, 添加了[《Unity中app-ads.txt设置指南》](https://github.com/unity-cn/unityads-help-cn/wiki/app-ads-txt-guide)
+* 2019.07.10, 添加了[Unity中app-ads.txt设置指南](https://github.com/unity-cn/unityads-help-cn/wiki/app-ads-txt-guide)
 * 2019.07.04, 更新了[《Unity Ads 开发者后台操作完全手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Operate%20Dashboard%20Manual.pdf)
 * 2019.07.04, 更新了[《基本操作与集成手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Integration%20Manual.pdf)
 * 2019.03.28, 更新[提款流程](RevenueAndPayment)文档
