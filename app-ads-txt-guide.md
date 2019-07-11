@@ -5,10 +5,15 @@
 ### 可以通过两个步骤设置app-ads.txt
 
 #### 步骤1：
-应用程序发布者应该确保在应用程序商店中填写的开发者网站（Developer website）字段是最新的。填写后该网站将被广告系统用来检索app-ads.txt文件。
+应用程序发布者应该确保在应用程序商店中填写的开发者网站（Developer website）字段是最新的。填写后该网站将被用来检索app-ads.txt文件。
 
 * 开发者在应用商店上传应用的时候，应用商店会要求开发者填写开发者的网站信息，既Developer website。
 <img src="https://github.com/unity-cn/unityads-help-cn/wiki/images/app-ads-txt-developer-website.png" height="300">  
+
+* 如果您没有个人网站，可以借助免费服务生成网页，如：
+
+https://www.wix.com/
+http://appreviewdesk.com/index.php?page=sample_websites
 
 #### 步骤2：
 应用程序发布者应将名为“app-ads.txt”的文件上传到所填写的网站。将“/app-ads.txt”文件发布在网站的根域和有需要的子域上（特定子域具有不同授权广告系统的情况下）。
