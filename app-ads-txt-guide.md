@@ -17,7 +17,7 @@ https://www.wix.com/
 http://appreviewdesk.com/index.php?page=sample_websites
 
 #### 步骤2：
-应用程序发布者应将名为“app-ads.txt”的文件上传到所填写的网站。将“/app-ads.txt”文件发布在网站的根域和有需要的子域上（特定子域具有不同授权广告系统的情况下）。
+应用程序发布者应将名为“app-ads.txt”的文件上传到所填写的网站。将“/app-ads.txt”文件发布在网站的根域和有需要的子域上（仅在特定子域具有不同的广告系统的情况下）。
 
 ##### 示例：https://www.xxx.com/app-ads.txt
 
