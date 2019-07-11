@@ -18,13 +18,10 @@
 
 ##### 设置Unity的app-ads.txt需在txt文件中写入如下内容：
 
-unity3d.com, 1084856, DIRECT, 96cabb5fbdde37a7
-
-telaria.com, rwd19-1084856, RESELLER, 1a4e959a1b50034a
-
-tremorhub.com, rwd19-1084856, RESELLER, 1a4e959a1b50034a
-
-loopme.com, 9621, RESELLER, 6c8d5f95897a5a3b
+###### unity3d.com, 1084856, DIRECT, 96cabb5fbdde37a7
+###### telaria.com, rwd19-1084856, RESELLER, 1a4e959a1b50034a
+###### tremorhub.com, rwd19-1084856, RESELLER, 1a4e959a1b50034a
+###### loopme.com, 9621, RESELLER, 6c8d5f95897a5a3b
 
 ##### 字段格式为“URL，Source Developer ID，Relationship Type，Ad Source ID（可选）”，各个字段的含义：
 
