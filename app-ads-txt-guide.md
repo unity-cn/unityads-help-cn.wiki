@@ -37,7 +37,10 @@ Relationship Type: Direct
 
 比如Develop id为1234567的发布者可以在app-ads.txt文件中写入：
 
-unity3d.com, 1234567, DIRECT, 96cabb5fbdde37a7
+###### unity3d.com, 1234567, DIRECT, 96cabb5fbdde37a7
+###### telaria.com, rwd19-1084856, RESELLER, 1a4e959a1b50034a
+###### tremorhub.com, rwd19-1084856, RESELLER, 1a4e959a1b50034a
+###### loopme.com, 9621, RESELLER, 6c8d5f95897a5a3b
 
 ##### 注：
 
