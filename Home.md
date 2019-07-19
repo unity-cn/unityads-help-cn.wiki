@@ -6,10 +6,12 @@
 * [《基本操作与集成手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Integration%20Manual.pdf) , [《Unity Ads 开发者后台操作完全手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Operate%20Dashboard%20Manual.pdf)
 * [开发者合同下载](https://oc.unity3d.com/index.php/s/FaWp2DkhyU2tElQ/download)
 * [关于中国大陆地区Android商店的声明](announcement)
+* [COPPA设置及其影响](coppa)
 
 
 ## <a name="top">头条</a>
 
+* 2019.07.19, 添加了[COPPA设置及其影响](coppa)
 * 2019.07.10, 添加了[Unity中app-ads.txt设置指南](https://github.com/unity-cn/unityads-help-cn/wiki/app-ads-txt-guide)
 * 2019.07.04, 更新了[《Unity Ads 开发者后台操作完全手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Operate%20Dashboard%20Manual.pdf)
 * 2019.07.04, 更新了[《基本操作与集成手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Integration%20Manual.pdf)
