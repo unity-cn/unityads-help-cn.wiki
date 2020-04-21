@@ -8,6 +8,7 @@
 * [开发者合同下载](https://share.unity.com/receive/?thread=6VCS-3MAW&packageCode=NBDG5ztN64jvvtm9eRlXZaZXvanNjXbSIaK8ahKVXls#keyCode=LKVscTnlAyR6YU7gW3zT1j5xE-CIpdTeQkRzhZsw410)
 
 ## 头条
+* 2020.04.21, 更新了[Unity中app-ads.txt设置指南](https://github.com/unity-cn/unityads-help-cn/wiki/app-ads-txt-guide)
 * 2019.07.19, 添加了[COPPA设置及其影响](coppa)
 * 2019.07.10, 添加了[Unity中app-ads.txt设置指南](https://github.com/unity-cn/unityads-help-cn/wiki/app-ads-txt-guide)
 * 2019.07.04, 更新了[《Unity Ads 开发者后台操作完全手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Operate%20Dashboard%20Manual.pdf)
