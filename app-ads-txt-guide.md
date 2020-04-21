@@ -25,64 +25,15 @@ http://appreviewdesk.com/index.php?page=sample_websites
 
 ### 怎样设置Unity的app-ads.txt？
 
-##### 设置Unity的app-ads.txt需在txt文件中写入如下内容：
+##### 请在[Operate Dashboard](https://operate.dashboard.unity3d.com/)下的Settings页面找到App-ads.txt列表，并复制其中的文本到你的app-ads.txt文件中。
+###### 请每月检查一次App-ads.txt列表，因为它可能会更改。 [阅读此处](https://unityads.unity3d.com/help/resources/app-ads-txt-support)以了解更多信息。
 
-###### unity3d.com, 1234567, DIRECT, 96cabb5fbdde37a7
-###### adcolony.com, 0a0f72cd66122f31, RESELLER, 1ad675c9de6b5176
-###### pokkt.com, 6246, RESELLER, c45702d9311e25fd
-###### pubmatic.com, 156520, RESELLER, 5d62403b186f2ace
-###### pubmatic.com, 157384, RESELLER, 5d62403b186f2ace
-###### spotxchange.com, 117872, RESELLER, 7842df1d2fe2db34
-###### spotx.tv, 117872, RESELLER, 7842df1d2fe2db34
-###### openx.com, 540871654, RESELLER, 6a698e2ec38604c6
-###### rubiconproject.com, 20014, RESELLER, 0bfd66d529a55807
-###### rubiconproject.com, 20744, RESELLER, 0bfd66d529a55807
-###### reforge.in, 107, RESELLER
-###### velismedia.com, 725, RESELLER
-###### appnexus.com, 7353, RESELLER
-###### xandr.com, 7353, RESELLER
-###### telaria.com, rwd19-1234567, RESELLER, 1a4e959a1b50034a
-###### tremorhub.com, rwd19-1234567, RESELLER, 1a4e959a1b50034a
-###### loopme.com, 9621, RESELLER, 6c8d5f95897a5a3b
 
-##### 字段格式为“URL，Source Developer ID，Relationship Type，Ad Source ID（可选）”，各个字段的含义：
-
-* URL: unity3d.com
-
-* Source Developer ID: 由Unity提供
-
-* Relationship Type: Direct
-
-* [可选] Ad Source ID: 96cabb5fbdde37a7
-
-##### 示例：
-
-比如Develop id为1234567的发布者可以在app-ads.txt文件中写入：
-
-###### unity3d.com, 1234567, DIRECT, 96cabb5fbdde37a7
-###### adcolony.com, 0a0f72cd66122f31, RESELLER, 1ad675c9de6b5176
-###### pokkt.com, 6246, RESELLER, c45702d9311e25fd
-###### pubmatic.com, 156520, RESELLER, 5d62403b186f2ace
-###### pubmatic.com, 157384, RESELLER, 5d62403b186f2ace
-###### spotxchange.com, 117872, RESELLER, 7842df1d2fe2db34
-###### spotx.tv, 117872, RESELLER, 7842df1d2fe2db34
-###### openx.com, 540871654, RESELLER, 6a698e2ec38604c6
-###### rubiconproject.com, 20014, RESELLER, 0bfd66d529a55807
-###### rubiconproject.com, 20744, RESELLER, 0bfd66d529a55807
-###### reforge.in, 107, RESELLER
-###### velismedia.com, 725, RESELLER
-###### appnexus.com, 7353, RESELLER
-###### xandr.com, 7353, RESELLER
-###### telaria.com, rwd19-1234567, RESELLER, 1a4e959a1b50034a
-###### tremorhub.com, rwd19-1234567, RESELLER, 1a4e959a1b50034a
-###### loopme.com, 9621, RESELLER, 6c8d5f95897a5a3b
 
 ##### 注：
 
 * Developer ID可以在Operate Dashboard上的“Settings” 选项卡下找到
 
 * 如有多个Developer ID，可另取一行填写
-
-* Ad Source ID是由Trustworthy Accountability Group (TAG)认证的Unity特定标识符
 
 更多设置app-ads.txt的内容可以在[App-ads.txt Publisher Advisory](https://iabtechlab.com/wp-content/uploads/2018/11/IABTechLab_-App-ads.txt_publisher_advisory.pdf)中找到。
