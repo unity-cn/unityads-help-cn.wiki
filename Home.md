@@ -10,6 +10,11 @@
 
 
 ## <a name="top">头条</a>
+* 2020.04.22, 添加了[使用Unity Ads的十个常见问题](https://github.com/unity-cn/unityads-help-cn/blob/master/Top%2010%20questions%20about%20using%20Unity%20Ads.pdf)
+* 2020.04.22, 添加了[黑名单文件模版](https://github.com/unity-cn/unityads-help-cn/blob/master/BlacklistTemplate.xlsx)
+* 2020.04.22, 添加了[设置底价文件模版](https://github.com/unity-cn/unityads-help-cn/blob/master/FloorsTemplate.xlsx)
+* 2020.04.22, 添加了[如何将项目切换至其它组织?](https://github.com/unity-cn/unityads-help-cn/blob/master/How%20to%20transfer%20the%20project%20to%20another%20organization.pdf)
+* 2020.04.22, 新增[2020手游变现分析报告要点分享（英文）](https://resources.unity.com/unitenow/onlinesessions/key-takeaways-2020-mobile-game-monetization-report)
 * 2020.04.22, 添加了[广告收益提现帮助文档](https://github.com/unity-cn/unityads-help-cn/blob/master/Ads%20Payout%20Support%20Doc.pdf)
 * 2020.04.21, 更新了[Unity中app-ads.txt设置指南](https://github.com/unity-cn/unityads-help-cn/wiki/app-ads-txt-guide)
 * 2019.07.19, 添加了[COPPA设置及其影响](coppa)
@@ -58,13 +63,19 @@
 
 ## Unity Ads 流量变现指南
 
+* [移动视频广告白皮书](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ad%20Whitepaper%20CN.pdf)
 * [视频广告设计指南](Unity视频广告设计指南)
 * [奖励性视频广告最佳实践](https://github.com/unity-cn/unityads-help-cn/blob/master/Best%20Practice.pdf)
-* [移动视频广告白皮书](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ad%20Whitepaper%20CN.pdf)
+* [广告位(Placement)的介绍](placements)
+* [统计API](stats-api)
 * [开发者后台操作指南](DashboardGuide)
 * [广告位与广告过滤](PlacementsAndFilters)
 * [变现数据分析](MonetizationStatistics)
 * [变现盈利与支付流程](RevenueAndPayment)
+* [广告收益提现帮助文档](https://github.com/unity-cn/unityads-help-cn/blob/master/Ads%20Payout%20Support%20Doc.pdf)
+* [2020手游变现分析报告要点分享（英文）](https://resources.unity.com/unitenow/onlinesessions/key-takeaways-2020-mobile-game-monetization-report)
+* [广告收益提现帮助文档](https://github.com/unity-cn/unityads-help-cn/blob/master/Ads%20Payout%20Support%20Doc.pdf)
+* [Unity中app-ads.txt设置指南](https://github.com/unity-cn/unityads-help-cn/wiki/app-ads-txt-guide)
 
 
 
@@ -74,11 +85,13 @@
 
 * [iOS SDK 下载地址](https://github.com/Unity-Technologies/unity-ads-ios/releases)
 * [Android SDK 下载地址](https://github.com/Unity-Technologies/unity-ads-android/releases)
-* [Unity Ads 2.x 资源包(Assetpackage)下载地址](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123)
+* [Unity Ads 最新资源包(Assetpackage)下载地址](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123)
 
 > **注意:**   
-> 我们建议您通过以上下载地址,或通过Unity编辑器的Services Window开启Ads服务方式，及时获取并集成**最新**版本的广告SDK.  
+> 我们建议您通过以上下载地址,及时获取并集成**最新**版本的广告SDK.  
 >  
+> Unity versions 5.6.6+支持SDK 3.4.4
+> Unity versions 5.0.1-5.6.0支持SDK 3.0
 > iOS 2.0 SDK 最低支持 iOS 7.0  
 > Android 2.0 SDK 最低支持 API 16 (Android 4.1)  
 > Unity versions 4.6 或更高版本支持Unity Ads Asset package集成方式.   
@@ -115,6 +128,7 @@
 
 * [流量变现相关 FAQ](monetization)
 * [黑屏广告处理办法](black-screen-steps)
+* [使用Unity Ads的十个常见问题](https://github.com/unity-cn/unityads-help-cn/blob/master/Top%2010%20questions%20about%20using%20Unity%20Ads.pdf)
 
 ## 合同和服务条款
 

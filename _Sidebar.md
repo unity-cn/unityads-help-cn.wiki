@@ -8,6 +8,11 @@
 * [开发者合同下载](https://share.unity.com/receive/?thread=6VCS-3MAW&packageCode=NBDG5ztN64jvvtm9eRlXZaZXvanNjXbSIaK8ahKVXls#keyCode=LKVscTnlAyR6YU7gW3zT1j5xE-CIpdTeQkRzhZsw410)
 
 ## 头条
+* 2020.04.22, 添加了[使用Unity Ads的十个常见问题](https://github.com/unity-cn/unityads-help-cn/blob/master/Top%2010%20questions%20about%20using%20Unity%20Ads.pdf)
+* 2020.04.22, 添加了[黑名单文件模版](https://github.com/unity-cn/unityads-help-cn/blob/master/BlacklistTemplate.xlsx)
+* 2020.04.22, 添加了[设置底价文件模版](https://github.com/unity-cn/unityads-help-cn/blob/master/FloorsTemplate.xlsx)
+* 2020.04.22, 添加了[如何将项目切换至其它组织?](https://github.com/unity-cn/unityads-help-cn/blob/master/How%20to%20transfer%20the%20project%20to%20another%20organization.pdf)
+* 2020.04.22, 新增[2020手游变现分析报告要点分享（英文）](https://resources.unity.com/unitenow/onlinesessions/key-takeaways-2020-mobile-game-monetization-report)
 * 2020.04.22, 添加了[广告收益提现帮助文档](https://github.com/unity-cn/unityads-help-cn/blob/master/Ads%20Payout%20Support%20Doc.pdf)
 * 2020.04.21, 更新了[Unity中app-ads.txt设置指南](https://github.com/unity-cn/unityads-help-cn/wiki/app-ads-txt-guide)
 * 2019.07.19, 添加了[COPPA设置及其影响](coppa)
@@ -40,11 +45,20 @@
 * 2016.08.01, 制作了[有中文注释的银行信息表](https://oc.unity3d.com/index.php/s/jhlYb5k4WckPGbX)
 * 2016.07, 发现 Unity 5.3 的 Services window 有的时候 gameid 不更新, 所以使用 5.3 及以前 Services window 的开发者, 不要忘记对照 dashboard 上检查 gameid是否正确.
 
-## Unity Ads 开发者, 流量变现成指导
+## Unity Ads 开发者, 流量变现指导
 * [移动视频广告白皮书](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ad%20Whitepaper%20CN.pdf)
 * [视频广告设计指南](Unity视频广告设计指南)
+* [奖励性视频广告最佳实践](https://github.com/unity-cn/unityads-help-cn/blob/master/Best%20Practice.pdf)
 * [广告位(Placement)的介绍](placements)
 * [统计API](stats-api)
+* [开发者后台操作指南](DashboardGuide)
+* [广告位与广告过滤](PlacementsAndFilters)
+* [变现数据分析](MonetizationStatistics)
+* [变现盈利与支付流程](RevenueAndPayment)
+* [广告收益提现帮助文档](https://github.com/unity-cn/unityads-help-cn/blob/master/Ads%20Payout%20Support%20Doc.pdf)
+* [2020手游变现分析报告要点分享（英文）](https://resources.unity.com/unitenow/onlinesessions/key-takeaways-2020-mobile-game-monetization-report)
+* [广告收益提现帮助文档](https://github.com/unity-cn/unityads-help-cn/blob/master/Ads%20Payout%20Support%20Doc.pdf)
+* [Unity中app-ads.txt设置指南](https://github.com/unity-cn/unityads-help-cn/wiki/app-ads-txt-guide)
 
 ## Unity Ads 广告主展示广告指导
 
@@ -54,6 +68,7 @@
 
 * [流量变现相关 FAQ](monetization)
 * [黑屏广告处理办法](black-screen-steps)
+* [使用Unity Ads的十个常见问题](https://github.com/unity-cn/unityads-help-cn/blob/master/Top%2010%20questions%20about%20using%20Unity%20Ads.pdf)
 
 ## 其他
 * [Unity Developer Network 账号变化](account-migration-notice)
