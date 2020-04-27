@@ -61,8 +61,8 @@ Sort: 2
 
 Unity Ads 只支持 iOS and Android:
 
-* iOS 6及以后的版本
-* Android 2.3及之后的版本. 现在Android只支持 Google Play 所以在中国大陆目前还不支持Android.
+* iOS 8及以上版本
+* Android 4.4及以上版本
 
 
 [⇧ Back to top](#integration-faqs)
