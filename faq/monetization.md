@@ -61,7 +61,7 @@ Sort: 2
 
 Unity Ads 只支持 iOS and Android:
 
-* iOS 8及以上版本
+* iOS 9 及以上版本
 * Android 4.4及以上版本
 
 
