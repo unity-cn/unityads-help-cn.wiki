@@ -15,7 +15,6 @@
 
 ## Unity Ads 流量变现指南
 
-* [移动视频广告白皮书](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ad%20Whitepaper%20CN.pdf)
 * [视频广告设计指南](Unity视频广告设计指南)
 * [奖励性视频广告最佳实践](https://github.com/unity-cn/unityads-help-cn/blob/master/Best%20Practice.pdf)
 * [广告位(Placement)的介绍](placements)
