@@ -11,21 +11,17 @@
 * [DeltaDNA案例分析](https://github.com/unity-cn/unityads-help-cn/blob/master/DeltaDNA%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90-delta%E6%8F%92%E9%A1%B5%E5%BC%8F%E5%B9%BF%E5%91%8A%E8%83%BD%E9%94%A6%E4%B8%8A%E6%B7%BB%E8%8A%B1%E5%90%97%EF%BC%9F.pdf)
 * [2020手游变现分析报告要点分享（英文）](https://resources.unity.com/unitenow/onlinesessions/key-takeaways-2020-mobile-game-monetization-report)
 * [使用Unity Ads的十个常见问题](https://github.com/unity-cn/unityads-help-cn/blob/master/Top%2010%20questions%20about%20using%20Unity%20Ads.pdf)
-* [广告收益提现帮助文档](https://github.com/unity-cn/unityads-help-cn/blob/master/Ads%20Payout%20Support%20Doc.pdf)
 
 ## Unity Ads 流量变现指南
 
 * [视频广告设计指南](Unity视频广告设计指南)
-* [奖励性视频广告最佳实践](https://github.com/unity-cn/unityads-help-cn/blob/master/Best%20Practice.pdf)
 * [广告位(Placement)的介绍](placements)
 * [统计API](stats-api)
 * [开发者后台操作指南](DashboardGuide)
 * [广告位与广告过滤](PlacementsAndFilters)
 * [变现数据分析](MonetizationStatistics)
 * [变现盈利与支付流程](RevenueAndPayment)
-* [广告收益提现帮助文档](https://github.com/unity-cn/unityads-help-cn/blob/master/Ads%20Payout%20Support%20Doc.pdf)
 * [2020手游变现分析报告要点分享（英文）](https://resources.unity.com/unitenow/onlinesessions/key-takeaways-2020-mobile-game-monetization-report)
-* [广告收益提现帮助文档](https://github.com/unity-cn/unityads-help-cn/blob/master/Ads%20Payout%20Support%20Doc.pdf)
 * [Unity中app-ads.txt设置指南](https://github.com/unity-cn/unityads-help-cn/wiki/app-ads-txt-guide)
 * [DeltaDNA案例分析](https://github.com/unity-cn/unityads-help-cn/blob/master/DeltaDNA%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90-delta%E6%8F%92%E9%A1%B5%E5%BC%8F%E5%B9%BF%E5%91%8A%E8%83%BD%E9%94%A6%E4%B8%8A%E6%B7%BB%E8%8A%B1%E5%90%97%EF%BC%9F.pdf)
 * [Unity Developer Network 账号转移](account-migration-notice)
@@ -75,11 +71,6 @@
 * [UnityAds.PlacementState](chinese_sdk_android_api_placementstates)
 * [UnityAds.FinishState](chinese_sdk_android_api_finishstates)
 * [UnityAds.UnityAdsError](chinese_sdk_android_api_errors)
-
-
-## Unity Ads 广告主展示广告指导
-
-* [广告主简易手册](https://oc.unity3d.com/index.php/s/oxH6kslKw4ClfQ7)
 
 ## 常见问题（FAQ）
 
