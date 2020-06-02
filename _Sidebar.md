@@ -34,7 +34,6 @@
 * [黑名单文件模版](https://github.com/unity-cn/unityads-help-cn/blob/master/BlacklistTemplate.xlsx)
 * [设置底价文件模版](https://github.com/unity-cn/unityads-help-cn/blob/master/FloorsTemplate.xlsx)
 * [应用被Google Play下架处理办法](PrivacyPolicyforGooglePlay)
-* [有中文注释的银行信息表](https://oc.unity3d.com/index.php/s/jhlYb5k4WckPGbX)
 
 ## Unity Ads 广告主展示广告指导
 
