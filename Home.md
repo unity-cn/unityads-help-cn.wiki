@@ -12,8 +12,10 @@
 * [2020手游变现分析报告要点分享（英文）](https://resources.unity.com/unitenow/onlinesessions/key-takeaways-2020-mobile-game-monetization-report)
 * [使用Unity Ads的十个常见问题](https://github.com/unity-cn/unityads-help-cn/blob/master/Top%2010%20questions%20about%20using%20Unity%20Ads.pdf)
 
-## Unity Ads 流量变现指南
+## Wiki更新日志
+* [Changelog](Changelog)
 
+## Unity Ads 流量变现指南
 * [视频广告设计指南](Unity视频广告设计指南)
 * [广告位(Placement)的介绍](placements)
 * [统计API](stats-api)
