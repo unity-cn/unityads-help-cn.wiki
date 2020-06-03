@@ -9,7 +9,7 @@
 * [开发者合同下载](https://share.unity.com/receive/?thread=6VCS-3MAW&packageCode=NBDG5ztN64jvvtm9eRlXZaZXvanNjXbSIaK8ahKVXls#keyCode=LKVscTnlAyR6YU7gW3zT1j5xE-CIpdTeQkRzhZsw410)
 * [关于中国大陆地区Android商店的声明](announcement)
 * [COPPA设置及其影响](coppa)
-* [DeltaDNA案例分析](https://github.com/unity-cn/unityads-help-cn/blob/master/DeltaDNA%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90-delta%E6%8F%92%E9%A1%B5%E5%BC%8F%E5%B9%BF%E5%91%8A%E8%83%BD%E9%94%A6%E4%B8%8A%E6%B7%BB%E8%8A%B1%E5%90%97%EF%BC%9F.pdf)
+* [DeltaDNA案例分析](DeltaDNA案例分析)
 * [2020手游变现分析报告要点分享（英文）](https://resources.unity.com/unitenow/onlinesessions/key-takeaways-2020-mobile-game-monetization-report)
 * [使用Unity Ads的十个常见问题](使用UnityAds的十个常见问题)
 
@@ -23,7 +23,7 @@
 * [变现盈利与支付流程](RevenueAndPayment)
 * [2020手游变现分析报告要点分享（英文）](https://resources.unity.com/unitenow/onlinesessions/key-takeaways-2020-mobile-game-monetization-report)
 * [Unity中app-ads.txt设置指南](https://github.com/unity-cn/unityads-help-cn/wiki/app-ads-txt-guide)
-* [DeltaDNA案例分析](https://github.com/unity-cn/unityads-help-cn/blob/master/DeltaDNA%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90-delta%E6%8F%92%E9%A1%B5%E5%BC%8F%E5%B9%BF%E5%91%8A%E8%83%BD%E9%94%A6%E4%B8%8A%E6%B7%BB%E8%8A%B1%E5%90%97%EF%BC%9F.pdf)
+* [DeltaDNA案例分析](DeltaDNA案例分析)
 * [Unity Developer Network 账号转移](account-migration-notice)
 * [《基本操作与集成手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Integration%20Manual.pdf)
 * [《Unity Ads 开发者后台操作完全手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Operate%20Dashboard%20Manual.pdf)
