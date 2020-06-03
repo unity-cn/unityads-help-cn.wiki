@@ -19,7 +19,7 @@
 * 底价设置后，算法会分配能够使得此位置达到底价的广告进行展示，没有达到 算法预估的价格要求的广告不会返回，因此填充和展示会减少。
 ### 4. 如何获取数据?
 * UnityAds 后台有查看数据的报表:Ad Revenue Report。
-* 另外 Unity 也提供给开发者 API key 用来拉取数据:Operate – Ads Data Export - API Access。关于 API key 的更多信息: https://github.com/unity- cn/unityads-help-cn/wiki/stats-api
+* 另外 Unity 也提供给开发者 API key 用来拉取数据:Operate – Ads Data Export - API Access。关于 API key 的更多信息: https://github.com/unity-cn/unityads-help-cn/wiki/stats-api
 ### 5. 数据对应的时区是什么时间? 
 * UTC+0。
 ### 6. 数据更新的周期是多久? 
