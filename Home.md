@@ -79,7 +79,7 @@
 * [流量变现相关 FAQ](monetization)
 * [黑屏广告处理办法](black-screen-steps)
 * [使用Unity Ads的十个常见问题](使用UnityAds的十个常见问题)
-* [如何将项目切换至其它组织?](https://github.com/unity-cn/unityads-help-cn/blob/master/How%20to%20transfer%20the%20project%20to%20another%20organization.pdf)
+* [如何将项目切换至其它组织?](如何将项目切换至其它组织)
 * [如何反馈广告相关的问题](如何反馈广告相关的问题)
 
 ## 合同和服务条款
