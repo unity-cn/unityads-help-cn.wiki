@@ -16,6 +16,7 @@ Unity Ads 为开发者提供了CSV格式的数据统计API(Statistics API, Stats
 
 ### 验证
 要使用Unity Ads统计API, 需要在[开发者控制台(Dashboard)](https://operate.dashboard.unity3d.com/)上拿到一个API key:
+
 1，从 Dashboard 的 Operate 项的左侧导航栏下选择 Ads Data Export > API Access。
 
 2，在 Monetization API Access section 部分，复制提供的 API key，如果没有 API key，那么请创建一个新的。
