@@ -5,7 +5,7 @@
 * [流量变现常见问题(中文FAQ)](monetization)
 * [《基本操作与集成手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Integration%20Manual.pdf)
 * [《Unity Ads 开发者后台操作完全手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Operate%20Dashboard%20Manual.pdf)
-* [开发者合同下载](https://oc.unity3d.com/index.php/s/FaWp2DkhyU2tElQ)
+* [开发者合同下载](https://share.unity.com/receive/?thread=6VCS-3MAW&packageCode=NBDG5ztN64jvvtm9eRlXZaZXvanNjXbSIaK8ahKVXls#keyCode=LKVscTnlAyR6YU7gW3zT1j5xE-CIpdTeQkRzhZsw410)
 * [关于中国大陆地区Android商店的声明](announcement)
 * [COPPA设置及其影响](coppa)
 * [DeltaDNA案例分析](DeltaDNA案例分析)
@@ -87,7 +87,7 @@
 * [Privacy policy](http://unity3d.com/legal/privacy-policy)
 * [Unity Ads - Terms of Service for Advertisers(广告主)](https://unity3d.com/legal/ads-advertisers-terms-of-service)
 * [Unity Ads - Terms of Service for Publishers(开发者)](https://unity3d.com/legal/ads-publishers-terms-of-service)
-* [开发者合同下载](https://oc.unity3d.com/index.php/s/FaWp2DkhyU2tElQ)
+* [开发者合同下载](https://share.unity.com/receive/?thread=6VCS-3MAW&packageCode=NBDG5ztN64jvvtm9eRlXZaZXvanNjXbSIaK8ahKVXls#keyCode=LKVscTnlAyR6YU7gW3zT1j5xE-CIpdTeQkRzhZsw410)
 
 ## 咨询
 
