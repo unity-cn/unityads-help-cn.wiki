@@ -87,7 +87,7 @@ https://monetization.api.unity.com/stats/v1/operate/organizations/1234567890abcd
   - `429` – 超出请求速率限制。
   - `500` – 请求失败，原因不明。
   - `503` – 该服务不可用。
-
+---
 点击此处，查看[英文文档](https://docs.unity3d.com/Packages/com.unity.ads@3.4/manual/MonetizationResourcesStatistics.html)
 
 如果有任何疑问，欢迎使用中文向unityads-support@unity3d.com咨询。
