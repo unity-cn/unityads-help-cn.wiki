@@ -15,78 +15,80 @@ Unity Ads 为开发者提供了CSV格式的数据统计API(Statistics API, Stats
 
 
 ### 验证
-要使用Unity Ads统计API, 需要在[开发者控制台(Dashboard)](https://operate.dashboard.unity3d.com/)上拿到一个API key.
+要使用Unity Ads统计API, 需要在[开发者控制台(Dashboard)](https://operate.dashboard.unity3d.com/)上拿到一个API key:
+1，从 Dashboard 的 Operate 项的左侧导航栏下选择 Ads Data Export > API Access。
 
-API key需要放在验证请求URL的参数`apikey`的值里.
+2，在 Monetization API Access section 部分，复制提供的 API key，如果没有 API key，那么请创建一个新的。
 
-在成功完成验证后, 服务器会返回一个`HTTP 302`重定向消息. 统计数据的目标地址会在这个重定向消息的`Location` HTTP-header里. 真正的数据会在这个`Location`的URL里.
+必须包含API key作为"apikey=<token>"查询参数，或使用authentication header"Authorization: Token <token>"。
 
+重定向URL提取数据。这是所有HTTP客户端支持的标准HTTP行为。
 
-真正的数据会从重定向后的URL取得，这是一个标准的HTTP请求行为，一般的HTTP client都会支持它。比如 `curl -L "https://gameads-admin.applifier.com/stats/monetization-api?apikey=APIKEY" `将会在控制台里输入取得的数据。
-
-URL必须有正确的签名，数据统计服务器才会工作。如果验证失败的话, 会返回一个 `HTTP 500` 的消息, 消息体里包含错误信息。
-
+如果身份验证失败，则身份验证服务器将以HTTP/2错误代码和正文中的消息作为响应。例如：
 ```
-{"error":"Authentication error","responseCode":500,"status":"error"}
+400 {"errors":[{"msg":"access token required"}]}
 ```
-
 ---
 
 ### 请求格式
 
-流量变现统计API 支持以下的请求格式:
+流量变现统计API 支持以下的请求格式，其中organizationId是您的Unity [organization](https://docs.unity3d.com/Manual/OrgsUnityOrganizations.html)的ID ：:
 
 ```
-http://gameads-admin.applifier.com/stats/monetization-api?apikey=<apikey>&fields=<fields>[&splitBy=<splitbyfields>][&scale=<scale>][&start=<startDate>][&end=<endDate>][&sourceIds=<sourceIds>]
+GET 
+https://monetization.api.unity.com/stats/v1/operate/organizations/:organizationId
 ```
 比如：
 ```
-curl -L "https://gameads-admin.applifier.com/stats/monetization-api?apikey=a0db655ac99b68cb4d1835e878e06473277dd061782dbeec813cb3b14cb723ee&splitBy=zone,country&fields=adrequests,available,views,revenue&start=2016-01-01&end=2016-10-01&scale=day&sourceIds=1003843" > ~/Desktop/UnityAdsMonetization.csv
+curl 
+https://monetization.api.unity.com/stats/v1/operate/organizations/1234567890abcdefghijkjlmn?groupBy=country,placement,platform,game&fields=adrequest_count,available_sum,revenue_sum,start_count,view_count&scale=hour&start=2019-05-01T00:00:00Z&end=2019-06-12T23:59:00Z&apikey=abcdefghijklmn1234567890 -H "Accept: text/csv" --output stats.csv
 ```
 
 显示的数据域（列）:
 
 - `<apikey>` 是从 [开发者控制台](https://operate.dashboard.unity3d.com/)中拿到的
 - `<fields>` 包含逗号隔开的参数列表:
-  - `adrequests` – 从服务器查询的广告数量
-  - `available` – 经查询后所返回的拥有存量的次数
-  - `started` – 用户开始看了多少次视频
-  - `views` – 用户看完了多少次视频
-  - `revenue` – 赚了多少收入
-  - `all` - 显示上边所有属性
-  > 如果不指明任何属性，默认显示所有属性。
+  - `adrequest_count` – 从服务器查询的广告数量
+  - `available_sum` – 经查询后所返回的拥有存量的次数
+  - `start_count` – 用户开始看了多少次视频
+  - `view_count` – 用户看完了多少次视频
+  - `revenue_sum` – 赚了多少收入
+- `<groupBy>` 以逗号分隔的列表，用于扩展行，并按以下字段拆分数据:
+  - `placement` – 所使用的Placement
+  - `country` – 国家
+  - `platform` – 平台
+  - `game` – 游戏ID
+- `<scale>` 按时间间隔拆分数据的值。每天的时间从UTC时间00:00开始计算。支持的选项包括:
+  - `hour`
+  - `day`
+  - `week`
+  - `month`
+  - `year`
+  - `all`
+- `<start>` 数据集开始的时间，使用[ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)格式。
+- `<end>` 数据集结束的时间，使用[ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)格式。
+- `<gameIds>` 以逗号分隔的源游戏ID列表，用于过滤结果。注意：要获取源ID，可以使用发出groupBy=game请求。
 
-下面几个域可以用于分割数据
-> 注意：同时从多个维度分割可能会造成数据量爆炸，并且如果服务器无法在60秒内完成计算，请求将会超时。
+此API支持返回CSV或JSON文件。在"Accept"标题中指定输出格式，如下所示：
 
-- `<splitbyfields>` 包含了使用逗号分隔开分割域:
- - `source` – 按游戏
- - `zone` – 按广告位
- - `country` – 按用户的国家
-
-默认是按国家 `country`. 如果不想用任何分隔方式, 可以写成 `splitBy=none`. 开发者可以通过多种条件来分隔数据.
+* 对于CSV，请使用 "Accept: text/csv"
+* 对于JSON，请使用 "Accept: application/json"
 
 > 注意: 同时使用多个域来分隔数据可能会造成数据输出量膨胀, 从而造成网络请求失败, 任何超过60秒的请求都会在60秒时被终止.
 
-- `<scale>` – 包含数据的时间粒度. 时间总是从UTC 00:00开始计的. 提供的时间粒度包括:
- - `all` – 不通过时间进行分隔, 只提供一个指定时间段内的总和.
- - `hour`
- - `day`
- - `week`
- - `month`
- - `quarter`
- - `year`
- > 如果不设置`<scale>`，默认是 `day`.
+---
+### 请求状态码
+服务器可能返回以下状态码以指示请求的结果：
+  - `200` – 请求成功。
+  - `400` – 缺少参数
+  - `401` – API密钥从请求中丢失或无效。
+  - `404` – 找不到Organization。
+  - `408` – 请求超时。
+  - `429` – 超出请求速率限制。
+  - `500` – 请求失败，原因不明。
+  - `503` – 该服务不可用。
 
-- `<start>` & `<end>` – 数据开始和结束时间。
- - 负数代表当前日期之前的日子, 比如 `start=-7` 代表7天前.
- - 日期使用 ISO 格式 `YYYY-MM-DDTHH:mm:ss:sssZ`, 例如: `2017-011-01T14:00:00.000Z`
- - 开始和结束之间会被进位到下一个小时. 例如, `14:00:05.000Z` 会进成 `15:00:00.000Z`.
- - 使用 `day`的时候, 使用非午夜0点的 `<start>` & `<end>` 仍然可能选择按小时而不是按天.
-> 如果不填写开始与结束时间，`<start>`默认为`-7`，`<end>`默认为`0`，即为过去的一周时间。
-
-- `<sourceIds>` – 使用逗号分隔开的用来过滤结果的gameid列表. 默认情况下开发者所有的游戏都会统计出来.
-  - 例如：`sourceIds=1003843`
+点击此处，查看[英文文档](https://docs.unity3d.com/Packages/com.unity.ads@3.4/manual/MonetizationResourcesStatistics.html)
 
 如果有任何疑问，欢迎使用中文向unityads-support@unity3d.com咨询。
 
