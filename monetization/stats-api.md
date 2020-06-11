@@ -55,7 +55,7 @@ https://monetization.api.unity.com/stats/v1/operate/organizations/1234567890abcd
   - `view_count` – 用户看完了多少次视频
   - `revenue_sum` – 赚了多少收入
 - `<groupBy>` 以逗号分隔的列表，用于扩展行，并按以下字段拆分数据:
-  - `placement` – 所使用的Placement
+  - `placement` – 所使用的Placement ID
   - `country` – 国家
   - `platform` – 平台
   - `game` – 游戏ID
