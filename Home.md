@@ -33,6 +33,7 @@
 * [黑名单文件模版](https://github.com/unity-cn/unityads-help-cn/blob/master/BlacklistTemplate.xlsx)
 * [设置底价文件模版](https://github.com/unity-cn/unityads-help-cn/blob/master/FloorsTemplate.xlsx)
 * [应用被Google Play下架处理办法](PrivacyPolicyforGooglePlay)
+* [广告收益提现帮助文档](广告收益提现帮助文档)
 
 ## Unity Ads 集成文档
 
