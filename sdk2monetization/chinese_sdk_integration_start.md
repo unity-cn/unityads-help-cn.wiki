@@ -1,4 +1,4 @@
-Unity Ads SDK 2.x - 集成指南
+Unity Ads SDK - 集成指南
 =====================================
 
 感谢使用 Unity Ads. 这里是 Unity Ads 集成文档首页.  
@@ -14,7 +14,7 @@ Unity Ads是一家帮助游戏开发者在iOS和Android平台实现快速有效�
 * 选择一个组织(organization).
 * 选择 **NEW PROJECT** 并输入项目名字、Store ID、COPPA等信息.
 * 系统默认会为每个平台各生成一个Game ID, 后面初始化Unity Ads SDK会用到Game ID. 
-* 选择新建好的项目 > 选择变现(Monetization) > 选择平台(Platforms),即可见生成的Game ID:  
+* 选择新建好的项目 > Settings > Project Settings,即可见生成的Game ID:  
   ![image][3]
 * 选择新建好的项目 > 选择变现(Monetization) > 选择广告位(Placements),即可见生成和自建的Placement ID
 * 可选: 之后也可以选择任何平台进行进一步设置，和修改或者创建广告位等.  
