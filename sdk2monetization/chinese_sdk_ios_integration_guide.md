@@ -1,4 +1,4 @@
-Unity Ads SDK 2.0 - iOS Integration Guide (Xcode)
+Unity Ads SDK - iOS Integration Guide (Xcode)
 =========================================
 
 本文档将为您讲解如何使用Objective-C 或 Swift语言在原生iOS项目环境下集成Unity Ads。  
@@ -36,17 +36,17 @@ Unity Ads SDK 2.0 - iOS Integration Guide (Xcode)
 从开发者后台选择 __Projects__ > 点击 __NEW PROJECT__ 新建一个项目.
  > **提示：** 如果您的游戏在美国发布且专门供美国13岁以下的儿童使用，依据美国儿童隐私保护法，您需要点击COPPA勾选框。全年龄段适用的游戏则不需要勾选此项。  
  
-选中新建的项目 > __Platforms__ , 您可以看到Unity自动为iOS和Android平台分别生成的对应 `GAME ID` 。您将会在初始化 Unity Ads 时使用对应的 Game ID 。   
+选中新建的项目 > Settings > __Project Settings__ , 您可以看到Unity自动为iOS和Android平台分别生成的对应 `GAME ID` 。您将会在初始化 Unity Ads 时使用对应的 Game ID 。   
 
 ![Locate your Game ID](https://github.com/unity-cn/unityads-help-cn/wiki/images/20181010_GameID.png)  
   
-选中新建的项目 > __Placements__ , 您可以查看广告位，Unity会在您新建项目时默认为您生成2个广告位，您也可以手动添加更多。  
+选中新建的项目 > __Monetization__ > __Placements__ , 您可以查看广告位，Unity会在您新建项目时默认为您生成2个广告位，您也可以手动添加更多。  
 
 * video (默认广告位 / 5秒后允许用户跳过广告)
 * rewardedVideo (不可跳过广告)  
 
 **可选：** 通过Platform的设置选项开启测试模式以接收测试广告，游戏发布上线前，请您务必记得回到此处关闭测试模式，以免影响您的广告收入。  
-> __Projects__ > 选中一个项目 > __Platforms__ > 选中一个平台 > SETTINGS > Force test mode ON  
+> __Projects__ > 选中一个项目 > Settings > __Project Settings__ > Test Mode > 选择一个平台 > Force test mode ON  
 
 ## 代码集成
 ### Swift 集成 Unity Ads  
