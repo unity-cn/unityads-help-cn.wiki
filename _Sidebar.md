@@ -11,6 +11,7 @@
 * [COPPA设置及其影响](coppa)
 * [DeltaDNA案例分析](DeltaDNA案例分析)
 * [2020手游变现分析报告要点分享（英文）](https://resources.unity.com/unitenow/onlinesessions/key-takeaways-2020-mobile-game-monetization-report)
+* [Unity2020广告效果基准报告（英文）](https://github.com/unity-cn/unityads-help-cn/wiki/Unity2020%E5%B9%BF%E5%91%8A%E6%95%88%E6%9E%9C%E5%9F%BA%E5%87%86%E6%8A%A5%E5%91%8A%EF%BC%88%E8%8B%B1%E6%96%87%EF%BC%89)
 * [使用Unity Ads的十个常见问题](使用UnityAds的十个常见问题)
 
 ## Unity Ads 开发者, 流量变现指导
