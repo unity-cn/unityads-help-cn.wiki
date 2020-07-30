@@ -10,3 +10,5 @@
 > 我们的分析表明，Card和Casino游戏的用户最难获取。在Android上的CPI与角色扮演和策略游戏这样的核心类型差不多，而iOS上的平均CPI实际上更高。
 
 **点击以下链接获取完整27页报告**： https://create.unity3d.com/ad-performance-benchmark-report
+
+![](https://drive.google.com/file/d/10eer53EAmju3SrTFwet29dcnnUAF8zA_/view?usp=sharing)
