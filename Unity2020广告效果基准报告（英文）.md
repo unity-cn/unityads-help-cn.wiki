@@ -11,4 +11,4 @@
 
 **点击以下链接获取完整27页报告**： https://create.unity3d.com/ad-performance-benchmark-report
 
-![](https://drive.google.com/file/d/10eer53EAmju3SrTFwet29dcnnUAF8zA_/view?usp=sharing)
+![](/Users/huqi/Desktop/GitHub/unityads-help-cn.wiki/images/ad-performance-benchmark-report.png)
