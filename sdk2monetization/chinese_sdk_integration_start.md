@@ -19,7 +19,7 @@ Unity Ads是一家帮助游戏开发者在iOS和Android平台实现快速有效�
 * 选择新建好的项目 > 选择变现(Monetization) > 选择广告位(Placements),即可见生成和自建的Placement ID
 * 可选: 之后也可以选择任何平台进行进一步设置，和修改或者创建广告位等.  
 
-更多操作截图可参考[《基本操作与集成手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Integration%20Manual.pdf) 
+更多操作截图可参考[《基本操作与集成手册》](https://unity-cn-cdn-prd.unitychina.cn/other/ads/UnityAdsIntegrationManual.pdf) 
 
 ### Unity integration
 

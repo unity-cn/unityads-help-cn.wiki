@@ -19,7 +19,7 @@
 ### 平台 Platforms
 
 平台页面显示了 Unity 自动分配给各个应用商店的 Unity **Game ID**，您在[游戏中集成Unity Ads](chinese_sdk_integration_start)时会用到这些 Game ID。  
-您可以选择某个平台后管理该平台的设置，更多操作，请参考[《Unity Ads 开发者后台操作完全手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Operate%20Dashboard%20Manual.pdf)。
+您可以选择某个平台后管理该平台的设置，更多操作，请参考[《Unity Ads 开发者后台操作完全手册》](https://unity-cn-cdn-prd.unitychina.cn/other/ads/UnityAdsOperateDashboardManual.pdf)。
 
 <a name="app-store"></a>
 #### 应用商店信息 Store details

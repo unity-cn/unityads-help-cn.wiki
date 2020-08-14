@@ -4,7 +4,7 @@
 ## 置顶
 * [Unity Ads与GDPR](gdpr)
 * [流量变现常见问题(中文FAQ)](monetization)
-* [《基本操作与集成手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Integration%20Manual.pdf)
+* [《基本操作与集成手册》](https://unity-cn-cdn-prd.unitychina.cn/other/ads/UnityAdsIntegrationManual.pdf)
 * [《Unity Ads 开发者后台操作手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Operate%20Dashboard%20Manual.pdf)
 * [开发者合同下载](https://share.unity.com/receive/?thread=6VCS-3MAW&packageCode=NBDG5ztN64jvvtm9eRlXZaZXvanNjXbSIaK8ahKVXls#keyCode=LKVscTnlAyR6YU7gW3zT1j5xE-CIpdTeQkRzhZsw410)
 * [关于中国大陆地区Android商店的声明](announcement)
@@ -26,11 +26,11 @@
 * [Unity中app-ads.txt设置指南](https://github.com/unity-cn/unityads-help-cn/wiki/app-ads-txt-guide)
 * [DeltaDNA案例分析](DeltaDNA案例分析)
 * [Unity Developer Network 账号转移](account-migration-notice)
-* [《基本操作与集成手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Integration%20Manual.pdf)
-* [《Unity Ads 开发者后台操作完全手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Operate%20Dashboard%20Manual.pdf)
+* [《基本操作与集成手册》](https://unity-cn-cdn-prd.unitychina.cn/other/ads/UnityAdsIntegrationManual.pdf)
+* [《Unity Ads 开发者后台操作完全手册》](https://unity-cn-cdn-prd.unitychina.cn/other/ads/UnityAdsOperateDashboardManual.pdf)
 * [COPPA设置及其影响](coppa)
-* [黑名单文件模版](https://github.com/unity-cn/unityads-help-cn/blob/master/BlacklistTemplate.xlsx)
-* [设置底价文件模版](https://github.com/unity-cn/unityads-help-cn/blob/master/FloorsTemplate.xlsx)
+* [黑名单文件模版](https://unity-cn-cdn-prd.unitychina.cn/other/ads/BlacklistTemplate.xlsx)
+* [设置底价文件模版](https://unity-cn-cdn-prd.unitychina.cn/other/ads/FloorsTemplate.xlsx)
 * [应用被Google Play下架处理办法](PrivacyPolicyforGooglePlay)
 
 ## 常见问题（FAQ）
