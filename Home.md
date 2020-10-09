@@ -47,6 +47,7 @@
 > **注意:**   
 > 我们建议您通过以上下载地址,及时获取并集成**最新**版本的广告SDK.  
 > Unity Ads SDK 3.5.0 仅支持API 19及以上版本
+
 > Unity versions 5.6.6+支持SDK 3.4.4       
 > Unity versions 5.0.1-5.6.0支持SDK 3.0      
 > iOS 2.0 SDK 最低支持 iOS 7.0            
