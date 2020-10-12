@@ -45,12 +45,12 @@
 * [Unity Ads 最新资源包(Assetpackage)下载地址](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123)
 
 > **注意:**   
-> 我们建议您通过以上下载地址,及时获取并集成**最新**版本的广告SDK.  
-> Android 3.5.0 SDK 最低支持 API 19                     
+> 我们建议您通过以上下载地址,及时获取并集成**最新**版本的广告SDK.                
 > Unity versions 5.6.6+支持SDK 3.4.4       
 > Unity versions 5.0.1-5.6.0支持SDK 3.0      
 > iOS 2.0 SDK 最低支持 iOS 7.0            
-> Android 2.0 SDK 最低支持 API 16 (Android 4.1)           
+> Android 2.0 SDK 最低支持 API 16 (Android 4.1)     
+> Android 3.5.0 及以上SDK 最低支持 API 19 (Android 4.4)             
 > Unity versions 4.6 或更高版本支持Unity Ads Asset package集成方式.                  
 > Unity versions 5.5 或更高版本，可以通过在编辑器的Services Window启用Ads服务方式导入Unity Ads 2.x.            
 
