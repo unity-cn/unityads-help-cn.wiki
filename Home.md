@@ -33,6 +33,7 @@
 * [《Unity Ads 开发者后台操作完全手册》](https://unity-cn-cdn-prd.unitychina.cn/other/ads/UnityAdsOperateDashboardManual.pdf)
 * [COPPA设置及其影响](coppa)
 * [黑名单文件模版](https://unity-cn-cdn-prd.unitychina.cn/other/ads/BlacklistTemplate.xlsx)
+* [eCPM Targets](eCPM_Targets)
 * [设置底价文件模版](https://unity-cn-cdn-prd.unitychina.cn/other/ads/FloorsTemplate.xlsx)
 * [应用被Google Play下架处理办法](PrivacyPolicyforGooglePlay)
 * [广告收益提现帮助文档](广告收益提现帮助文档)
