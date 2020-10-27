@@ -19,6 +19,7 @@
 ## Unity Ads 流量变现指南
 * [视频广告设计指南](Unity视频广告设计指南)
 * [广告位(Placement)的介绍](placements)
+* [广告位(Placement)的使用](how_to_use_placements)
 * [统计API](stats-api)
 * [开发者后台操作指南](DashboardGuide)
 * [广告位与广告过滤](PlacementsAndFilters)
