@@ -1,6 +1,7 @@
 ![](https://t.gyazo.com/teams/unity/cc72ecbb6fd9e32ede0e4936c9003713.png)
 
 ## 置顶
+* [儿童类应用后台设置](儿童类应用后台设置)
 * [Unity Ads与GDPR](gdpr)
 * [流量变现常见问题(中文FAQ)](monetization)
 * [《基本操作与集成手册》](https://unity-cn-cdn-prd.unitychina.cn/other/ads/UnityAdsIntegrationManual.pdf)
