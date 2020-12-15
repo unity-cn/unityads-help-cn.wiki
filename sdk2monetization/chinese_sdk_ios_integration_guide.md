@@ -16,7 +16,7 @@ Unity Ads SDK - iOS Integration Guide (Xcode)
 
 您也可以到 GitHub 下载我们的 [示例项目][3] 作为参考。  
 
-
+* 针对iOS 14及以上版本的设备的游戏应在 信息属性列表-information property list（Info.plist）文件中实现Unity Ads及与其关联的第三方合作方的网络ID 。更多信息请参考[SKAdNetwork IDs](SKAdNetwork_IDs)。
 
 **大纲**  
 
