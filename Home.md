@@ -6,6 +6,8 @@
 * [流量变现常见问题(中文FAQ)](monetization)
 * [《基本操作与集成手册》](https://unity-cn-cdn-prd.unitychina.cn/other/ads/UnityAdsIntegrationManual.pdf)
 * [《Unity Ads 开发者后台操作完全手册》](https://unity-cn-cdn-prd.unitychina.cn/other/ads/UnityAdsOperateDashboardManual.pdf)
+* [SKAdNetwork IDs更新提示](skadnnetworkids)
+* [针对 iOS 14 的开发者指南](ios-14-publisher-guide)
 * [开发者合同下载](https://share.unity.com/receive/?thread=6VCS-3MAW&packageCode=NBDG5ztN64jvvtm9eRlXZaZXvanNjXbSIaK8ahKVXls#keyCode=LKVscTnlAyR6YU7gW3zT1j5xE-CIpdTeQkRzhZsw410)
 * [关于中国大陆地区Android商店的声明](announcement)
 * [COPPA设置及其影响](coppa)
