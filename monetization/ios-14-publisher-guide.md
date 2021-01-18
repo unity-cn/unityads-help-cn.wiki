@@ -21,6 +21,8 @@ Unity 建议所有覆盖 iOS 14 用户的开发者立即更新 Unity Ads SDK 至
 
 在 iOS 项目中，Info.plist 就是属性键值对列表，用于配置应用属性信息。该文件需要添加一些广告网络 ID，以便于 Apple 采用 SKAdNetwork 框架进行广告归因。为便于开发者集成，Unity 为大家提供了包含所有广告主 SKAdNetworkID 的最新列表。在集成 SDK 3.5.1 或以上版本之后，添加这些 ID 将帮助您的应用获得更多可信赖广告主的投放资源，从而达到更佳变现效果。
 
+_请注意，请您确保所有 SKAdNetworkID 列表中的 ID 字段均为小写。否则将无法正常归因。_
+
 ## 测试 Apple 授权流程
 iOS 14 新的隐私政策将于 2021 年正式生效，Unity为开发者提供插件来测试 iOS 14 相关的API。使用 Unity 引擎开发的游戏将可以直接访问 AppTrackingTransparency 及 SKAdNetwork 相关的API。例如，您可以使用该插件实现用户授权弹窗。
 
