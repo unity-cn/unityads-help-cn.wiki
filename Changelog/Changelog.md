@@ -1,4 +1,4 @@
-* 2021.01.18，添加 [SKAdNetwork IDs更新提示](skadnnetworkids)
+* 2021.01.18，添加 [SKAdNetwork IDs更新提示](SKAdNetwork_IDs)
 * 2021.01.18，添加 [针对 iOS 14 的开发者指南](ios-14-publisher-guide)
 * 2020.10.29,添加了[儿童类应用后台设置](儿童类应用后台设置)
 * 2020.04.23,添加了[DeltaDNA案例分析](https://github.com/unity-cn/unityads-help-cn/blob/master/DeltaDNA%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90-delta%E6%8F%92%E9%A1%B5%E5%BC%8F%E5%B9%BF%E5%91%8A%E8%83%BD%E9%94%A6%E4%B8%8A%E6%B7%BB%E8%8A%B1%E5%90%97%EF%BC%9F.pdf)

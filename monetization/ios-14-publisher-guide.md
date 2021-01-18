@@ -26,6 +26,8 @@ iOS 14 新的隐私政策将于 2021 年正式生效，Unity为开发者提供�
 
 您将可以在 iOS 14 隐私政策生效前测试应用的授权流程与用户体验。
 
+<img src="https://github.com/unity-cn/unityads-help-cn/wiki/images/app-tracking-ios14-screen.png" height="300">   
+
 ## Unity 将与您携手并进
 这一改变对行业的影响不容忽视，我们也见证了一些开发者对此作出的应对。请放心，Unity 将致力于满足广大开发者与广告主的需求，并提供相应的资源与统计工具来帮助大家评估这项变化带来的影响。
 
