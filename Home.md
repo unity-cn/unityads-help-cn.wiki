@@ -94,12 +94,11 @@
 * [SKAdNetwork IDs](SKAdNetwork_IDs)
 
 
-## 合同和服务条款
+## 隐私政策和服务条款
 
 * [Privacy policy](http://unity3d.com/legal/privacy-policy)
 * [Unity Ads - Terms of Service for Advertisers(广告主)](https://unity3d.com/legal/ads-advertisers-terms-of-service)
 * [Unity Ads - Terms of Service for Publishers(开发者)](https://unity3d.com/legal/ads-publishers-terms-of-service)
-* [开发者合同下载](https://share.unity.com/receive/?thread=6VCS-3MAW&packageCode=NBDG5ztN64jvvtm9eRlXZaZXvanNjXbSIaK8ahKVXls#keyCode=LKVscTnlAyR6YU7gW3zT1j5xE-CIpdTeQkRzhZsw410)
 
 ## 咨询
 

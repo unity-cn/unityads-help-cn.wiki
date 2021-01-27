@@ -45,6 +45,10 @@ To ensure the stability and reliability of your integration, please make sure yo
 
 The Sales team can work with you to answer any prospective business questions or concerns you may have about Unity Ads.
 
+**Contact Email:** [ms-china@unity3d.com][8]
+
+If you need any help with signing an agreement for monetizing with Unity Ads, please feel free to reach out to the above email.
+
 We look forward in hearing from you!
 
 [1]: http://dashboard.unityads.unity3d.com
@@ -54,3 +58,4 @@ We look forward in hearing from you!
 [5]: https://github.com/Applifier/unity-ads-sdk
 [6]: https://www.assetstore.unity3d.com/en/#!/content/21027
 [7]: http://unity3d.com/get-unity/download/archive
+[8]: ms-china@unity3d.com
