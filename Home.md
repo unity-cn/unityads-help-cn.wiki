@@ -1,14 +1,14 @@
 ![](https://t.gyazo.com/teams/unity/cc72ecbb6fd9e32ede0e4936c9003713.png)
 
 ## 置顶
-* [儿童类应用后台设置](儿童类应用后台设置)
-* [Unity Ads与GDPR](gdpr)
 * [流量变现常见问题(中文FAQ)](monetization)
 * [《基本操作与集成手册》](https://unity-cn-cdn-prd.unitychina.cn/other/ads/UnityAdsIntegrationManual.pdf)
 * [《Unity Ads 开发者后台操作完全手册》](https://unity-cn-cdn-prd.unitychina.cn/other/ads/UnityAdsOperateDashboardManual.pdf)
+* [聚合接入指南](mediation-guide)
 * [SKAdNetwork IDs更新提示](SKAdNetwork_IDs)
 * [针对 iOS 14 的开发者指南](ios-14-publisher-guide)
-* [开发者合同下载](https://share.unity.com/receive/?thread=6VCS-3MAW&packageCode=NBDG5ztN64jvvtm9eRlXZaZXvanNjXbSIaK8ahKVXls#keyCode=LKVscTnlAyR6YU7gW3zT1j5xE-CIpdTeQkRzhZsw410)
+* [儿童类应用后台设置](儿童类应用后台设置)
+* [Unity Ads与GDPR](gdpr)
 * [关于中国大陆地区Android商店的声明](announcement)
 * [COPPA设置及其影响](coppa)
 * [DeltaDNA案例分析](DeltaDNA案例分析)

@@ -6,7 +6,7 @@
 * [流量变现常见问题(中文FAQ)](monetization)
 * [《基本操作与集成手册》](https://unity-cn-cdn-prd.unitychina.cn/other/ads/UnityAdsIntegrationManual.pdf)
 * [《Unity Ads 开发者后台操作手册》](https://github.com/unity-cn/unityads-help-cn/blob/master/Unity%20Ads%20Operate%20Dashboard%20Manual.pdf)
-* [开发者合同下载](https://share.unity.com/receive/?thread=6VCS-3MAW&packageCode=NBDG5ztN64jvvtm9eRlXZaZXvanNjXbSIaK8ahKVXls#keyCode=LKVscTnlAyR6YU7gW3zT1j5xE-CIpdTeQkRzhZsw410)
+* [聚合接入指南](mediation-guide)
 * [关于中国大陆地区Android商店的声明](announcement)
 * [COPPA设置及其影响](coppa)
 * [DeltaDNA案例分析](DeltaDNA案例分析)

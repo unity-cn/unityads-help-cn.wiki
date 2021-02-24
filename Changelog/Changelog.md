@@ -1,3 +1,4 @@
+* 2021.02.24，添加 [聚合接入指南](mediation-guide)
 * 2021.01.18，添加 [SKAdNetwork IDs更新提示](SKAdNetwork_IDs)
 * 2021.01.18，添加 [针对 iOS 14 的开发者指南](ios-14-publisher-guide)
 * 2020.10.29,添加了[儿童类应用后台设置](儿童类应用后台设置)
