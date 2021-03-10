@@ -3,7 +3,7 @@
 ## 置顶
 * [流量变现常见问题(中文FAQ)](monetization)
 * [《基本操作与集成手册》](https://unity-cn-cdn-prd.unitychina.cn/other/ads/UnityAdsIntegrationManual.pdf)
-* [《Unity Ads 开发者后台操作完全手册》](https://unity-cn-cdn-prd.unitychina.cn/other/ads/UnityAdsOperateDashboardManual.pdf)
+* [《Unity Ads 开发者后台操作完全手册》](https://unity-cn-cdn-prd.unitychina.cn/other/ads/Unity_Ads_Developer_background_operation_manual.pdf)
 * [聚合接入指南](mediation-guide)
 * [SKAdNetwork IDs更新提示](SKAdNetwork_IDs)
 * [针对 iOS 14 的开发者指南](ios-14-publisher-guide)
@@ -33,7 +33,7 @@
 * [DeltaDNA案例分析](DeltaDNA案例分析)
 * [Unity Developer Network 账号转移](account-migration-notice)
 * [《基本操作与集成手册》](https://unity-cn-cdn-prd.unitychina.cn/other/ads/UnityAdsIntegrationManual.pdf)
-* [《Unity Ads 开发者后台操作完全手册》](https://unity-cn-cdn-prd.unitychina.cn/other/ads/UnityAdsOperateDashboardManual.pdf)
+* [《Unity Ads 开发者后台操作完全手册》](https://unity-cn-cdn-prd.unitychina.cn/other/ads/Unity_Ads_Developer_background_operation_manual.pdf)
 * [COPPA设置及其影响](coppa)
 * [黑名单文件模版](https://unity-cn-cdn-prd.unitychina.cn/other/ads/BlacklistTemplate.xlsx)
 * [eCPM底价（eCPM targets）](eCPM_Targets)
