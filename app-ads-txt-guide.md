@@ -25,7 +25,7 @@ http://appreviewdesk.com/index.php?page=sample_websites
 
 ### 怎样设置Unity的app-ads.txt？
 
-##### 请在[Operate Dashboard](https://operate.dashboard.unity3d.com/)下的Settings页面找到App-ads.txt列表，并复制其中的文本到你的app-ads.txt文件中。
+##### 请前往[Unity Dashboard页面](https://dashboard.unity3d.com/landing)，选择Monetization，选择一个项目，然后回退到Organization Level，之后点击Organization Level下的Settings页面找到App-ads.txt列表，并复制其中的文本到你的app-ads.txt文件中。
 ###### 请每月检查一次App-ads.txt列表，因为它可能会更改。 [阅读此处](https://unityads.unity3d.com/help/resources/app-ads-txt-support)以了解更多信息。
 
 
