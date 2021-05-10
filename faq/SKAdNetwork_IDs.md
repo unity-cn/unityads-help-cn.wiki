@@ -10,7 +10,7 @@ Sort: 4
 为帮助广大Publisher节省时间和精力，Unity提供了行业内的Advertiser IDs更新列表以包含在其plist文件中。当新的广告来源[提交其ID](https://partner.dashboard.unity3d.com/submit/skadnetwork)时 ，Unity将定期更新此列表。当使用Unity Ads 3.5.1或更高版本实施时，此列表使Unity和其他受信任的广告来源可以放心地对Publisher的广告资源出价，请将列表中的所有skAdNetworkID添加到您的游戏中。
 
 - 查看[JSON](https://skan.mz.unity3d.com/v2/partner/skadnetworks.plist.json)格式的最新列表
-- 查看[XML](https://skan.mz.unity3d.com/v2/partner/skadnetworks.plist.xml)格式的最新列表
+- 查看[XML](https://github.com/unity-cn/unityads-help-cn/blob/master/skadnetworks.plist.xml)格式的最新列表
 
 有关更多信息，请参考 [Unity Ads iOS 14 Publisher 指南](https://unityads.unity3d.com/help/resources/ios14-publisher-guide)。
 
