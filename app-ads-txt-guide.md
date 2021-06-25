@@ -32,7 +32,7 @@ http://appreviewdesk.com/index.php?page=sample_websites
 3. 在**Organization info**找到**Developer Website**。
 4. 将之前在应用商店填写的开发者的网站写入并保存，格式如：`https://www.unity3d.com`。
 5. 滚动到下一个面板**App-ads.txt**。
-6. **App-Ads URL**应该已经被自动填充。格式如：`https://www.unity3d.com/app-ads.txt`。如果未填写，请参阅本[网站根目录](https://www.seobility.net/en/wiki/Root_Directory)文档。
+6. **App-Ads URL**应该已经被自动填充。格式如：`https://www.unity3d.com/app-ads.txt`。如果未填写，请参阅[网站根目录](https://www.seobility.net/en/wiki/Root_Directory)文档。
 7. 您将看到以文件要求的格式显示的授权数字卖家列表。
 8. 打开文本编辑器，然后使用复制图标将列表复制到剪贴板。
 9. 从此列表中创建一个 app-ads.txt 文件。
