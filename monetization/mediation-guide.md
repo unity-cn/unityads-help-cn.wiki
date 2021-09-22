@@ -59,3 +59,9 @@ Sort: 100
 - [iOS Changelog](https://developers.ironsrc.com/ironsource-mobile/ios/unityads-change-log/)
 - [Android Changelog](https://developers.ironsrc.com/ironsource-mobile/android/unityads-change-log/)
 - [Unity Changelog](https://developers.ironsrc.com/ironsource-mobile/unity/unityads-change-log/)
+
+### Max（需AppLovin账号才能查看）
+- [Unity Ads后台指南](https://dash.applovin.com/documentation/mediation/android/mediation-setup/unityads)
+- [iOS 集成文档](https://dash.applovin.com/documentation/mediation/ios/mediation-adapters?network=UNITY_NETWORK)
+- [Android 集成文档](https://dash.applovin.com/documentation/mediation/android/mediation-adapters?network=UNITY_NETWORK)
+- [Unity 集成文档](https://dash.applovin.com/documentation/mediation/unity/mediation-adapters)
