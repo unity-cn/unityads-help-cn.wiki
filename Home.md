@@ -2,7 +2,7 @@
 
 ## 置顶
 * [流量变现常见问题(中文FAQ)](monetization)
-* [《基本操作与集成手册》](https://unity-cn-cdn-prd.unitychina.cn/other/ads/UnityAdsIntegrationManual.pdf)
+* [《基本操作与集成手册》](https://plastichub.unity.cn/unity-tech-cn/unityads-help-cn/src/branch/main...Unity%20Ads%20Integration%20Manual.pdf)
 * [《Unity Ads开发者后台操作手册》](https://plastichub.unity.cn/unity-tech-cn/unityads-help-cn/src/branch/main...Unity%20Ads%e5%8f%98%e7%8e%b0%e5%90%8e%e5%8f%b0%e6%93%8d%e4%bd%9c%e6%89%8b%e5%86%8c.pdf)
 * [聚合接入指南](mediation-guide)
 * [SKAdNetwork IDs更新提示](SKAdNetwork_IDs)
@@ -32,7 +32,7 @@
 * [Unity中app-ads.txt设置指南](https://github.com/unity-cn/unityads-help-cn/wiki/app-ads-txt-guide)
 * [DeltaDNA案例分析](DeltaDNA案例分析)
 * [Unity Developer Network 账号转移](account-migration-notice)
-* [《基本操作与集成手册》](https://unity-cn-cdn-prd.unitychina.cn/other/ads/UnityAdsIntegrationManual.pdf)
+* [《基本操作与集成手册》](https://plastichub.unity.cn/unity-tech-cn/unityads-help-cn/src/branch/main...Unity%20Ads%20Integration%20Manual.pdf)
 * [《Unity Ads开发者后台操作手册》](https://plastichub.unity.cn/unity-tech-cn/unityads-help-cn/src/branch/main...Unity%20Ads%e5%8f%98%e7%8e%b0%e5%90%8e%e5%8f%b0%e6%93%8d%e4%bd%9c%e6%89%8b%e5%86%8c.pdf)
 * [COPPA设置及其影响](coppa)
 * [黑名单文件模版](https://unity-cn-cdn-prd.unitychina.cn/other/ads/BlacklistTemplate.xlsx)
