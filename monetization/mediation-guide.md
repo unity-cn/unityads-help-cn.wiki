@@ -1,5 +1,13 @@
 # 通过聚合接入 Unity Ads 文档集锦
 
+### Unity Mediation 
+
+Unity Mediation 默认聚合了 Unity Ads，无需额外配置，可参考以下文档集成，请注意在集成 Unity Mediation 之前移除项目里已有的 Unity Ads SDK 或其他任何第三方聚合文件
+- [Unity 中介设置清单](https://docs.unity.com/mediation/MediationSetupChecklist.html#Unity_Mediation_setup_checklist)
+- Android: [Unity Mediation 集成文档](https://docs.unity.com/mediation/SDKInstallConfigureAndroid.html)
+- iOS: [Unity Mediation 集成文档](https://docs.unity.com/mediation/SDKInstallConfigureIOS.html)
+- Unity: [Unity Mediation 集成文档](https://docs.unity.com/mediation/SDKInstallConfigureUnity.html)
+
 ## Unity Ads SDK 下载链接
 * [iOS SDK](https://github.com/Unity-Technologies/unity-ads-ios)
 * [Android SDK](https://github.com/Unity-Technologies/unity-ads-android)
@@ -24,15 +32,6 @@
 - [Android Changelog](https://developers.google.com/admob/android/mediation/unity#unity-ads-android-mediation-adapter-changelog)
 - [Unity Changelog](https://developers.google.com/admob/unity/mediation/unity#unity-ads-unity-mediation-plugin-changelog) 
 
----
-
-#### MoPub Unity Adapters Repo
-- [MoPub iOS SDK](https://github.com/mopub/mopub-ios-sdk)
-- [MoPub Unity Adapter iOS](https://github.com/mopub/mopub-ios-mediation/tree/master/UnityAds)
-- [MoPub Android SDK](https://github.com/mopub/mopub-android-sdk)
-- [MoPub Unity Adapter Android](https://github.com/mopub/mopub-android-mediation/tree/master/UnityAds)
-- [MoPub Unity Plugin](https://github.com/mopub/mopub-unity-sdk)
-- [MoPub Unity Adapter Unity](https://github.com/mopub/mopub-unity-mediation/tree/master/mopub-unity-adapters/UnityAds)
 ---
 
 ### IronSource
