@@ -1,7 +1,7 @@
-/*  
-Title: Mediation Guide for Unity  
-Description: A guide to integrating Unity Ads through Mediation  
-Sort: 100  
+/*
+Title: Mediation Guide for Unity
+Description: A guide to integrating Unity Ads through Mediation
+Sort: 100
 */
 
 # 通过聚合接入 Unity Ads 文档集锦
@@ -31,15 +31,6 @@ Sort: 100
 - [Unity Changelog](https://developers.google.com/admob/unity/mediation/unity#unity-ads-unity-mediation-plugin-changelog) 
 
 ---
-
-### MoPub
-
-- [MoPub 聚合 Unity Ads](https://developers.mopub.com/publishers/mediation/networks/unityads/)
-- [MoPub 后台管理 Ad Networks](https://developers.mopub.com/publishers/ui/networks/)
-- [MoPub 聚合工具](https://developers.mopub.com/publishers/mediation/integrate/)
-- [iOS 集成文档](https://developers.mopub.com/publishers/mediation/integrate-ios)
-- [Android 集成文档](https://developers.mopub.com/publishers/mediation/integrate-android)
-- [Unity 集成文档](https://developers.mopub.com/publishers/mediation/integrate-unity)
 
 #### MoPub Unity Adapters Repo
 - [MoPub iOS SDK](https://github.com/mopub/mopub-ios-sdk)
