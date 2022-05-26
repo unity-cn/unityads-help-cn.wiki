@@ -3,7 +3,7 @@
 ### Unity Mediation 
 
 Unity Mediation 默认聚合了 Unity Ads，无需额外配置，可参考以下文档集成，请注意在集成 Unity Mediation 之前移除项目里已有的 Unity Ads SDK 或其他任何第三方聚合文件
-- [Unity 中介设置清单](https://docs.unity.com/mediation/MediationSetupChecklist.html#Unity_Mediation_setup_checklist)
+- [Unity Mediation 设置清单](https://docs.unity.com/mediation/MediationSetupChecklist.html#Unity_Mediation_setup_checklist)
 - Android: [Unity Mediation 集成文档](https://docs.unity.com/mediation/SDKInstallConfigureAndroid.html)
 - iOS: [Unity Mediation 集成文档](https://docs.unity.com/mediation/SDKInstallConfigureIOS.html)
 - Unity: [Unity Mediation 集成文档](https://docs.unity.com/mediation/SDKInstallConfigureUnity.html)
